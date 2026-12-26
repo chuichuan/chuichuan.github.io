@@ -1,0 +1,1301 @@
+{
+  "meta": {
+    "htmlLang": "zh-Hant-TW",
+    "title": "I-Chuan Chu｜監控系統整合 × AI 影像分析軟體研發",
+    "description": "約 25 年監控系統經驗。四套自研 AI 影像與工業視覺軟體，加上以自有數學公式為基底、對應四件台灣發明專利的 BreathFocus 核心演算法，並整合 TigerNAS 與 TigerBOX 硬體交付。",
+    "keywords": "監控系統整合, AI 影像分析, 工業視覺檢測, 影像管理系統, 發明專利, TigerNAS, TigerBOX",
+    "ogLocale": "zh_TW"
+  },
+  "nav": {
+    "roleTag": "Software R&D",
+    "items": [
+      {
+        "to": "/",
+        "key": "home",
+        "label": "首頁"
+      },
+      {
+        "to": "/works",
+        "key": "works",
+        "label": "作品"
+      },
+      {
+        "to": "/cases",
+        "key": "cases",
+        "label": "案例"
+      },
+      {
+        "to": "/patents",
+        "key": "patents",
+        "label": "專利"
+      },
+      {
+        "to": "/experience",
+        "key": "experience",
+        "label": "學經歷"
+      }
+    ],
+    "contactCta": "寄信給我",
+    "menuOpen": "開啟選單",
+    "menuClose": "關閉選單",
+    "languageLabel": "語言"
+  },
+  "common": {
+    "emailLabel": "Email"
+  },
+  "home": {
+    "hero": {
+      "badge": "監控系統服務 · 約 25 年",
+      "location": "Taiwan",
+      "firstName": "I-Chuan",
+      "lastName": "Chu",
+      "role": "監控系統整合 × AI 影像分析軟體研發",
+      "intro": "約 25 年監控系統服務經驗。四套自研應用軟體，加上一套以自有數學公式為基底、對應四件台灣發明專利申請的核心演算法；硬體端的 TigerNAS 與 TigerBOX 也一起整合交付。從案場規劃、安裝維運一路走到演算法核心，把現場遇見的問題寫成可以交付的產品。",
+      "ctaWorks": "查看四套軟體與核心演算法",
+      "ctaPatents": "專利佈局",
+      "specEyebrow": "profile.spec",
+      "specRows": [
+        {
+          "label": "專長",
+          "value": "影像分析 / 工業視覺 / 系統整合"
+        },
+        {
+          "label": "語言",
+          "value": "C++17 · Go · Python"
+        },
+        {
+          "label": "平台",
+          "value": "Windows · Ubuntu · macOS"
+        },
+        {
+          "label": "部署",
+          "value": "On-prem · CPU 推論 · 免 GPU"
+        }
+      ],
+      "softwareLabel": "Software · 4",
+      "algorithmLabel": "Algorithm · 1",
+      "algorithmMeta": "4 patents",
+      "stats": [
+        {
+          "value": "25",
+          "unit": "年",
+          "label": "監控系統服務經驗"
+        },
+        {
+          "value": "4 + 1",
+          "unit": "套",
+          "label": "自研軟體 + 專利演算法"
+        },
+        {
+          "value": "04",
+          "unit": "件",
+          "label": "台灣發明專利申請"
+        },
+        {
+          "value": "64",
+          "unit": "項",
+          "label": "專利請求項"
+        }
+      ]
+    },
+    "expertise": {
+      "eyebrow": "Expertise",
+      "title": "專長領域",
+      "lead": "從案場的線材與攝影機，一路做到演算法與專利文件。這幾件事彼此扣著，也是產品能落地的原因。",
+      "items": [
+        {
+          "icon": "ri-vidicon-line",
+          "title": "監控系統整合",
+          "description": "案場規劃、攝影機選型、NVR / VMS 建置到後續維運，約 25 年第一線經驗，熟悉現場的限制條件與驗收標準。"
+        },
+        {
+          "icon": "ri-scan-line",
+          "title": "AI 影像分析",
+          "description": "人臉辨識與屬性分析、車牌辨識、人車計數、物件與工安事件偵測，能將模型結果整合進既有的監控畫面。"
+        },
+        {
+          "icon": "ri-focus-3-line",
+          "title": "工業視覺檢測",
+          "description": "OCR 與文字讀取、七段顯示器、指針儀表、條碼、外觀異常與計數，對接 PLC、MQTT 與 MES 等產線系統。"
+        },
+        {
+          "icon": "ri-cpu-line",
+          "title": "效能與跨平台部署",
+          "description": "C++17、Go、Python 混合開發；OpenVINO、ONNX Runtime、CUDA / TensorRT 加速；Windows、Ubuntu、macOS 與 ARM 平台部署。"
+        },
+        {
+          "icon": "ri-file-shield-2-line",
+          "title": "專利與技術文件",
+          "description": "自行撰寫專利說明書與請求項、技術白皮書、產品手冊與評測報告，把研發成果轉成可對外溝通的文件。"
+        },
+        {
+          "icon": "ri-flask-line",
+          "title": "跨領域背景",
+          "description": "化學工程訓練出的量測與實驗思維，加上資訊管理的系統規劃能力，是處理檢測與資料整合問題的底子。"
+        }
+      ]
+    },
+    "works": {
+      "eyebrow": "Software · 01–04",
+      "title": "四套應用軟體",
+      "lead": "四套都以自有數學公式為基底，並在內部套用 BreathFocus 演算法核心。每一套都有自己的產品頁，可以單獨評估。",
+      "readMore": "看完整介紹",
+      "algoBadge": "Algorithm · 獨立於軟體之外",
+      "algoMeta": "4 件專利申請 · 64 項請求項",
+      "algoFacts": [
+        {
+          "label": "整數倍率",
+          "value": "2×–64×"
+        },
+        {
+          "label": "輸出模式",
+          "value": "4 種"
+        },
+        {
+          "label": "套用軟體",
+          "value": "4 套"
+        },
+        {
+          "label": "交付方式",
+          "value": "黑盒引擎"
+        }
+      ],
+      "ctaPatents": "專利佈局",
+      "hardwareEyebrow": "AI-TigerSTOR hardware",
+      "hardwareTitle": "軟體之外，硬體也一起交付",
+      "hardwareList": "TigerNAS-EVX · TigerNAS-BRX · TigerNAS-8 · TigerBOX F1 / G1",
+      "hardwareCta": "看硬體與導入"
+    },
+    "patents": {
+      "eyebrow": "Intellectual property",
+      "titleLine1": "把核心寫進請求項，",
+      "titleLine2": "而不是只留在程式碼裡",
+      "lead": "針對自研演算法的架構與方法，自行撰寫台灣發明專利申請，合計 64 項請求項；搭配黑盒交付與營業秘密，讓技術能對外合作又不必交出核心。",
+      "casesUnit": "件",
+      "casesLabel": "專利申請",
+      "claimsUnit": "項",
+      "claimsLabel": "請求項",
+      "claimsWord": "claims",
+      "cta": "看專利佈局"
+    },
+    "profile": {
+      "eyebrow": "Background",
+      "title": "25 年，從案場走到專利",
+      "cta": "完整學經歷",
+      "educationLabel": "Education"
+    }
+  },
+  "worksPage": {
+    "header": {
+      "eyebrow": "Selected works",
+      "index": "02",
+      "title": "四套軟體、一套演算法，背後是同一組自有數學公式",
+      "description": "TigerVision AI、TigerVMS、KeisokuAI、KensaEye 是四套應用軟體，各自有獨立的操作介面與現場整合；BreathFocus 則是以自有數學公式為基底的運算核心，四套軟體都套用它，並以四件台灣發明專利提出申請。軟體與演算法刻意分開介紹、分開交付。",
+      "meta": [
+        {
+          "label": "Software",
+          "value": "4 套"
+        },
+        {
+          "label": "Algorithm",
+          "value": "1 套"
+        },
+        {
+          "label": "Patent",
+          "value": "4 件申請"
+        },
+        {
+          "label": "Hardware",
+          "value": "TigerNAS / TigerBOX"
+        }
+      ]
+    },
+    "jump": {
+      "software": "Software",
+      "core": "Core",
+      "hardware": "硬體導入",
+      "hardwareLabel": "H"
+    },
+    "sectionLabel": "Software · 01–04",
+    "sectionTitle": "四套應用軟體",
+    "sectionLead": "四套都以自有數學公式為基底，並在內部套用 BreathFocus 演算法核心；對客戶交付的是完整可直接使用的軟體。",
+    "works": [
+      {
+        "id": "tigervision",
+        "index": "01",
+        "kind": "software",
+        "name": "TigerVision AI",
+        "subtitle": "AI-TigerSTOR ｜ Nx Witness 影像分析外掛",
+        "category": "監控影像 AI 應用",
+        "tagline": "畫面裡的人和車，都能直接找得到",
+        "summary": "為 Nx Witness 開發的 AI 影像分析外掛。人臉、車牌、人與車流量計數直接顯示在既有的 Nx 畫面，另附人員管理介面、GIS 地圖，以及在本機執行的 AI 監控語意助理。",
+        "highlights": [
+          "六大功能模組：人臉辨識與屬性分析、IVS 智慧告警與人車計數、車牌辨識 LPR、安全防護與工安偵測、GIS 電子地圖與 2D 平面圖、AI 監控語意助理",
+          "沿用既有 Nx Witness 主機與設定，外掛式安裝，多個案場也能集中管理",
+          "依現場主機選擇加速器：OpenVINO、ONNX Runtime、CUDA / TensorRT",
+          "分析前先做縮放與畫質處理，把等待時間縮到最短"
+        ],
+        "tech": [
+          "Nx Witness SDK",
+          "OpenVINO",
+          "ONNX Runtime",
+          "CUDA / TensorRT",
+          "Python",
+          "C++"
+        ],
+        "urlLabel": "前往 TigerVision AI",
+        "imageAlt": "監控中心多螢幕顯示 AI 偵測框，代表 TigerVision AI 影像分析外掛"
+      },
+      {
+        "id": "tigervms",
+        "index": "02",
+        "kind": "software",
+        "name": "TigerVMS",
+        "subtitle": "AI-TigerSTOR ｜ 影像管理系統（VMS）",
+        "category": "影像管理與錄影",
+        "tagline": "從警衛室電視牆到 64 路 AI 影像管理",
+        "summary": "自行開發的影像管理系統，三個版本對應三種現場：TVWALL 獨立 RTSP 電視牆、LITE 64 路標準買斷，以及加上最多 16 路 AI 與雲端整合的 PRO。LITE 與 PRO 是同一支執行檔，輸入授權就能升級。",
+        "highlights": [
+          "三個版本分工明確：只看畫面的警衛室用 TVWALL、需要錄影用 LITE、需要 AI 分析用 PRO",
+          "背景錄影 Service 關閉視窗仍持續錄影；桌面 Client 負責操作台與電視牆",
+          "時間軸回放、多格同步回放、區域移動搜尋，以及防篡改證據包匯出",
+          "內建 Nx 相容 REST API，TigerVision AI 可直接以熟悉的方式整合分析結果",
+          "攝影機採 ONVIF 唯讀，不修改既有設定；IO / PTZ 寫入一律回覆 403",
+          "Windows 安裝檔與免安裝版、Ubuntu .deb 與 Linux 壓縮檔，套件內附 LGPL 版 FFmpeg"
+        ],
+        "tech": [
+          "Windows / Ubuntu",
+          "ONVIF",
+          "RTSP",
+          "64 路錄影",
+          "Nx 相容 REST API",
+          "FFmpeg LGPL"
+        ],
+        "urlLabel": "前往 TigerVMS",
+        "imageAlt": "電視牆畫面分割顯示多路監控影像，代表 TigerVMS 影像管理系統"
+      },
+      {
+        "id": "keisokuai",
+        "index": "03",
+        "kind": "software",
+        "name": "KeisokuAI",
+        "subtitle": "工業視覺 AI 平台",
+        "category": "工業自動化與量測",
+        "tagline": "在工業電腦上以純 CPU 連續推理",
+        "summary": "在 Windows 與 Ubuntu 工業電腦上，以純 CPU 連續推理讀取儀表、燈號、條碼與現場狀態，並把結果送到 PLC、MQTT、REST 與 VMS。",
+        "highlights": [
+          "十大視覺膠囊：OCR 與文字、七段顯示器、類比指針、條碼 QR、閥門開關、指示燈 LED、有無物件、輸送帶卡料、地面液漏、計數",
+          "ROI 靜態畫面智慧開關，shadow / active 雙模式降低 CPU 負載",
+          "多站點集中管理、多台相機同時輸出，可指定介面語言",
+          "輸出整合 PLC / SCADA、MQTT 發布、Webhook 與 REST、VMS 事件"
+        ],
+        "tech": [
+          "Go",
+          "Intel OpenVINO",
+          "CPU inference",
+          "Windows / Ubuntu",
+          "MQTT / Modbus TCP"
+        ],
+        "urlLabel": "前往 KeisokuAI",
+        "imageAlt": "產線上的機器視覺相機與發光七段顯示器，代表 KeisokuAI 工業視覺平台"
+      },
+      {
+        "id": "kensaeye",
+        "index": "04",
+        "kind": "software",
+        "name": "KensaEye",
+        "subtitle": "工業外觀 AI 檢測",
+        "category": "品質檢測與製程整合",
+        "tagline": "拍一下就會用，免 GPU 的直覺式外觀檢查",
+        "summary": "以 OpenVINO 建置在 CPU 上的外觀檢查方案，現場拍照即可建模，不需要專用 GPU 或大量標註。平均約 7 秒完成建模，單張推論 80–116 ms。",
+        "highlights": [
+          "免 GPU：CPU 推論 80–116 ms，建模約 6–7.8 秒",
+          "雙分支異常檢查：全表面快速篩檢，加上關鍵區域細節判斷",
+          "四種授權方案：KensaEye、KensaEye+、TEXT、Pro，依站點數量與功能選用",
+          "對接 PLC / OPC-UA、MES、SPC 統計製程管制與自動報表"
+        ],
+        "tech": [
+          "OpenVINO",
+          "Intel CPU",
+          "OpenCV",
+          "PLC / OPC-UA",
+          "MES",
+          "SPC"
+        ],
+        "urlLabel": "前往 KensaEye",
+        "imageAlt": "精密金屬件在檢測平台上的微距影像，代表 KensaEye 外觀 AI 檢測"
+      },
+      {
+        "id": "breathfocus",
+        "index": "A",
+        "kind": "algorithm",
+        "name": "BreathFocus™ BSeq",
+        "subtitle": "演算法核心 ｜ C++17 原生黑盒多尺度引擎（4 件專利申請）",
+        "category": "核心演算法 · 4 件專利",
+        "tagline": "任意整數倍率、嚴格零假黑環、多模式跨平台",
+        "summary": "以自有數學公式為基底、用 C++17 打造的原生黑盒運算引擎，支援 2×–64× 任意整數倍率、四種輸出模式與多維光譜量測。四套軟體都套用這套演算法核心；核心公式不對外揭露，結果只透過可驗證的介面輸出。",
+        "highlights": [
+          "四套自研軟體都以它為運算核心，各自透過介面呼叫，核心公式不外流",
+          "2×–64× 任意整數倍率，四種可自訂的輸出模式",
+          "4K 批次處理 2.16× 加速，黑盒質化誤差 6.80%±1.98%",
+          "20 組業界標準與公開資料集交叉實測，公開評測對照",
+          "由核心演算法到外殼元件三層防護，降低核心公式外流的風險"
+        ],
+        "tech": [
+          "C++17",
+          "Linux / Windows / macOS",
+          "Intel · AMD · Apple Silicon",
+          "OpenCL / Metal",
+          "專利申請"
+        ],
+        "urlLabel": "前往 BreathFocus",
+        "imageAlt": "深色背景上的頻譜與波形視覺化，代表 BreathFocus 黑盒運算引擎"
+      }
+    ],
+    "algorithm": {
+      "eyebrow": "Algorithm",
+      "note": "核心演算法 · 與應用軟體分開交付",
+      "coreSpec": "core.spec",
+      "facts": [
+        {
+          "label": "專利申請",
+          "value": "4 件"
+        },
+        {
+          "label": "請求項",
+          "value": "64 項"
+        },
+        {
+          "label": "整數倍率",
+          "value": "2×–64×"
+        },
+        {
+          "label": "輸出模式",
+          "value": "4 種"
+        }
+      ],
+      "coreNote": "核心公式不對外揭露，對外只提供介面與量測結果；四套軟體皆以介面方式呼叫這套引擎。",
+      "splitLabel": "Software × Algorithm",
+      "splitNote": "軟體負責介面、系統整合與現場交付；演算法負責數學核心。兩者分開維護、分開授權，所以上面四套軟體可以各自更新，而運算核心仍然是同一套。",
+      "ctaPatents": "四件專利申請"
+    },
+    "hardware": {
+      "index": "H",
+      "eyebrow": "Brand & hardware",
+      "title": "AI-TigerSTOR 硬體：從機房到案場的一體交付",
+      "lead": "軟體不是裝在別人的機器上就好。TigerNAS 與 TigerBOX 兩個產品線，讓儲存、運算與 AI 分析用同一套架構交付：機房放 EVX 或 BRX，案場放 TigerNAS-8，小站點用 TigerBOX 就近處理。",
+      "cta": "前往 AI-TigerSTOR",
+      "layers": [
+        {
+          "id": "hub",
+          "label": "01 / 機房核心",
+          "title": "總部與機房",
+          "models": "TigerNAS-EVX · TigerNAS-BRX",
+          "icon": "ri-server-line",
+          "description": "集中錄影與儲存、授權控管、跨站台連線與備份。EVX 同時是防火牆與對外服務入口，多個案場的主機狀態在同一個介面就能看到。"
+        },
+        {
+          "id": "site",
+          "label": "02 / 案場主機",
+          "title": "分支與案場",
+          "models": "TigerNAS-8 · TigerNAS-BRX",
+          "icon": "ri-hard-drive-3-line",
+          "description": "就地錄影與 AI 分析，不依賴骨幹頻寬。EVX 可合併多台機器成為一套大系統，分支各自運算、總部集中管理，經費也能分階段投入。"
+        },
+        {
+          "id": "edge",
+          "label": "03 / 邊緣節點",
+          "title": "小型與邊緣站點",
+          "models": "TigerBOX F1 · G1",
+          "icon": "ri-cpu-line",
+          "description": "店面、社區入口、產線機台或車載環境。機身小、可放進天花板或配電箱，NPU 與 PoE 供電讓攝影機就近接上就開始分析。"
+        }
+      ],
+      "products": [
+        {
+          "id": "tigernas-evx",
+          "name": "TigerNAS-EVX",
+          "series": "機房核心",
+          "role": "企業級 AI 超融合儲存伺服器",
+          "summary": "系列旗艦。以 ZFS 三維混合加速架構（SLOG / L2ARC / Metadata）把運算、儲存與網路放進 2U 50cm 的機箱，內建 OPNsense 企業防火牆，一台機器同時扮演 VMS 主機、儲存陣列與路由器。",
+          "specs": [
+            {
+              "label": "形式",
+              "value": "2U 機架式 · 50cm 深"
+            },
+            {
+              "label": "架構",
+              "value": "ZFS 三維混合加速"
+            },
+            {
+              "label": "整合",
+              "value": "運算 / 儲存 / 網路虛擬化"
+            },
+            {
+              "label": "網路",
+              "value": "內建 OPNsense 防火牆 · VPN / VLAN"
+            }
+          ],
+          "url": "https://aitigerstor.com/products/tigernas",
+          "urlLabel": "TigerNAS 系列"
+        },
+        {
+          "id": "tigernas-brx",
+          "name": "TigerNAS-BRX",
+          "series": "可配置平台",
+          "role": "19 吋 2U 8-Bay AI 邊緣運算平台",
+          "summary": "伺服器之軀、工作站之魂。Bartlett Lake-S 醫療級處理器、4 個 ECC / Non-ECC 記憶體插槽、8 顆熱抽取硬碟；PCIe 可選 HAILO-8、NVIDIA 加速卡或硬體 RAID 卡，電源單顆或雙備援，依專案配置。",
+          "specs": [
+            {
+              "label": "機箱",
+              "value": "19 吋 2U · 深 52cm · 可上鎖前蓋"
+            },
+            {
+              "label": "記憶體",
+              "value": "4 DIMM · ECC / Non-ECC 皆支援"
+            },
+            {
+              "label": "網路",
+              "value": "3× 2.5GbE + 1× PoE + vPro"
+            },
+            {
+              "label": "硬碟 / 電源",
+              "value": "8-Bay 熱抽取（單顆 30TB）· 單或雙 PSU"
+            }
+          ],
+          "url": "https://aitigerstor.com/products/tigernas",
+          "urlLabel": "TigerNAS 系列"
+        },
+        {
+          "id": "tigernas-8",
+          "name": "TigerNAS-8",
+          "series": "入門 AI 邊緣",
+          "role": "AI 邊緣運算與儲存伺服器",
+          "summary": "以 Intel i5-1145G7E 與 Iris Xe 內顯跑 OpenVINO，不必加裝獨立顯示卡就能做 AI 推論；8 顆熱抽取硬碟支援獨立儲存、自動備份與軟體 RAID 5/6，最大 160TB，4 路 HDMI 直接拉出監看、AI 儀表板、回放與系統狀態四個畫面。",
+          "specs": [
+            {
+              "label": "處理器",
+              "value": "Intel Core i5-1145G7E（4C / 8T）"
+            },
+            {
+              "label": "記憶體",
+              "value": "32GB DDR4"
+            },
+            {
+              "label": "硬碟",
+              "value": "8-Bay 熱抽取 · 最高 160TB · RAID 5/6"
+            },
+            {
+              "label": "顯示 / AI",
+              "value": "4× HDMI 獨立輸出 · 可選 HAILO-8（26 TOPS）"
+            }
+          ],
+          "url": "https://aitigerstor.com/products/tigernas",
+          "urlLabel": "TigerNAS 系列"
+        },
+        {
+          "id": "tigerbox",
+          "name": "TigerBOX",
+          "series": "分支邊緣",
+          "role": "輕巧型邊緣 AI 運算與儲存設備",
+          "summary": "分支據點與小型案場用的迷你主機，出廠即預載 Nx Witness、CVIDIA-RT、OPNsense、Cockpit、Node-RED 等軟體堆疊，通電即可上線。F1 內建 8 埠 PoE 可直接供電給攝影機；G1 為全鋁無風扇工業機種，支援寬溫與抗震。",
+          "specs": [
+            {
+              "label": "F1",
+              "value": "Core i3-12100E · 16GB DDR5 · 2.5G×2 + PoE×8"
+            },
+            {
+              "label": "G1",
+              "value": "Core i3-1320P · 16GB DDR5 · 全鋁無風扇"
+            },
+            {
+              "label": "儲存",
+              "value": "抽取式硬碟（F1 3.5 吋 ×1 / G1 2.5 吋 ×2）"
+            },
+            {
+              "label": "擴充",
+              "value": "可外接 HAILO-8 AI 加速卡"
+            }
+          ],
+          "url": "https://aitigerstor.com/products/tigerbox",
+          "urlLabel": "TigerBOX 系列"
+        }
+      ],
+      "deploymentEyebrow": "Deployment",
+      "deploymentTitle": "導入流程：把硬體、軟體與授權一次交付",
+      "disclaimer": "硬體規格與供貨配置依專案需求與原廠公告為準，實際出貨以報價單為準。",
+      "steps": [
+        {
+          "step": "01",
+          "title": "現場勘查與容量估算",
+          "description": "確認路數、錄影天數、AI 功能與既有網路架構，先算出儲存、頻寬與運算需求。"
+        },
+        {
+          "step": "02",
+          "title": "硬體與軟體搭配選型",
+          "description": "依案場規模在 TigerNAS 與 TigerBOX 之間選型，決定加速器、電源與硬碟配置。"
+        },
+        {
+          "step": "03",
+          "title": "出廠預載與授權綁定",
+          "description": "系統、VMS、AI 模組與授權在出貨前完成設定，到現場不必重新建置。"
+        },
+        {
+          "step": "04",
+          "title": "到場安裝與交接",
+          "description": "攝影機接入、頻道與 AI 規則調校、操作教育訓練，並交付可維護的設定文件。"
+        }
+      ]
+    },
+    "contact": {
+      "title": "想在你的案場測試其中一套？",
+      "description": "四套軟體都已有可下載或可申請試用的版本，硬體也能一起搭配出貨。若你正在評估監控 AI、產線檢測、演算法授權或整機導入，可以直接來信說明場景，我會先判斷可行性再談下一步。"
+    }
+  },
+  "casesPage": {
+    "header": {
+      "eyebrow": "Case notes",
+      "index": "03",
+      "title": "三個案場，三種「不能出錯」",
+      "description": "金融單位的六個月錄影、校園的緊急求救、以及 RAID 故障後的資料救援。三件事看起來不同，處理順序其實相通：先把風險說清楚，再讓系統有接手的人，最後才談功能。",
+      "meta": [
+        {
+          "label": "Cases",
+          "value": "3 則"
+        },
+        {
+          "label": "Span",
+          "value": "約 25 年"
+        },
+        {
+          "label": "Focus",
+          "value": "長時間錄影 / 整合 / 救援"
+        },
+        {
+          "label": "Format",
+          "value": "情境＋處理順序"
+        }
+      ]
+    },
+    "origin": {
+      "eyebrow": "Background",
+      "title": "從六個月的錄影開始，一路走到救援中心",
+      "lead": "這三則案例不是獨立的三件事，而是同一條線上的三個階段：先把錄影做到六個月，再讓它不能斷，最後把救不回來的部分也接住。",
+      "phases": [
+        {
+          "no": "01",
+          "period": "約 25 年前 · 起點",
+          "title": "最簡化設備下的六個月錄影",
+          "description": "當時的起點很單純：客戶要的就是六個月的長時間錄影。做法上選擇先把設備數量、耗電與機櫃空間壓到最低，用架構與設定而不是堆硬體來達成保留天數；也因為設備單純，後續的維護與擴充反而留得住彈性。"
+        },
+        {
+          "no": "02",
+          "period": "之後數年 · 市場需求",
+          "title": "容錯與備份變成標準配備",
+          "description": "需求慢慢從「錄得到」變成「不能斷」。長時間錄影之外，容錯與備份陸續成為基本要求：硬碟、電源、主機到錄影服務逐層安排接手，備份也開始以還原得回來為前提設計，而不是先看容量。"
+        },
+        {
+          "no": "03",
+          "period": "同期開始 · 後端支援",
+          "title": "自建救援中心與超大數位儲存池",
+          "description": "容錯儲存設備在市場上已有很長時間，但多數廠商與操作人員並不了解其中原理，常常因為操作錯誤，或為了配合標準作業流程，反而讓資料在處理過程中無預期損毀。那段時間我們以自己的 knowhow 自建資料救援中心與超大數位儲存池，服務自有客戶，也承接部分外包客戶的救援與轉存。"
+        }
+      ],
+      "note": "以上為處理原則與順序的整理，不含客戶名稱與可識別的案場資訊；容量、天數等數字為規劃階段實際估算的範圍，非固定規格。"
+    },
+    "list": {
+      "eyebrow": "Case notes · 03",
+      "title": "三個案例",
+      "lead": "每一則都寫了情境、當時的限制條件、處理原則，以及實際的處理順序。順序通常比工具更決定結果。",
+      "openLabel": "看完整說明"
+    },
+    "detail": {
+      "backLabel": "回案例列表",
+      "sceneEyebrow": "Situation",
+      "sceneTitle": "情境",
+      "constraintsLabel": "當時的限制條件",
+      "approachLabel": "處理原則",
+      "processEyebrow": "Sequence",
+      "processTitle": "處理順序",
+      "processLead": "順序本身常常比工具更關鍵：先保護現場，再判斷問題，最後才是修復與驗證。",
+      "outcomeEyebrow": "Result",
+      "outcomeTitle": "做到什麼程度",
+      "noteLabel": "誠實說明",
+      "factsLabel": "概要",
+      "relatedEyebrow": "Related",
+      "relatedTitle": "對應的經歷項目",
+      "relatedLabel": "這段經歷的來源",
+      "trackLink": "在學經歷頁看完整清單",
+      "prevLabel": "上一則",
+      "nextLabel": "下一則"
+    },
+    "cases": [
+      {
+        "id": "finance-recording",
+        "index": "C-01",
+        "name": "金融單位長時間錄影",
+        "subtitle": "六個月不中斷，先假設設備一定會壞",
+        "category": "長時間錄影 · 容錯 · 備份",
+        "tagline": "錄影的完成標準不是錄到，而是六個月後還調得到",
+        "scene": [
+          "金融單位的錄影需求通常不是「錄得到」就好。畫面可能在事發數週、甚至數個月後才被要求調閱，因此任何一段中斷，都等於證據上的缺口。",
+          "這類機房多半不是為錄影設計的：空間有限、市電與空調條件固定，既有主機也不能任意停機。",
+          "真正難的是汰換。硬碟會壞、服務要更新，但這些動作都必須在錄影不中斷的前提下完成。"
+        ],
+        "constraints": [
+          "保留天數至少六個月，且不得有無法解釋的中斷",
+          "既有主機、頻道與操作流程不能重來",
+          "硬碟抽換與服務更新只能在不影響錄影的時段進行",
+          "事後調閱需要可追溯的時間軸與匯出紀錄"
+        ],
+        "approach": [
+          "把單點故障視為一定會發生，逐層安排接手，而不是靠一台高規格設備撐住全部",
+          "容量與頻寬先算清楚，再談功能，避免驗收時才發現天數不足",
+          "備份方式以「還原得回來」為判斷標準，而不是以備份容量大小"
+        ],
+        "steps": [
+          {
+            "step": "01",
+            "title": "先把六個月算出來",
+            "description": "依路數、碼率、位移量與錄影模式估算容量，保留合理緩衝；同時把回放、匯出與調閱需求一併納入，而不是只看總天數。"
+          },
+          {
+            "step": "02",
+            "title": "分層容錯：硬碟、電源、主機、服務",
+            "description": "由下而上安排接手：磁碟層用容錯與熱備，電源與主機避開單點，錄影服務獨立於操作介面，關閉視窗或前端異常都不影響錄影。"
+          },
+          {
+            "step": "03",
+            "title": "備份與轉存",
+            "description": "重要頻道與關鍵期間另外留存，分層與異地並行；備份週期、還原驗證與保存期限寫進維運流程，必要時轉存到自建儲存池。"
+          },
+          {
+            "step": "04",
+            "title": "不中斷的汰換與驗證",
+            "description": "硬碟抽換與服務更新安排在可控制的時段，完成後確認時間軸連續、沒有缺口，並留下更換紀錄，讓日後的查調說得清楚。"
+          },
+          {
+            "step": "05",
+            "title": "交接與查調流程",
+            "description": "把調閱方式、帳號權限、證據匯出與保存期限寫成文件，值班人員照著就能完成，不必每次回頭找工程師。"
+          }
+        ],
+        "outcome": [
+          "錄影以「可被調閱」為完成標準：六個月內的畫面能沿時間軸連續找到。",
+          "硬碟或服務更換後不留缺口，事件發生時不必解釋「那一段為什麼沒有」。"
+        ],
+        "note": "天數與容量是算出來的，不是宣稱的。實際可保留天數會隨路數、碼率與位移量變動，這些數字在規劃階段就會先講明，避免驗收時才調整期待。",
+        "facts": [
+          {
+            "label": "保留目標",
+            "value": "6 個月"
+          },
+          {
+            "label": "容錯層級",
+            "value": "4 層"
+          },
+          {
+            "label": "備份",
+            "value": "分層＋異地"
+          },
+          {
+            "label": "汰換",
+            "value": "不中斷錄影"
+          }
+        ],
+        "trackRefs": [
+          "01",
+          "02",
+          "03"
+        ]
+      },
+      {
+        "id": "campus-sos",
+        "index": "C-02",
+        "name": "校園緊急求救整合",
+        "subtitle": "按下去之後，位置、畫面與處理紀錄要同時到位",
+        "category": "校園整合 · 事件通報",
+        "tagline": "事件發生時需要的不是更多畫面，而是哪一棟、哪一層、誰在處理",
+        "scene": [
+          "校園的求救系統很少是獨立的一套。一端是廁所、走廊、停車場與操場的實體按鈕與對講機，另一端是警衛室的監看畫面與通報流程。",
+          "設備新舊混雜：不同年度、不同品牌、不同世代的攝影機與主機同時在跑；使用者則包含警衛、教官、總務與老師。",
+          "事件發生時，現場最缺的往往不是畫面數量，而是位置與處理狀態。"
+        ],
+        "constraints": [
+          "既有攝影機與主機無法一次全面更換",
+          "求救事件必須與位置、影像對得起來",
+          "值班人員會輪替，操作要能在幾分鐘內教會",
+          "事件結束後仍需可追溯：誰按、何時、誰處理、結果如何"
+        ],
+        "approach": [
+          "以事件為主軸，而不是以設備為主軸：按鈕、對講與影像都掛在同一個事件上",
+          "能用標準協定接的就沿用，整合優先於替換",
+          "畫面只留事件當下真正會看的資訊，其餘收在後面"
+        ],
+        "steps": [
+          {
+            "step": "01",
+            "title": "盤點點位與動線",
+            "description": "列出所有求救點位、既有攝影機的覆蓋範圍、警衛室位置與通報動線，先找出「有點位但沒有畫面」與「有畫面卻不知道在哪」的地方。"
+          },
+          {
+            "step": "02",
+            "title": "定義事件與畫面的對應",
+            "description": "每個求救點對應一組預設畫面與位置描述，事件觸發時自動帶出，不讓值班人員在數十路畫面裡手動翻找。"
+          },
+          {
+            "step": "03",
+            "title": "整合通訊與既有系統",
+            "description": "以標準協定接入按鈕、對講與既有 VMS，必要時用 IO 或事件介面橋接；新舊設備並存也能運作，不必整套換掉。"
+          },
+          {
+            "step": "04",
+            "title": "通報與處理紀錄",
+            "description": "事件同時產生通知與處理紀錄：時間、點位、處理人與結果。事後可以查，也能統計熱點，回頭調整點位配置與巡邏路線。"
+          },
+          {
+            "step": "05",
+            "title": "訓練與實地演練",
+            "description": "用實際案例走一次完整流程，確認在沒有工程師在場時，值班人員也能獨立完成判斷與通報。"
+          }
+        ],
+        "outcome": [
+          "事件發生時，警衛室同時看到位置與畫面，通報與處理紀錄自動留存。",
+          "新舊設備並存仍可運作，後續擴充只要新增點位，不必重做主機。"
+        ],
+        "note": "各校的通報規章不同，這部分不套用固定標準；系統只負責讓既有的流程跑得順。點位配置與紀錄欄位也會依學校的實際需求調整。",
+        "facts": [
+          {
+            "label": "整合對象",
+            "value": "按鈕 / 對講 / 影像"
+          },
+          {
+            "label": "事件對應",
+            "value": "點位 → 預設畫面"
+          },
+          {
+            "label": "紀錄",
+            "value": "時間 · 位置 · 處理人"
+          },
+          {
+            "label": "擴充",
+            "value": "新增點位即可"
+          }
+        ],
+        "trackRefs": [
+          "04",
+          "05"
+        ]
+      },
+      {
+        "id": "raid-recovery",
+        "index": "C-03",
+        "name": "RAID 與儲存救援",
+        "subtitle": "先確認能救回多少，再動手",
+        "category": "資料救援 · RAID · 轉存",
+        "tagline": "多數資料不是壞在硬碟，而是壞在後來的處理方式",
+        "scene": [
+          "容錯儲存設備在市場上已有很長時間，但多數廠商與操作人員並不了解其中原理。故障發生時，常見的處理是直接重建、強制上線或逐顆更換，原本還有機會救回的資料，就在這些步驟裡變成不可救。",
+          "錄影資料又比一般檔案麻煩：單檔大、寫入連續、索引與資料庫彼此相依，救援不是把硬碟讀出來就結束。",
+          "那段時間我們以自己的 knowhow 自建資料救援中心與超大數位儲存池，除了自有客戶，也承接部分外包客戶的救援與轉存。"
+        ],
+        "constraints": [
+          "原始硬碟是第一現場，任何寫入都可能讓情況更糟",
+          "RAID 參數、硬碟順序與離線時間往往不完整",
+          "客戶真正想知道的是「什麼時候可以恢復錄影」",
+          "有些損毀已不可逆，必須先說清楚"
+        ],
+        "approach": [
+          "動手前先說明能救回多少與風險，不用「應該可以」帶過",
+          "先做鏡像，所有修復都在副本上進行",
+          "以可回放的錄影為交付標準，而不是救回的檔案數量"
+        ],
+        "steps": [
+          {
+            "step": "01",
+            "title": "停止操作，保護現場",
+            "description": "第一步通常是請客戶停止重建、初始化與任何寫入，把整組硬碟原樣保留。這一步常決定後面還有沒有東西可救。"
+          },
+          {
+            "step": "02",
+            "title": "判斷故障類型",
+            "description": "分辨問題在硬碟本身、RAID 結構、檔案系統，還是索引與資料庫層；必要時逐顆檢測壞軌與健康狀態，而不是一次全上。"
+          },
+          {
+            "step": "03",
+            "title": "重建參數與順序",
+            "description": "推回 RAID 層級、區塊大小、硬碟順序與離線時間，先以唯讀方式虛擬掛載驗證，確認結構正確才繼續往下。"
+          },
+          {
+            "step": "04",
+            "title": "鏡像與副本作業",
+            "description": "全數硬碟先做鏡像，後續修復都在副本上進行，原始硬碟不再寫入，避免二次傷害。"
+          },
+          {
+            "step": "05",
+            "title": "導出與可回放驗證",
+            "description": "匯出後用實際播放器與時間軸確認可回放，並把修復範圍、缺損段落誠實列出，而不是只說「已盡力」。"
+          },
+          {
+            "step": "06",
+            "title": "轉存與下次的預防",
+            "description": "救回的資料轉存到儲存池或客戶指定位置，同時說明下次如何避免同樣的損毀：備份方式、操作習慣與汰換時機。"
+          }
+        ],
+        "outcome": [
+          "交付的是可回放的錄影，加上一份缺損清單。",
+          "原始硬碟全程保持唯讀，必要時可以回到第一現場重新嘗試。"
+        ],
+        "note": "這類工作沒有百分之百。能救回多少、需要多久，會在動手前說清楚；若判斷不樂觀，也會直接說明，而不是先收費再說。",
+        "facts": [
+          {
+            "label": "作業原則",
+            "value": "先鏡像再修復"
+          },
+          {
+            "label": "判斷範圍",
+            "value": "硬碟→RAID→索引"
+          },
+          {
+            "label": "交付",
+            "value": "可回放＋缺損清單"
+          },
+          {
+            "label": "服務對象",
+            "value": "自有＋外包客戶"
+          }
+        ],
+        "trackRefs": [
+          "11",
+          "12"
+        ]
+      }
+    ],
+    "contact": {
+      "title": "你的案場也遇到類似狀況？",
+      "description": "長時間錄影、校園求救整合、儲存故障與資料救援，都可以直接來信說明現況；我會先判斷可行性與風險，再談下一步。"
+    }
+  },
+  "patentsPage": {
+    "header": {
+      "eyebrow": "Intellectual property",
+      "index": "04",
+      "title": "四件台灣發明專利申請，64 項請求項",
+      "description": "四套自研軟體之中，BreathFocus 的核心演算法以四件台灣發明專利提出申請。以下為各申請案的技術方向摘要；實際權利範圍以正式說明書與主管機關審查結果為準。",
+      "meta": [
+        {
+          "label": "Country",
+          "value": "台灣"
+        },
+        {
+          "label": "Applications",
+          "value": "4 件"
+        },
+        {
+          "label": "Claims",
+          "value": "64 項"
+        },
+        {
+          "label": "Protection",
+          "value": "3 層"
+        }
+      ]
+    },
+    "list": {
+      "eyebrow": "Applications",
+      "title": "四件申請案",
+      "lead": "點選各列可展開技術方向說明。請求項數字為各案已送件的數量。",
+      "claimsSuffix": "claims"
+    },
+    "cases": [
+      {
+        "id": "separation",
+        "code": "A",
+        "title": "影像實體分離與前處理架構",
+        "claims": 21,
+        "focus": "前處理與架構",
+        "summary": "把影像中的實體、背景與座標關係拆開處理，讓後續檢測不必在單一資料流上反覆重算，是整套引擎的架構基礎。",
+        "points": [
+          "以實體為單位切分運算範圍，降低跨模組耦合",
+          "前處理與檢測階段可分離替換，不影響核心輸出",
+          "同一個案場可依硬體等級調整運算深度"
+        ]
+      },
+      {
+        "id": "spectrum",
+        "code": "B",
+        "title": "多維光譜量測與重建方法",
+        "claims": 15,
+        "focus": "量測方法",
+        "summary": "以多維光譜資料重建量化結果，處理重複紋理、色偏與雜訊干擾下仍要維持量測一致性的問題。",
+        "points": [
+          "多維資料同步取樣，減少單一視角的誤判",
+          "重建流程可回溯，量測結果具可驗證性",
+          "適用於需要穩定輸出一致判定的檢測情境"
+        ]
+      },
+      {
+        "id": "blackbox",
+        "code": "C",
+        "title": "核心運算黑盒與驗證輸出",
+        "claims": 14,
+        "focus": "智財保護",
+        "summary": "核心運算不直接對外揭露，只輸出具驗證依據的結果。這是四套軟體可以對外合作、又不至於交出核心公式的關鍵設計。",
+        "points": [
+          "核心與外殼分離，授權以功能為單位而非原始碼",
+          "輸出可被第三方評測與對照，維持可信度",
+          "搭配營業秘密與商標，形成三層保護"
+        ]
+      },
+      {
+        "id": "recursive",
+        "code": "D",
+        "title": "遞迴運算與倍率控制",
+        "claims": 14,
+        "focus": "效能與倍率",
+        "summary": "以遞迴結構處理重複性運算與倍率調整，讓任意整數倍率（2×–64×）能在同一套流程中完成，而不必為每個倍率另建模型。",
+        "points": [
+          "倍率調整不需重新建立運算鏈",
+          "重複運算可重用中間結果，降低整體耗時",
+          "跨平台（x86 / ARM）維持一致行為"
+        ]
+      }
+    ],
+    "protection": {
+      "eyebrow": "Protection",
+      "title": "專利之外，還有兩層",
+      "lead": "專利保護的是「方法」，但實作細節仍需要另外守住。因此每一套軟體都採用同樣的三層結構。",
+      "items": [
+        {
+          "icon": "ri-shield-keyhole-line",
+          "title": "演算法專利",
+          "description": "把架構與方法寫進專利請求項，讓技術方向本身受到保護，而不是只靠程式碼保密。"
+        },
+        {
+          "icon": "ri-lock-2-line",
+          "title": "黑盒核心",
+          "description": "核心運算以黑盒形式交付，對外只提供可驗證的輸入輸出介面，降低公式外流風險。"
+        },
+        {
+          "icon": "ri-award-line",
+          "title": "營業秘密與商標",
+          "description": "未公開的實作細節留在內部，產品名稱與識別以商標固化，形成第三層防護。"
+        }
+      ]
+    },
+    "note": "以上為台灣發明專利申請案之技術方向摘要，實際權利範圍與核准內容以專利說明書及主管機關審查結果為準。",
+    "noteExtra": "本頁共涵蓋 4 件申請案、合計 64 項請求項，內容為技術方向摘要，不構成權利範圍之解釋。",
+    "contact": {
+      "title": "想了解專利內容或談授權？",
+      "description": "若需要進一步的技術交流、專利範圍說明，或評估授權與合作的可能，歡迎來信，我會依情況提供可公開的資料。"
+    }
+  },
+  "experiencePage": {
+    "header": {
+      "eyebrow": "Profile",
+      "index": "05",
+      "title": "25 年監控系統經驗，加上化工與資管的雙背景",
+      "description": "從板橋國小到臺北商業技術學院資訊管理系，求學路徑跨了理工與管理；出社會後在監控系統領域待了大約 25 年，再一路把現場問題變成自己寫的軟體與專利申請。",
+      "meta": [
+        {
+          "label": "Experience",
+          "value": "約 25 年"
+        },
+        {
+          "label": "Education",
+          "value": "5 個階段"
+        },
+        {
+          "label": "Products",
+          "value": "4 套軟體 + 1 演算法"
+        },
+        {
+          "label": "Patents",
+          "value": "4 件申請"
+        }
+      ]
+    },
+    "experience": {
+      "eyebrow": "Experience",
+      "years": "25",
+      "yearsUnit": "年",
+      "title": "監控系統服務經驗",
+      "paragraphs": [
+        "從攝影機、錄影主機的安裝設定做起，涵蓋案場規劃、系統整合、故障排除與長期維運。長時間待在第一線，讓我熟悉現場真正的限制：網路、電力、既有設備，以及不能停機的壓力。",
+        "這些限制後來成為這四套軟體的設計前提：能在既有主機上執行、能離線運作、能以 CPU 推論、能與既有系統對接。"
+      ],
+      "highlights": [
+        {
+          "title": "監控系統服務｜約 25 年",
+          "description": "從攝影機與錄影主機的安裝設定開始，累積案場規劃、系統整合、故障排除與長期維運的經驗。這段時間看見的現場問題，後來成為這四套軟體的題目來源。"
+        },
+        {
+          "title": "自研軟體｜四套，其中一套是專利演算法",
+          "description": "TigerVision AI、TigerVMS、KeisokuAI、KensaEye 是應用軟體，四套都以自有數學公式為基底，並在內部套用 BreathFocus™ BSeq 演算法核心；核心本身則另外以四件台灣發明專利提出申請。架構設計與實作都由我自行完成。"
+        },
+        {
+          "title": "硬體整合｜TigerNAS · TigerBOX",
+          "description": "AI-TigerSTOR 品牌下的 TigerNAS（EVX / BRX / 8）與 TigerBOX（F1 / G1）由我參與規劃與導入：機房放 EVX 或 BRX，案場放 NAS-8，小站點用 TigerBOX，出廠前完成系統、授權與 AI 模組設定，進場直接安裝與調校。"
+        },
+        {
+          "title": "智慧財產｜四件發明專利申請",
+          "description": "針對核心演算法架構自行撰寫台灣發明專利申請，合計 64 項請求項，並以黑盒交付、營業秘密與商標形成多層保護。"
+        }
+      ]
+    },
+    "track": {
+      "eyebrow": "Monitoring track · 25 yrs",
+      "title": "25 年監控經歷，比較常被問到的 15 件事",
+      "lead": "這些不是產品規格，是在案場被問出來的題目。規模有大有小，原則倒是相通：先讓系統穩得住，再來談功能。列表沒有刻意寫得漂亮，只是把做過的整理成一份可以對照的清單。其中三項另外寫成案例說明，卡片右上角有箭頭的可以直接點進去看情境與處理順序。",
+      "groups": [
+        {
+          "id": "finance",
+          "label": "01 / 金融機構",
+          "title": "長時間錄影與備援",
+          "lead": "錄影不能停、畫面日後可能被調閱的環境，容量與故障處理都得在開工前講清楚。",
+          "items": [
+            {
+              "no": "01",
+              "caseId": "finance-recording",
+              "title": "長時間錄影規劃",
+              "description": "以連續寫入為前提設計，把保留天數、容量、回放與查調需求先算完，避免驗收時才發現天數不夠。"
+            },
+            {
+              "no": "02",
+              "title": "長時間錄影容錯",
+              "description": "把單點故障視為一定會發生：硬碟、電源、主機到錄影服務逐層安排接手，讓一顆硬碟出問題不至於中斷整段錄影。"
+            },
+            {
+              "no": "03",
+              "title": "長時間錄影備份",
+              "description": "分層與異地備份並行，選備份方式時先想「還原得回來嗎」，備份週期與還原驗證也一併寫進維運流程。"
+            }
+          ]
+        },
+        {
+          "id": "education-site",
+          "label": "02 / 校園與教育場域",
+          "title": "設備整合與流程支援",
+          "lead": "校園與補習班的設備新舊混雜、使用者也不只一種，整合時要考慮的是誰在看、怎麼用。",
+          "items": [
+            {
+              "no": "04",
+              "title": "校園各式設備整合",
+              "description": "以標準協定與既有系統對接，讓不同品牌、不同世代的攝影機與主機能在同一個介面管理，不必一次全部換掉。"
+            },
+            {
+              "no": "05",
+              "caseId": "campus-sos",
+              "title": "緊急求救整合",
+              "description": "把求救按鈕、對講與影像事件串在一起，事件發生時同時看到位置、畫面與處理紀錄，事後也查得回去。"
+            },
+            {
+              "no": "06",
+              "title": "補習班補課系統",
+              "description": "依補課流程安排錄影、排程與調閱權限，讓補課內容能被準時產出、方便查找，也保留保存期限的界線。"
+            }
+          ]
+        },
+        {
+          "id": "engineering",
+          "label": "03 / 影像與網路工程",
+          "title": "畫面品質、編碼與環境限制",
+          "lead": "很多「系統不穩」其實是畫面或網路先出了問題，這幾項通常要先排除。",
+          "items": [
+            {
+              "no": "07",
+              "title": "LED 發光體不閃爍",
+              "description": "處理 LED 顯示器與燈具在攝影機下的頻閃與色偏，從曝光、快門與取樣設定下手，讓字幕與燈號穩定可讀。"
+            },
+            {
+              "no": "13",
+              "title": "MJPG / MPEG-4 / H.264 / H.265 壓縮",
+              "description": "依儲存天數、頻寬與畫質需求選擇編碼與碼率，控制檔案大小的同時，保留查證時真正需要的細節。"
+            },
+            {
+              "no": "14",
+              "title": "網路拓樸規劃",
+              "description": "從骨幹、VLAN、供電到頻寬估算，把監控流量與辦公流量分開，日後擴充時不必重新拉一次架構。"
+            },
+            {
+              "no": "08",
+              "title": "機櫃空間受限的替代方案",
+              "description": "電信機櫃深度與散熱都有限時，以短機身、邊緣運算與外部儲存取代傳統伺服器，在小空間裡維持完整功能。"
+            }
+          ]
+        },
+        {
+          "id": "nx-ai",
+          "label": "04 / NX VMS 與 AI",
+          "title": "在既有架構上加值",
+          "lead": "客戶通常不想換掉已經在用的主機，所以原則是疊上去，而不是重來一次。",
+          "items": [
+            {
+              "no": "09",
+              "title": "NX VMS 前端 AI 整合",
+              "description": "以 SDK 在 Nx Witness 既有畫面上疊加分析結果，不更動原有錄影與操作習慣，人員訓練的成本也跟著降低。"
+            },
+            {
+              "no": "10",
+              "title": "NX VMS 伺服器端 AI 外掛",
+              "description": "把分析放在伺服器端集中管理，多站點的模型與運算資源一處維護，前端只負責看結果，主機負載也比較好掌握。"
+            }
+          ]
+        },
+        {
+          "id": "storage",
+          "label": "05 / 儲存與救援",
+          "title": "壞掉之後還能救回多少",
+          "lead": "這類工作沒有百分之百，能做的是一步步縮小損害，並在動手前把風險說明白。",
+          "items": [
+            {
+              "no": "11",
+              "title": "HDD 磁區邏輯故障 / 損毀還原",
+              "description": "從檔案系統與磁區結構判斷故障類型，盡量在不破壞原始資料的前提下取回錄影，必要時先做鏡像再作業。"
+            },
+            {
+              "no": "12",
+              "caseId": "raid-recovery",
+              "title": "RAID 故障 / 損毀還原",
+              "description": "推回 RAID 參數與硬碟順序，處理多顆硬碟先後故障的情況；能救回多少會先誠實說明，再開始處理。"
+            }
+          ]
+        }
+      ],
+      "note": "族繁不及備載。上面是比較常被問到的幾項，其餘的多半是同一批問題的變化型；與其說擅長，不如說這些年剛好都在處理同一類事，還在學。"
+    },
+    "education": {
+      "eyebrow": "Education",
+      "title": "學歷",
+      "lead": "依就學階段排序",
+      "items": [
+        {
+          "stage": "小學",
+          "school": "板橋國小",
+          "department": "",
+          "note": "啟蒙階段的基礎學習"
+        },
+        {
+          "stage": "中學",
+          "school": "恆毅中學",
+          "department": "",
+          "note": "建立理科與實作的興趣"
+        },
+        {
+          "stage": "高中",
+          "school": "建國中學補校",
+          "department": "",
+          "note": "完成高中學業"
+        },
+        {
+          "stage": "專科",
+          "school": "高雄應用科技大學",
+          "department": "化學工程科",
+          "note": "開始接觸電腦與網路，並取得電腦軟體應用乙級證照"
+        },
+        {
+          "stage": "技術學院",
+          "school": "臺北商業技術學院",
+          "department": "資訊管理系",
+          "note": "跨入資訊系統規劃與管理，成為後續軟體研發的起點"
+        }
+      ]
+    },
+    "capabilities": {
+      "eyebrow": "Capabilities",
+      "title": "專業能力",
+      "groups": [
+        {
+          "title": "系統與整合",
+          "items": [
+            "NVR / VMS 建置",
+            "案場規劃與驗收",
+            "攝影機與網路配置",
+            "跨系統事件串接"
+          ]
+        },
+        {
+          "title": "影像與 AI",
+          "items": [
+            "人臉辨識",
+            "車牌辨識 LPR",
+            "物件偵測與計數",
+            "工業外觀檢測",
+            "OCR / 條碼讀取"
+          ]
+        },
+        {
+          "title": "程式與平台",
+          "items": [
+            "C++17",
+            "Go",
+            "Python",
+            "OpenVINO",
+            "ONNX Runtime",
+            "CUDA / TensorRT"
+          ]
+        },
+        {
+          "title": "工業通訊",
+          "items": [
+            "PLC / SCADA",
+            "Modbus TCP",
+            "OPC-UA",
+            "MQTT",
+            "REST / Webhook",
+            "MES / SPC"
+          ]
+        }
+      ],
+      "languagesLabel": "Languages",
+      "languages": [
+        {
+          "label": "中文（繁體）",
+          "value": "母語"
+        },
+        {
+          "label": "English",
+          "value": "技術文件閱讀與撰寫"
+        }
+      ],
+      "alsoLabel": "Also doing",
+      "also": [
+        "專利說明書與請求項撰寫",
+        "產品手冊、技術白皮書與評測報告",
+        "案場勘查、方案評估與客戶技術說明"
+      ]
+    },
+    "contact": {
+      "title": "需要一位懂現場也懂軟體的人？",
+      "description": "專案評估、系統整合顧問、既有監控系統的 AI 升級，或單純想聊聊技術，都歡迎來信。"
+    }
+  },
+  "contactBand": {
+    "eyebrow": "Contact",
+    "available": "Available for consultation & licensing",
+    "defaultTitle": "有案子要評估，或想談技術合作？",
+    "defaultDescription": "監控系統整合、AI 影像分析、工業視覺檢測，以及軟體授權與專利合作，都可以直接來信討論。"
+  },
+  "footer": {
+    "eyebrow": "Get in touch",
+    "description": "監控系統整合、AI 影像分析、工業視覺檢測相關的合作、專利授權或技術諮詢，都歡迎來信。",
+    "pagesLabel": "Pages",
+    "productsLabel": "Products",
+    "products": [
+      "TigerVision AI",
+      "TigerVMS",
+      "KeisokuAI",
+      "KensaEye",
+      "BreathFocus™ BSeq（演算法）",
+      "TigerNAS · TigerBOX"
+    ],
+    "copyright": "© 2026 I-Chuan Chu · 個人履歷網站",
+    "note": "作品與專利內容為個人研發成果摘要，專利細節依正式說明書為準。"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "找不到這個頁面",
+    "description": "網址可能有誤，或這個頁面已經移除。回到首頁可以看到四套軟體、核心演算法與專利佈局。",
+    "cta": "回到首頁"
+  }
+}
