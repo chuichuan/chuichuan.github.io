@@ -1,0 +1,65 @@
+import { Link } from "react-router-dom";
+import { useContent } from "../i18n";
+import { site } from "../site";
+import { LanguageSwitcher } from "./LanguageSwitcher";
+
+export function Footer() {
+  let e = useContent(),
+    t = e.nav.items.filter((e) => e.key !== `home`);
+  return (
+    <footer className="border-t border-foreground-950/10 bg-background-100">
+      <div className="mx-auto w-full max-w-[1200px] px-4 py-12 md:px-8 md:py-16">
+        <div className="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
+          <div>
+            <p className="label-mono text-foreground-500">{e.footer.eyebrow}</p>
+            <a
+              href={`mailto:${site.email}`}
+              className="mt-3 block break-all font-heading text-xl font-bold text-foreground-950 underline decoration-primary-400 decoration-2 underline-offset-[6px] transition-colors hover:text-primary-700 md:text-2xl"
+            >
+              {site.email}
+            </a>
+            <p className="mt-4 max-w-sm text-[16px] leading-[1.9] text-foreground-600">
+              {e.footer.description}
+            </p>
+            <div className="mt-6">
+              <LanguageSwitcher />
+            </div>
+          </div>
+          <div>
+            <p className="label-mono text-foreground-500">
+              {e.footer.pagesLabel}
+            </p>
+            <ul className="mt-3 space-y-2.5">
+              {t.map((e) => (
+                <li key={e.to}>
+                  <Link
+                    to={e.to}
+                    className="cursor-pointer text-[16px] text-foreground-700 transition-colors hover:text-primary-700"
+                  >
+                    {e.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <p className="label-mono text-foreground-500">
+              {e.footer.productsLabel}
+            </p>
+            <ul className="mt-3 space-y-3 text-[16px] text-foreground-700">
+              {e.footer.products.map((e) => (
+                <li key={e}>{e}</li>
+              ))}
+            </ul>
+          </div>
+        </div>
+        <div className="mt-10 flex flex-col gap-3 border-t border-foreground-950/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
+          <p className="font-label text-[12px] uppercase tracking-[0.12em] text-foreground-500">
+            {e.footer.copyright}
+          </p>
+          <p className="text-[14px] text-foreground-500">{e.footer.note}</p>
+        </div>
+      </div>
+    </footer>
+  );
+}

@@ -1,0 +1,45 @@
+export const site = {
+  name: "I-Chuan Chu",
+  nameEn: "I-Chuan Chu",
+  email: "chucic@gmail.com",
+  url: "https://chuichuan.github.io/",
+} as const;
+
+export const LANGUAGES = [
+  { code: "zh-TW", label: "繁中", title: "繁體中文" },
+  { code: "en", label: "EN", title: "English" },
+  { code: "ja", label: "日", title: "日本語" },
+] as const;
+
+export type LanguageCode = (typeof LANGUAGES)[number]["code"];
+
+export const NAV_EN = {
+  home: "Index",
+  works: "Works",
+  cases: "Cases",
+  patents: "Patents",
+  experience: "Profile",
+} as const;
+
+export const productAssets: Record<string, { image: string; url: string }> = {
+  tigervision: {
+    image: "/assets/tigervision.webp",
+    url: "https://cloud.aitigerstor.com/product/",
+  },
+  tigervms: {
+    image: "/assets/tigervms.webp",
+    url: "https://cloud.aitigerstor.com/product/tigervms/",
+  },
+  breathfocus: {
+    image: "/assets/breathfocus.webp",
+    url: "https://breathfocus.net/",
+  },
+  keisokuai: {
+    image: "/assets/keisokuai.webp",
+    url: "https://chuichuan.github.io/keisokuai-web/",
+  },
+  kensaeye: {
+    image: "/assets/kensaeye.webp",
+    url: "https://chuichuan.github.io/kensaeye-web/product",
+  },
+};

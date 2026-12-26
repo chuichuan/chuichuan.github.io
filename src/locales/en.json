@@ -1,0 +1,1301 @@
+{
+  "meta": {
+    "htmlLang": "en",
+    "title": "I-Chuan Chu | Surveillance Integration & AI Vision Software",
+    "description": "25 years in surveillance integration. Four in-house AI vision and industrial inspection products, plus the BreathFocus algorithm core covered by four Taiwan invention patent applications, delivered with TigerNAS and TigerBOX hardware.",
+    "keywords": "surveillance system integration, AI video analytics, industrial machine vision, video management system, invention patent, TigerNAS, TigerBOX",
+    "ogLocale": "en_US"
+  },
+  "nav": {
+    "roleTag": "Software R&D",
+    "items": [
+      {
+        "to": "/",
+        "key": "home",
+        "label": "Home"
+      },
+      {
+        "to": "/works",
+        "key": "works",
+        "label": "Works"
+      },
+      {
+        "to": "/cases",
+        "key": "cases",
+        "label": "Cases"
+      },
+      {
+        "to": "/patents",
+        "key": "patents",
+        "label": "Patents"
+      },
+      {
+        "to": "/experience",
+        "key": "experience",
+        "label": "Profile"
+      }
+    ],
+    "contactCta": "Email me",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "languageLabel": "Language"
+  },
+  "common": {
+    "emailLabel": "Email"
+  },
+  "home": {
+    "hero": {
+      "badge": "Surveillance integration · 25 years",
+      "location": "Taiwan",
+      "firstName": "I-Chuan",
+      "lastName": "Chu",
+      "role": "Surveillance integration × AI vision software R&D",
+      "intro": "About 25 years of hands-on surveillance work. Four in-house applications, plus an algorithm core built on my own mathematics and filed as four Taiwan invention patent applications; TigerNAS and TigerBOX hardware ships as part of the same delivery. From site planning and installation to the algorithm core, the problems found in the field became shippable products.",
+      "ctaWorks": "See the four applications and the core algorithm",
+      "ctaPatents": "Patent portfolio",
+      "specEyebrow": "profile.spec",
+      "specRows": [
+        {
+          "label": "Focus",
+          "value": "Video analytics / machine vision / integration"
+        },
+        {
+          "label": "Languages",
+          "value": "C++17 · Go · Python"
+        },
+        {
+          "label": "Platforms",
+          "value": "Windows · Ubuntu · macOS"
+        },
+        {
+          "label": "Delivery",
+          "value": "On-prem · CPU inference · no GPU"
+        }
+      ],
+      "softwareLabel": "Software · 4",
+      "algorithmLabel": "Algorithm · 1",
+      "algorithmMeta": "4 patents",
+      "stats": [
+        {
+          "value": "25",
+          "unit": "yrs",
+          "label": "Surveillance system experience"
+        },
+        {
+          "value": "4 + 1",
+          "unit": "pcs",
+          "label": "Applications + patent algorithm"
+        },
+        {
+          "value": "04",
+          "unit": "cases",
+          "label": "Taiwan invention applications"
+        },
+        {
+          "value": "64",
+          "unit": "claims",
+          "label": "Patent claims filed"
+        }
+      ]
+    },
+    "expertise": {
+      "eyebrow": "Expertise",
+      "title": "Areas of expertise",
+      "lead": "From cabling and cameras on site all the way to algorithms and patent documents. These disciplines reinforce each other, which is why the products actually ship.",
+      "items": [
+        {
+          "icon": "ri-vidicon-line",
+          "title": "Surveillance integration",
+          "description": "Site planning, camera selection, NVR / VMS deployment and long-term maintenance. About 25 years on the front line, familiar with real site constraints and acceptance standards."
+        },
+        {
+          "icon": "ri-scan-line",
+          "title": "AI video analytics",
+          "description": "Face recognition with attributes, license plate recognition, people and vehicle counting, object and safety event detection, all rendered into the existing surveillance view."
+        },
+        {
+          "icon": "ri-focus-3-line",
+          "title": "Industrial machine vision",
+          "description": "OCR and text reading, seven-segment displays, analog gauges, barcodes, appearance defects and counting, connected to PLC, MQTT and MES systems."
+        },
+        {
+          "icon": "ri-cpu-line",
+          "title": "Performance and cross-platform",
+          "description": "Mixed C++17, Go and Python development; OpenVINO, ONNX Runtime, CUDA / TensorRT acceleration; deployment on Windows, Ubuntu, macOS and ARM."
+        },
+        {
+          "icon": "ri-file-shield-2-line",
+          "title": "Patents and documentation",
+          "description": "Writing patent specifications and claims, technical white papers, product manuals and evaluation reports myself, turning R&D into documents others can evaluate."
+        },
+        {
+          "icon": "ri-flask-line",
+          "title": "Cross-domain background",
+          "description": "Chemical engineering gave me measurement and experimental discipline; information management gave me system planning. Together they are the base for inspection and data integration work."
+        }
+      ]
+    },
+    "works": {
+      "eyebrow": "Software · 01–04",
+      "title": "Four applications",
+      "lead": "All four are built on my own mathematics and use the BreathFocus core inside. Each one has its own product page and can be evaluated on its own.",
+      "readMore": "Read the full introduction",
+      "algoBadge": "Algorithm · Separate from the applications",
+      "algoMeta": "4 patent applications · 64 claims",
+      "algoFacts": [
+        {
+          "label": "Integer ratios",
+          "value": "2×–64×"
+        },
+        {
+          "label": "Output modes",
+          "value": "4"
+        },
+        {
+          "label": "Applications using it",
+          "value": "4"
+        },
+        {
+          "label": "Delivery",
+          "value": "Black-box engine"
+        }
+      ],
+      "ctaPatents": "Patent portfolio",
+      "hardwareEyebrow": "AI-TigerSTOR hardware",
+      "hardwareTitle": "Hardware ships together with the software",
+      "hardwareList": "TigerNAS-EVX · TigerNAS-BRX · TigerNAS-8 · TigerBOX F1 / G1",
+      "hardwareCta": "Hardware and deployment"
+    },
+    "patents": {
+      "eyebrow": "Intellectual property",
+      "titleLine1": "The core belongs in the claims,",
+      "titleLine2": "not only in the source code",
+      "lead": "I wrote and filed the Taiwan invention patent applications for the architecture and methods of the algorithm myself, 64 claims in total. Combined with black-box delivery and trade secrets, partners can work with the technology without receiving the core.",
+      "casesUnit": "",
+      "casesLabel": "Applications",
+      "claimsUnit": "",
+      "claimsLabel": "Claims",
+      "claimsWord": "claims",
+      "cta": "See the portfolio"
+    },
+    "profile": {
+      "eyebrow": "Background",
+      "title": "25 years, from site work to patents",
+      "cta": "Full background",
+      "educationLabel": "Education"
+    }
+  },
+  "worksPage": {
+    "header": {
+      "eyebrow": "Selected works",
+      "index": "02",
+      "title": "Four applications, one algorithm, one body of mathematics behind them",
+      "description": "TigerVision AI, TigerVMS, KeisokuAI and KensaEye are applications, each with its own interface and site integration. BreathFocus is the computation core built on my own mathematics, used by all four and filed as four Taiwan invention patent applications. Software and algorithm are introduced and delivered separately on purpose.",
+      "meta": [
+        {
+          "label": "Software",
+          "value": "4"
+        },
+        {
+          "label": "Algorithm",
+          "value": "1"
+        },
+        {
+          "label": "Patent",
+          "value": "4 applications"
+        },
+        {
+          "label": "Hardware",
+          "value": "TigerNAS / TigerBOX"
+        }
+      ]
+    },
+    "jump": {
+      "software": "Software",
+      "core": "Core",
+      "hardware": "Hardware",
+      "hardwareLabel": "H"
+    },
+    "sectionLabel": "Software · 01–04",
+    "sectionTitle": "Four applications",
+    "sectionLead": "All four are built on my own mathematics and call the BreathFocus core internally. What customers receive is complete, usable software.",
+    "works": [
+      {
+        "id": "tigervision",
+        "index": "01",
+        "kind": "software",
+        "name": "TigerVision AI",
+        "subtitle": "AI-TigerSTOR ｜ Nx Witness analytics plug-in",
+        "category": "Surveillance AI",
+        "tagline": "Find the people and vehicles inside the footage",
+        "summary": "An AI analytics plug-in built for Nx Witness. Faces, plates and people/vehicle counts appear directly on the existing Nx view, with a personnel management interface, a GIS map, and an AI surveillance assistant that runs locally.",
+        "highlights": [
+          "Six modules: face recognition with attributes, IVS smart alarms and counting, license plate recognition, security and safety detection, GIS / 2D floor plans, AI surveillance assistant",
+          "Reuses the existing Nx Witness server and settings, installed as a plug-in, manageable across multiple sites",
+          "Accelerator chosen per server: OpenVINO, ONNX Runtime, CUDA / TensorRT",
+          "Scaling and image conditioning run before analysis to keep latency minimal"
+        ],
+        "tech": [
+          "Nx Witness SDK",
+          "OpenVINO",
+          "ONNX Runtime",
+          "CUDA / TensorRT",
+          "Python",
+          "C++"
+        ],
+        "urlLabel": "Open TigerVision AI",
+        "imageAlt": "Operations room with multi-monitor AI detection boxes, TigerVision AI analytics plug-in"
+      },
+      {
+        "id": "tigervms",
+        "index": "02",
+        "kind": "software",
+        "name": "TigerVMS",
+        "subtitle": "AI-TigerSTOR ｜ Video management system",
+        "category": "Video management & recording",
+        "tagline": "From a guard-room video wall to 64-channel AI management",
+        "summary": "A video management system built in-house with three editions for three kinds of sites: TVWALL for standalone RTSP walls, LITE for 64-channel standard recording, and PRO adding up to 16 AI channels plus cloud integration. LITE and PRO are the same executable, unlocked by licence.",
+        "highlights": [
+          "Clear edition split: TVWALL for guard rooms that only watch, LITE when recording is needed, PRO when AI analysis is needed",
+          "The background recording service keeps recording after the window closes; the desktop client drives the console and video wall",
+          "Timeline playback, synchronized multi-cell playback, motion-in-region search and tamper-evident evidence export",
+          "Built-in Nx-compatible REST API so TigerVision AI integrates results the familiar way",
+          "Cameras are read-only over ONVIF, existing settings untouched; IO / PTZ writes always return 403",
+          "Windows installer and portable build, Ubuntu .deb and Linux archive, LGPL FFmpeg bundled"
+        ],
+        "tech": [
+          "Windows / Ubuntu",
+          "ONVIF",
+          "RTSP",
+          "64-channel recording",
+          "Nx-compatible REST API",
+          "FFmpeg LGPL"
+        ],
+        "urlLabel": "Open TigerVMS",
+        "imageAlt": "Video wall split into multiple surveillance feeds, TigerVMS video management system"
+      },
+      {
+        "id": "keisokuai",
+        "index": "03",
+        "kind": "software",
+        "name": "KeisokuAI",
+        "subtitle": "Industrial vision AI platform",
+        "category": "Industrial automation & measurement",
+        "tagline": "Continuous CPU-only inference on industrial PCs",
+        "summary": "Runs continuous CPU-only inference on Windows and Ubuntu industrial PCs, reading gauges, indicator lamps, barcodes and site status, then delivers results to PLC, MQTT, REST and the VMS.",
+        "highlights": [
+          "Ten vision capsules: OCR and text, seven-segment displays, analog gauges, barcodes and QR, valve state, indicator LEDs, presence detection, conveyor jams, floor leakage, counting",
+          "Smart ROI gating with shadow / active modes to reduce CPU load",
+          "Central management across sites, simultaneous output from multiple cameras, selectable interface language",
+          "Output integration with PLC / SCADA, MQTT publishing, webhooks and REST, VMS events"
+        ],
+        "tech": [
+          "Go",
+          "Intel OpenVINO",
+          "CPU inference",
+          "Windows / Ubuntu",
+          "MQTT / Modbus TCP"
+        ],
+        "urlLabel": "Open KeisokuAI",
+        "imageAlt": "Machine vision camera and glowing seven-segment displays on a production line, KeisokuAI"
+      },
+      {
+        "id": "kensaeye",
+        "index": "04",
+        "kind": "software",
+        "name": "KensaEye",
+        "subtitle": "Industrial appearance inspection",
+        "category": "Quality inspection & process integration",
+        "tagline": "Point, shoot and inspect — GPU-free appearance checks",
+        "summary": "An appearance inspection solution built on OpenVINO and running on CPU. Photograph the part on site and the model is trained, with no dedicated GPU and no heavy labelling. Modelling averages about 7 seconds, inference 80–116 ms per image.",
+        "highlights": [
+          "No GPU: 80–116 ms CPU inference, modelling in about 6–7.8 seconds",
+          "Two-branch inspection: fast full-surface screening plus detailed judgement of critical regions",
+          "Four licence tiers: KensaEye, KensaEye+, TEXT and Pro, chosen by station count and features",
+          "Connects to PLC / OPC-UA, MES, SPC statistical process control and automatic reporting"
+        ],
+        "tech": [
+          "OpenVINO",
+          "Intel CPU",
+          "OpenCV",
+          "PLC / OPC-UA",
+          "MES",
+          "SPC"
+        ],
+        "urlLabel": "Open KensaEye",
+        "imageAlt": "Macro shot of precision metal parts on an inspection stage, KensaEye appearance inspection"
+      },
+      {
+        "id": "breathfocus",
+        "index": "A",
+        "kind": "algorithm",
+        "name": "BreathFocus™ BSeq",
+        "subtitle": "Algorithm core ｜ Native C++17 black-box multi-scale engine (4 patent applications)",
+        "category": "Core algorithm · 4 patents",
+        "tagline": "Arbitrary integer ratios, strict zero false black rings, multi-mode and cross-platform",
+        "summary": "A native black-box engine written in C++17 on my own mathematics, supporting arbitrary integer ratios from 2× to 64×, four output modes and multi-dimensional spectral measurement. All four applications use this core; the formulas stay closed and results leave only through a verifiable interface.",
+        "highlights": [
+          "All four in-house applications call it as their compute core, so the formulas never ship with the product",
+          "Arbitrary integer ratios from 2× to 64× with four configurable output modes",
+          "2.16× speed-up on 4K batch processing, black-box quality deviation 6.80% ± 1.98%",
+          "Cross-validated against 20 industry-standard and public datasets, with published benchmarks",
+          "Three protection layers from core algorithm to shell components, reducing exposure of the formulas"
+        ],
+        "tech": [
+          "C++17",
+          "Linux / Windows / macOS",
+          "Intel · AMD · Apple Silicon",
+          "OpenCL / Metal",
+          "Patent pending"
+        ],
+        "urlLabel": "Open BreathFocus",
+        "imageAlt": "Spectrogram and waveform visualisation on a dark background, BreathFocus engine"
+      }
+    ],
+    "algorithm": {
+      "eyebrow": "Algorithm",
+      "note": "Core algorithm · delivered separately from the applications",
+      "coreSpec": "core.spec",
+      "facts": [
+        {
+          "label": "Patent applications",
+          "value": "4"
+        },
+        {
+          "label": "Claims",
+          "value": "64"
+        },
+        {
+          "label": "Integer ratios",
+          "value": "2×–64×"
+        },
+        {
+          "label": "Output modes",
+          "value": "4"
+        }
+      ],
+      "coreNote": "The formulas stay closed. Only an interface and measurement results are exposed, and all four applications call the engine through that interface.",
+      "splitLabel": "Software × Algorithm",
+      "splitNote": "The software owns the interface, system integration and site delivery; the algorithm owns the mathematics. They are maintained and licensed separately, so the four applications above can each be updated while the compute core stays the same.",
+      "ctaPatents": "Four patent applications"
+    },
+    "hardware": {
+      "index": "H",
+      "eyebrow": "Brand & hardware",
+      "title": "AI-TigerSTOR hardware: one delivery from server room to site",
+      "lead": "Software should not just be installed on someone else's machine. TigerNAS and TigerBOX let storage, compute and AI analysis ship as one architecture: EVX or BRX in the server room, TigerNAS-8 on site, TigerBOX for small locations.",
+      "cta": "Visit AI-TigerSTOR",
+      "layers": [
+        {
+          "id": "hub",
+          "label": "01 / Core",
+          "title": "Head office and server room",
+          "models": "TigerNAS-EVX · TigerNAS-BRX",
+          "icon": "ri-server-line",
+          "description": "Central recording and storage, licence control, cross-site links and backup. EVX doubles as firewall and external service gateway, so every site's status shows in one place."
+        },
+        {
+          "id": "site",
+          "label": "02 / Site server",
+          "title": "Branches and project sites",
+          "models": "TigerNAS-8 · TigerNAS-BRX",
+          "icon": "ri-hard-drive-3-line",
+          "description": "Local recording and AI analysis without depending on backbone bandwidth. EVX can merge several machines into one large system, so branches compute locally while head office manages centrally and budgets can be staged."
+        },
+        {
+          "id": "edge",
+          "label": "03 / Edge node",
+          "title": "Small and edge locations",
+          "models": "TigerBOX F1 · G1",
+          "icon": "ri-cpu-line",
+          "description": "Shops, community entrances, production machines or vehicles. Small enough for a ceiling or a distribution box, with NPU and PoE so cameras connect and analysis starts right there."
+        }
+      ],
+      "products": [
+        {
+          "id": "tigernas-evx",
+          "name": "TigerNAS-EVX",
+          "series": "Core",
+          "role": "Enterprise AI hyper-converged storage server",
+          "summary": "The flagship. A ZFS three-dimensional acceleration architecture (SLOG / L2ARC / Metadata) puts compute, storage and networking into a 2U 50cm chassis, with OPNsense enterprise firewall built in, so one machine is VMS host, storage array and router at once.",
+          "specs": [
+            {
+              "label": "Form",
+              "value": "2U rackmount · 50cm deep"
+            },
+            {
+              "label": "Storage",
+              "value": "ZFS three-dimensional acceleration"
+            },
+            {
+              "label": "Integrated",
+              "value": "Compute / storage / network virtualisation"
+            },
+            {
+              "label": "Network",
+              "value": "OPNsense firewall · VPN / VLAN"
+            }
+          ],
+          "url": "https://aitigerstor.com/products/tigernas",
+          "urlLabel": "TigerNAS series"
+        },
+        {
+          "id": "tigernas-brx",
+          "name": "TigerNAS-BRX",
+          "series": "Configurable",
+          "role": "19-inch 2U 8-bay AI edge platform",
+          "summary": "A server body with workstation spirit. Bartlett Lake-S processor, four ECC / non-ECC memory slots and eight hot-swap drives; PCIe can carry HAILO-8, an NVIDIA accelerator or a hardware RAID card, with single or redundant power depending on the project.",
+          "specs": [
+            {
+              "label": "Chassis",
+              "value": "19-inch 2U · 52cm deep · lockable bezel"
+            },
+            {
+              "label": "Memory",
+              "value": "4 DIMM · ECC / non-ECC supported"
+            },
+            {
+              "label": "Network",
+              "value": "3× 2.5GbE + 1× PoE + vPro"
+            },
+            {
+              "label": "Drives / PSU",
+              "value": "8-bay hot-swap (30TB per drive) · single or dual PSU"
+            }
+          ],
+          "url": "https://aitigerstor.com/products/tigernas",
+          "urlLabel": "TigerNAS series"
+        },
+        {
+          "id": "tigernas-8",
+          "name": "TigerNAS-8",
+          "series": "Entry AI edge",
+          "role": "AI edge compute and storage server",
+          "summary": "Runs OpenVINO on the Intel i5-1145G7E with Iris Xe graphics, so AI inference needs no discrete card. Eight hot-swap bays support standalone storage, automatic backup and software RAID 5/6 up to 160TB, and four HDMI outputs drive monitoring, AI dashboard, playback and system status at once.",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "Intel Core i5-1145G7E (4C / 8T)"
+            },
+            {
+              "label": "Memory",
+              "value": "32GB DDR4"
+            },
+            {
+              "label": "Drives",
+              "value": "8-bay hot-swap · up to 160TB · RAID 5/6"
+            },
+            {
+              "label": "Display / AI",
+              "value": "4× independent HDMI · optional HAILO-8 (26 TOPS)"
+            }
+          ],
+          "url": "https://aitigerstor.com/products/tigernas",
+          "urlLabel": "TigerNAS series"
+        },
+        {
+          "id": "tigerbox",
+          "name": "TigerBOX",
+          "series": "Branch edge",
+          "role": "Compact edge AI compute and storage appliance",
+          "summary": "A mini server for branch offices and small sites, preloaded with Nx Witness, CVDIA-RT, OPNsense, Cockpit and Node-RED, online as soon as it is powered. F1 includes eight PoE ports to power cameras directly; G1 is an all-aluminium fanless industrial model with wide temperature and vibration tolerance.",
+          "specs": [
+            {
+              "label": "F1",
+              "value": "Core i3-12100E · 16GB DDR5 · 2.5G×2 + PoE×8"
+            },
+            {
+              "label": "G1",
+              "value": "Core i3-1320P · 16GB DDR5 · all-aluminium fanless"
+            },
+            {
+              "label": "Storage",
+              "value": "Removable drives (F1 3.5-inch ×1 / G1 2.5-inch ×2)"
+            },
+            {
+              "label": "Expansion",
+              "value": "External HAILO-8 AI accelerator supported"
+            }
+          ],
+          "url": "https://aitigerstor.com/products/tigerbox",
+          "urlLabel": "TigerBOX series"
+        }
+      ],
+      "deploymentEyebrow": "Deployment",
+      "deploymentTitle": "Deployment: hardware, software and licences in one hand-over",
+      "disclaimer": "Hardware specifications and availability follow project requirements and the manufacturer's notice; final delivery is per quotation.",
+      "steps": [
+        {
+          "step": "01",
+          "title": "Site survey and capacity planning",
+          "description": "Confirm channel count, retention days, AI features and the existing network before sizing storage, bandwidth and compute."
+        },
+        {
+          "step": "02",
+          "title": "Hardware and software selection",
+          "description": "Choose between TigerNAS and TigerBOX by site scale, then fix the accelerator, power and drive configuration."
+        },
+        {
+          "step": "03",
+          "title": "Factory preload and licence binding",
+          "description": "System, VMS, AI modules and licences are configured before shipping, so nothing is rebuilt on site."
+        },
+        {
+          "step": "04",
+          "title": "On-site installation and handover",
+          "description": "Camera connection, channel and AI rule tuning, operator training, plus maintainable configuration documents."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Want to test one of them at your site?",
+      "description": "All four applications have downloadable or trial versions, and hardware can ship alongside. If you are evaluating surveillance AI, production-line inspection, algorithm licensing or a turnkey appliance, write in with your scenario and I will assess feasibility first."
+    }
+  },
+  "casesPage": {
+    "header": {
+      "eyebrow": "Case notes",
+      "index": "03",
+      "title": "Three sites, three kinds of \"this cannot fail\"",
+      "description": "Six months of recording at a financial institution, emergency calls on a campus, and data recovery after a RAID failure. They look unrelated, but the sequence is the same: state the risk first, give the system a fallback layer, and only then talk about features.",
+      "meta": [
+        {
+          "label": "Cases",
+          "value": "3"
+        },
+        {
+          "label": "Span",
+          "value": "~25 years"
+        },
+        {
+          "label": "Focus",
+          "value": "Retention / integration / recovery"
+        },
+        {
+          "label": "Format",
+          "value": "Situation + sequence"
+        }
+      ]
+    },
+    "origin": {
+      "eyebrow": "Background",
+      "title": "It began with six months of recording and ended in a recovery centre",
+      "lead": "These three notes are not three separate things. They are three stages of the same line: make recording last six months, then make sure it cannot stop, then catch what could not be saved.",
+      "phases": [
+        {
+          "no": "01",
+          "period": "About 25 years ago · the start",
+          "title": "Six-month retention on the simplest hardware",
+          "description": "The starting point was simple: the customer needed six months of recording. The approach was to push device count, power draw and cabinet space to a minimum, reaching the retention target through architecture and configuration instead of piling up hardware. Fewer devices also kept maintenance and expansion flexible later."
+        },
+        {
+          "no": "02",
+          "period": "Following years · market demand",
+          "title": "Fault tolerance and backup became standard",
+          "description": "Demand moved from \"does it record\" to \"it cannot stop\". Beyond long retention, fault tolerance and backup became baseline requirements: disk, power, host and the recording service each got a fallback layer, and backup began to be designed around whether it can be restored rather than how much it holds."
+        },
+        {
+          "no": "03",
+          "period": "Same period · back-end support",
+          "title": "An in-house recovery centre and a large digital storage pool",
+          "description": "Fault-tolerant storage had been on the market for a long time, but many vendors and operators did not understand how it works. Failures were often made worse by operating mistakes, or by following a standard procedure that assumed the data was expendable. During those years, using our own know-how, we built a data recovery centre and a large digital storage pool, serving our own customers as well as taking on recovery and transfer work for other integrators."
+        }
+      ],
+      "note": "These notes summarise principles and sequence, without customer names or identifiable site details. Capacity and retention figures are ranges estimated during planning, not fixed specifications."
+    },
+    "list": {
+      "eyebrow": "Case notes · 03",
+      "title": "The three cases",
+      "lead": "Each one covers the situation, the constraints at the time, the working principles, and the sequence actually followed. The sequence usually decides the outcome more than the tools do.",
+      "openLabel": "Read the full note"
+    },
+    "detail": {
+      "backLabel": "Back to cases",
+      "sceneEyebrow": "Situation",
+      "sceneTitle": "The situation",
+      "constraintsLabel": "Constraints at the time",
+      "approachLabel": "Working principles",
+      "processEyebrow": "Sequence",
+      "processTitle": "Order of handling",
+      "processLead": "The order often matters more than the tool: protect the scene, then diagnose, then repair and verify.",
+      "outcomeEyebrow": "Result",
+      "outcomeTitle": "What was actually achieved",
+      "noteLabel": "Stated plainly",
+      "factsLabel": "At a glance",
+      "relatedEyebrow": "Related",
+      "relatedTitle": "Matching experience items",
+      "relatedLabel": "Where this came from",
+      "trackLink": "See the full list on the profile page",
+      "prevLabel": "Previous",
+      "nextLabel": "Next"
+    },
+    "cases": [
+      {
+        "id": "finance-recording",
+        "index": "C-01",
+        "name": "Long retention for a financial institution",
+        "subtitle": "Six months without a break — assume the hardware will fail",
+        "category": "Retention · fault tolerance · backup",
+        "tagline": "Recording is not done when it saves; it is done when it can still be retrieved six months later",
+        "scene": [
+          "At a financial institution, the requirement was never simply \"it records\". Footage may be requested weeks or even months after an incident, so any gap becomes a gap in the evidence.",
+          "These server rooms were rarely designed for recording: limited space, fixed power and cooling, and existing hosts that could not be taken down at will.",
+          "The hard part is replacement. Disks fail and services need updating, but every one of those actions has to happen while recording continues."
+        ],
+        "constraints": [
+          "At least six months of retention, with no unexplained interruption",
+          "Existing hosts, channels and operating routine could not be rebuilt",
+          "Disk swaps and service updates only in windows that do not affect recording",
+          "Retrieval later needs a traceable timeline and export records"
+        ],
+        "approach": [
+          "Treat single points of failure as certain, and give each layer a fallback instead of relying on one high-spec machine",
+          "Settle capacity and bandwidth before features, so short retention is not discovered at acceptance",
+          "Judge backup methods by whether they can be restored, not by how much they hold"
+        ],
+        "steps": [
+          {
+            "step": "01",
+            "title": "Calculate the six months first",
+            "description": "Estimate capacity from channel count, bitrate, motion and recording mode with a sensible margin, and include playback, export and retrieval needs rather than only the total day count."
+          },
+          {
+            "step": "02",
+            "title": "Layer the tolerance: disk, power, host, service",
+            "description": "Build fallbacks from the bottom up: redundancy and hot spares at the disk layer, no single point in power or host, and a recording service independent of the operator interface so closing a window or a client fault does not stop recording."
+          },
+          {
+            "step": "03",
+            "title": "Backup and transfer",
+            "description": "Keep critical channels and key periods separately, combining tiered and off-site copies. Backup cycles, restore checks and retention limits go into the maintenance routine, with transfer to the in-house storage pool where needed."
+          },
+          {
+            "step": "04",
+            "title": "Replacement without interruption",
+            "description": "Schedule disk swaps and service updates in controlled windows, then confirm the timeline is continuous with no gap and record the replacement history so later retrieval can be explained."
+          },
+          {
+            "step": "05",
+            "title": "Handover and retrieval routine",
+            "description": "Write the retrieval method, account rights, evidence export and retention limits into a document the duty staff can follow without calling an engineer each time."
+          }
+        ],
+        "outcome": [
+          "Recording is judged by retrieval: footage within the six months can be found continuously along the timeline.",
+          "After a disk or service replacement no gap is left behind, so no one has to explain why a segment is missing."
+        ],
+        "note": "Retention days and capacity are calculated, not claimed. The achievable day count varies with channel count, bitrate and motion, and those figures are stated during planning rather than adjusted at acceptance.",
+        "facts": [
+          {
+            "label": "Retention target",
+            "value": "6 months"
+          },
+          {
+            "label": "Tolerance layers",
+            "value": "4"
+          },
+          {
+            "label": "Backup",
+            "value": "Tiered + off-site"
+          },
+          {
+            "label": "Replacement",
+            "value": "No recording gap"
+          }
+        ],
+        "trackRefs": [
+          "01",
+          "02",
+          "03"
+        ]
+      },
+      {
+        "id": "campus-sos",
+        "index": "C-02",
+        "name": "Campus emergency call integration",
+        "subtitle": "Once pressed, location, picture and response record must arrive together",
+        "category": "Campus integration · incident response",
+        "tagline": "What is needed at the moment of an incident is not more pictures, but which building, which floor, and who is handling it",
+        "scene": [
+          "A campus emergency system is rarely a standalone product. One end is physical buttons and intercoms in restrooms, corridors, car parks and sports fields; the other is the guard room's monitors and the reporting procedure.",
+          "Equipment is mixed: cameras and hosts from different years, brands and generations run side by side, and the users include guards, discipline staff, general affairs and teachers.",
+          "At the moment of an incident, what is missing is usually not more pictures but the location and the handling status."
+        ],
+        "constraints": [
+          "Existing cameras and hosts could not all be replaced at once",
+          "Emergency events had to line up with location and video",
+          "Duty staff rotate, so operation had to be teachable in minutes",
+          "After the event it still had to be traceable: who pressed, when, who responded, what happened"
+        ],
+        "approach": [
+          "Organise around the event, not the device: buttons, intercom and video all attach to the same incident",
+          "Anything that can be connected over a standard protocol is kept; integration comes before replacement",
+          "The screen shows only what is actually read during an incident, everything else stays behind it"
+        ],
+        "steps": [
+          {
+            "step": "01",
+            "title": "Map the points and the routes",
+            "description": "List every emergency point, the existing camera coverage, the guard room position and the reporting route, and find the places with a button but no picture, or a picture with no known location."
+          },
+          {
+            "step": "02",
+            "title": "Define event-to-picture mapping",
+            "description": "Each emergency point maps to a set of preset views and a location description, called up automatically on trigger so nobody searches through dozens of channels by hand."
+          },
+          {
+            "step": "03",
+            "title": "Integrate communications and existing systems",
+            "description": "Connect buttons, intercom and the existing VMS over standard protocols, bridging with IO or event interfaces where needed, so old and new equipment coexist without a full replacement."
+          },
+          {
+            "step": "04",
+            "title": "Notification and response record",
+            "description": "Each event produces a notification and a response record: time, point, responder and result. It can be reviewed later and clustered into hotspots to adjust point placement and patrol routes."
+          },
+          {
+            "step": "05",
+            "title": "Training and a live drill",
+            "description": "Walk through one complete case with real equipment, confirming duty staff can judge and report independently with no engineer on site."
+          }
+        ],
+        "outcome": [
+          "When an event occurs, the guard room sees the location and the picture together, and the response record is kept automatically.",
+          "Old and new equipment run side by side, and expansion only adds points rather than rebuilding the host."
+        ],
+        "note": "Reporting rules differ between schools, so no fixed standard is imposed there; the system only makes the existing process run smoothly. Point configuration and record fields are adjusted to each school's actual needs.",
+        "facts": [
+          {
+            "label": "Integrated",
+            "value": "Buttons / intercom / video"
+          },
+          {
+            "label": "Event mapping",
+            "value": "Point → preset views"
+          },
+          {
+            "label": "Record",
+            "value": "Time · location · responder"
+          },
+          {
+            "label": "Expansion",
+            "value": "Add points only"
+          }
+        ],
+        "trackRefs": [
+          "04",
+          "05"
+        ]
+      },
+      {
+        "id": "raid-recovery",
+        "index": "C-03",
+        "name": "RAID and storage recovery",
+        "subtitle": "Establish how much can be saved before touching anything",
+        "category": "Data recovery · RAID · transfer",
+        "tagline": "Most data is not lost to the disk; it is lost to what happens afterwards",
+        "scene": [
+          "Fault-tolerant storage has been sold for a long time, yet many vendors and operators do not understand how it works. When it fails, the common response is to rebuild, force the array online or swap disks one by one — and data that could still have been saved becomes unrecoverable during those steps.",
+          "Surveillance data is harder than ordinary files: large individual files, continuous writes, and indexes that depend on databases. Recovery does not end with reading the disks.",
+          "During those years, using our own know-how, we built a data recovery centre and a large digital storage pool, handling our own customers as well as recovery and transfer work for other integrators."
+        ],
+        "constraints": [
+          "The original disks are the only scene; any write can make things worse",
+          "RAID parameters, disk order and offline time are often incomplete",
+          "What the customer really wants to know is when recording can resume",
+          "Some damage is already irreversible and has to be said plainly"
+        ],
+        "approach": [
+          "State how much can be recovered and what the risk is before starting, never \"it should be possible\"",
+          "Image first; every repair happens on a copy",
+          "Deliver playable footage rather than a count of recovered files"
+        ],
+        "steps": [
+          {
+            "step": "01",
+            "title": "Stop, and protect the scene",
+            "description": "The first step is usually asking the customer to stop any rebuild, initialisation or write and keep the full set of disks as it is. This step often decides whether there is anything left to save."
+          },
+          {
+            "step": "02",
+            "title": "Identify the failure type",
+            "description": "Separate a disk problem from an array structure, file system or index/database problem, testing drives individually for bad sectors and health when needed rather than powering everything at once."
+          },
+          {
+            "step": "03",
+            "title": "Reconstruct parameters and order",
+            "description": "Work back the RAID level, block size, disk order and offline time, then mount read-only for verification and only continue once the structure is confirmed correct."
+          },
+          {
+            "step": "04",
+            "title": "Image and work on copies",
+            "description": "Image every disk first, perform all repairs on the copies, and leave the originals untouched to avoid a second round of damage."
+          },
+          {
+            "step": "05",
+            "title": "Export and verify playability",
+            "description": "After export, confirm playback in a real client and on the timeline, and list the recovered range and the missing segments honestly instead of saying that everything possible was done."
+          },
+          {
+            "step": "06",
+            "title": "Transfer and prevent the next one",
+            "description": "Move recovered data to the storage pool or a customer-specified location, and explain how to avoid the same damage next time: backup method, operating habits and replacement timing."
+          }
+        ],
+        "outcome": [
+          "What is delivered is playable footage plus a list of what is missing.",
+          "The original disks stay read-only throughout, so the first scene can be revisited if necessary."
+        ],
+        "note": "This work is never guaranteed. How much can be saved and how long it will take is stated before starting; if the outlook is poor, that is said directly rather than after a fee is charged.",
+        "facts": [
+          {
+            "label": "Principle",
+            "value": "Image before repair"
+          },
+          {
+            "label": "Diagnosis",
+            "value": "Disk → RAID → index"
+          },
+          {
+            "label": "Delivery",
+            "value": "Footage + gap list"
+          },
+          {
+            "label": "Served",
+            "value": "Own + outsourced"
+          }
+        ],
+        "trackRefs": [
+          "11",
+          "12"
+        ]
+      }
+    ],
+    "contact": {
+      "title": "Does your site have a similar situation?",
+      "description": "Long retention, campus emergency integration, storage failure or data recovery — write in with the current state and I will assess feasibility and risk first, then discuss next steps."
+    }
+  },
+  "patentsPage": {
+    "header": {
+      "eyebrow": "Intellectual property",
+      "index": "04",
+      "title": "Four Taiwan invention patent applications, 64 claims",
+      "description": "Among the four in-house applications, the BreathFocus core algorithm is covered by four Taiwan invention patent applications. Below is a summary of the technical direction of each filing; the actual scope is governed by the formal specifications and the examiner's decisions.",
+      "meta": [
+        {
+          "label": "Country",
+          "value": "Taiwan"
+        },
+        {
+          "label": "Applications",
+          "value": "4"
+        },
+        {
+          "label": "Claims",
+          "value": "64"
+        },
+        {
+          "label": "Protection",
+          "value": "3 layers"
+        }
+      ]
+    },
+    "list": {
+      "eyebrow": "Applications",
+      "title": "The four filings",
+      "lead": "Select a row to expand the technical direction. Claim counts are as filed for each case.",
+      "claimsSuffix": "claims"
+    },
+    "cases": [
+      {
+        "id": "separation",
+        "code": "A",
+        "title": "Image entity separation and preprocessing architecture",
+        "claims": 21,
+        "focus": "Preprocessing",
+        "summary": "Entities, background and coordinate relationships in an image are handled separately, so later inspection stages need not recompute over a single data stream. This is the architectural base of the engine.",
+        "points": [
+          "Computation is scoped per entity, reducing coupling between modules",
+          "Preprocessing and inspection stages can be replaced independently without affecting core output",
+          "Compute depth can follow the hardware tier at each site"
+        ]
+      },
+      {
+        "id": "spectrum",
+        "code": "B",
+        "title": "Multi-dimensional spectral measurement and reconstruction",
+        "claims": 15,
+        "focus": "Measurement",
+        "summary": "Quantitative results are reconstructed from multi-dimensional spectral data, holding measurement consistency under repeated textures, colour cast and noise.",
+        "points": [
+          "Synchronous multi-dimensional sampling reduces single-view misjudgement",
+          "The reconstruction pipeline is traceable, keeping results verifiable",
+          "Suited to inspection where stable, repeatable decisions are required"
+        ]
+      },
+      {
+        "id": "blackbox",
+        "code": "C",
+        "title": "Black-box core computation with verifiable output",
+        "claims": 14,
+        "focus": "IP protection",
+        "summary": "The core computation is never exposed directly; only results with a verification basis are output. This is what lets the four applications cooperate externally without handing over the formulas.",
+        "points": [
+          "Core and shell are separated; licensing is by capability, not source code",
+          "Output can be benchmarked and compared by third parties, keeping credibility",
+          "Combined with trade secrets and trademarks for three-layer protection"
+        ]
+      },
+      {
+        "id": "recursive",
+        "code": "D",
+        "title": "Recursive computation and ratio control",
+        "claims": 14,
+        "focus": "Performance",
+        "summary": "A recursive structure handles repeated computation and ratio adjustment, so arbitrary integer ratios (2×–64×) complete within one pipeline instead of a separate model per ratio.",
+        "points": [
+          "Ratio changes need no rebuild of the compute chain",
+          "Intermediate results are reused, cutting total processing time",
+          "Consistent behaviour across platforms (x86 / ARM)"
+        ]
+      }
+    ],
+    "protection": {
+      "eyebrow": "Protection",
+      "title": "Two more layers beyond the patents",
+      "lead": "Patents protect the method, but implementation details still need protection. Every product therefore uses the same three-layer structure.",
+      "items": [
+        {
+          "icon": "ri-shield-keyhole-line",
+          "title": "Algorithm patents",
+          "description": "Architecture and method are written into the claims, so the technical direction itself is protected rather than relying on code secrecy."
+        },
+        {
+          "icon": "ri-lock-2-line",
+          "title": "Black-box core",
+          "description": "The core ships as a black box and exposes only a verifiable input/output interface, lowering the risk of the formulas leaking."
+        },
+        {
+          "icon": "ri-award-line",
+          "title": "Trade secrets and trademarks",
+          "description": "Unpublished implementation details stay internal, while product names and identity are secured by trademark, forming the third layer."
+        }
+      ]
+    },
+    "note": "The above summarises the technical direction of Taiwan invention patent applications. The actual scope and granted content are governed by the specifications and the examiner's decisions.",
+    "noteExtra": "This page covers 4 filings with 64 claims in total. It summarises technical direction and does not construe claim scope.",
+    "contact": {
+      "title": "Want to discuss the patents or licensing?",
+      "description": "For deeper technical exchange, clarification of claim scope, or an assessment of licensing and cooperation, write in and I will share what can be disclosed."
+    }
+  },
+  "experiencePage": {
+    "header": {
+      "eyebrow": "Profile",
+      "index": "05",
+      "title": "25 years in surveillance, with a chemical engineering and IT management background",
+      "description": "Schooling ran from Banqiao Elementary to the Department of Information Management at National Taipei College of Business, crossing engineering and management. Then about 25 years in surveillance, turning site problems into software I wrote myself and patent filings.",
+      "meta": [
+        {
+          "label": "Experience",
+          "value": "~25 years"
+        },
+        {
+          "label": "Education",
+          "value": "5 stages"
+        },
+        {
+          "label": "Products",
+          "value": "4 apps + 1 algorithm"
+        },
+        {
+          "label": "Patents",
+          "value": "4 applications"
+        }
+      ]
+    },
+    "experience": {
+      "eyebrow": "Experience",
+      "years": "25",
+      "yearsUnit": "years",
+      "title": "Surveillance system experience",
+      "paragraphs": [
+        "Starting with installing and configuring cameras and recorders, the work grew to cover site planning, system integration, troubleshooting and long-term maintenance. Years on the front line taught me the real constraints: network, power, legacy equipment, and the pressure of never going down.",
+        "Those constraints later became the design premises of the four applications: run on existing hardware, work offline, infer on CPU, and connect to systems already in place."
+      ],
+      "highlights": [
+        {
+          "title": "Surveillance services｜about 25 years",
+          "description": "From camera and recorder installation to site planning, system integration, troubleshooting and long-term maintenance. The site problems seen during those years became the subject matter of the four applications."
+        },
+        {
+          "title": "In-house software｜four applications, one of them a patented algorithm",
+          "description": "TigerVision AI, TigerVMS, KeisokuAI and KensaEye are applications, all built on my own mathematics and using the BreathFocus™ BSeq core internally; the core itself is filed as four Taiwan invention patent applications. Architecture and implementation are my own work."
+        },
+        {
+          "title": "Hardware integration｜TigerNAS · TigerBOX",
+          "description": "Under the AI-TigerSTOR brand I take part in planning and introducing TigerNAS (EVX / BRX / 8) and TigerBOX (F1 / G1): EVX or BRX in the server room, NAS-8 on site, TigerBOX at small locations, with system, licence and AI modules configured before shipping."
+        },
+        {
+          "title": "Intellectual property｜four invention applications",
+          "description": "I wrote the Taiwan invention patent applications for the core algorithm architecture myself, 64 claims in total, backed by black-box delivery, trade secrets and trademarks."
+        }
+      ]
+    },
+    "track": {
+      "eyebrow": "Monitoring track · 25 yrs",
+      "title": "Twenty-five years of monitoring work, in fifteen recurring problems",
+      "lead": "These are not product specifications. They are questions that came up on site. The scale varied a lot, but the principle was the same: make the system hold up first, then talk about features. The list is not dressed up — it is simply what has been done, written down so it can be checked. Three of them have separate case notes; a card with an arrow links straight to the situation and the sequence.",
+      "groups": [
+        {
+          "id": "finance",
+          "label": "01 / Financial sites",
+          "title": "Long-duration recording and redundancy",
+          "lead": "Where recording cannot stop and any clip may be reviewed later, capacity and failure handling have to be settled before work starts.",
+          "items": [
+            {
+              "no": "01",
+              "caseId": "finance-recording",
+              "title": "Long-duration recording design",
+              "description": "Planned around continuous writing: retention days, capacity, playback and retrieval are calculated up front, so the required days are not discovered at acceptance time."
+            },
+            {
+              "no": "02",
+              "title": "Fault tolerance for long recording",
+              "description": "Single points of failure are treated as certain. Disk, power, host and the recording service each get a fallback path, so one failed disk does not end the footage."
+            },
+            {
+              "no": "03",
+              "title": "Backup for long-duration footage",
+              "description": "Layered and off-site backup run together. The method is chosen by whether it can be restored, not by volume alone, and restore checks are part of the maintenance routine."
+            }
+          ]
+        },
+        {
+          "id": "education-site",
+          "label": "02 / Education sites",
+          "title": "Mixed devices and daily workflow",
+          "lead": "Campus and tutoring sites run equipment of many generations and several kinds of users, so integration has to start from who watches and how.",
+          "items": [
+            {
+              "no": "04",
+              "title": "Integrating mixed campus devices",
+              "description": "Standard protocols connect new equipment to the system already in place, so cameras and hosts of different brands and ages can be managed on one screen without replacing everything."
+            },
+            {
+              "no": "05",
+              "caseId": "campus-sos",
+              "title": "Emergency call integration",
+              "description": "Panic buttons, intercom and video events are tied together, so an incident shows location, picture and response record at the same time — and stays traceable afterwards."
+            },
+            {
+              "no": "06",
+              "title": "Make-up class recording system",
+              "description": "Recording, scheduling and viewing rights follow the make-up class process, so content is produced on time, easy to find, and kept within a defined retention period."
+            }
+          ]
+        },
+        {
+          "id": "engineering",
+          "label": "03 / Image and network engineering",
+          "title": "Picture quality, encoding and physical limits",
+          "lead": "Many \"unstable systems\" are really a picture or network problem first; these items usually have to be cleared before anything else.",
+          "items": [
+            {
+              "no": "07",
+              "title": "LED sources without flicker",
+              "description": "Flicker and colour shift from LED displays and lamps are handled through exposure, shutter and sampling settings, so text and indicator lights stay readable."
+            },
+            {
+              "no": "13",
+              "title": "MJPG / MPEG-4 / H.264 / H.265 compression",
+              "description": "Codec and bitrate follow retention days, bandwidth and image needs, so file size stays under control while the detail needed for later verification remains."
+            },
+            {
+              "no": "14",
+              "title": "Network topology planning",
+              "description": "From backbone and VLANs to power and bandwidth estimates, surveillance traffic is separated from office traffic, so growth later does not mean rebuilding the network."
+            },
+            {
+              "no": "08",
+              "title": "When the cabinet is too small",
+              "description": "In telecom cabinets with limited depth and airflow, short-depth hosts, edge computing and external storage replace conventional servers and keep the full function inside a tight space."
+            }
+          ]
+        },
+        {
+          "id": "nx-ai",
+          "label": "04 / NX VMS and AI",
+          "title": "Adding value to what is already running",
+          "lead": "Customers rarely want to replace hosts that already work, so the rule is to layer on top rather than start over.",
+          "items": [
+            {
+              "no": "09",
+              "title": "NX VMS client-side AI integration",
+              "description": "Analysis results are drawn on the existing Nx Witness view through the SDK, leaving recording and operator habits untouched — which also keeps training cost low."
+            },
+            {
+              "no": "10",
+              "title": "NX VMS server-side AI plug-in",
+              "description": "Analysis runs on the server and is managed centrally. Models and compute for several sites are maintained in one place, the client only shows results, and host load stays predictable."
+            }
+          ]
+        },
+        {
+          "id": "storage",
+          "label": "05 / Storage and recovery",
+          "title": "How much can still be recovered",
+          "lead": "This work is never guaranteed. What can be done is to limit the damage step by step, and to state the risk before touching anything.",
+          "items": [
+            {
+              "no": "11",
+              "title": "HDD logical volume / corruption recovery",
+              "description": "The fault type is identified from the file system and volume structure, footage is recovered without altering the original where possible, and a mirror is taken before any risky step."
+            },
+            {
+              "no": "12",
+              "caseId": "raid-recovery",
+              "title": "RAID failure and recovery",
+              "description": "RAID parameters and disk order are reconstructed to handle several disks failing one after another; how much can be saved is stated honestly before work starts."
+            }
+          ]
+        }
+      ],
+      "note": "The list goes on. These are the ones asked about most often; the rest are mostly variations of the same problems. Rather than calling it expertise, these years simply kept returning to the same kind of work — and there is still more to learn."
+    },
+    "education": {
+      "eyebrow": "Education",
+      "title": "Education",
+      "lead": "Listed by stage",
+      "items": [
+        {
+          "stage": "Primary",
+          "school": "Banqiao Elementary School",
+          "department": "",
+          "note": "Foundations of early learning"
+        },
+        {
+          "stage": "Junior high",
+          "school": "Heng-Yi High School",
+          "department": "",
+          "note": "First interest in science and hands-on work"
+        },
+        {
+          "stage": "Senior high",
+          "school": "Jianguo High School (supplementary)",
+          "department": "",
+          "note": "Completed senior high school"
+        },
+        {
+          "stage": "College",
+          "school": "National Kaohsiung University of Applied Sciences",
+          "department": "Chemical Engineering",
+          "note": "First contact with computers and networking, and the Level B software application certificate"
+        },
+        {
+          "stage": "Institute",
+          "school": "National Taipei College of Business",
+          "department": "Information Management",
+          "note": "Moved into information system planning and management, the starting point of later software R&D"
+        }
+      ]
+    },
+    "capabilities": {
+      "eyebrow": "Capabilities",
+      "title": "Capabilities",
+      "groups": [
+        {
+          "title": "Systems & integration",
+          "items": [
+            "NVR / VMS deployment",
+            "Site planning & acceptance",
+            "Camera and network setup",
+            "Cross-system events"
+          ]
+        },
+        {
+          "title": "Vision & AI",
+          "items": [
+            "Face recognition",
+            "License plate recognition",
+            "Object detection & counting",
+            "Appearance inspection",
+            "OCR / barcode"
+          ]
+        },
+        {
+          "title": "Code & platforms",
+          "items": [
+            "C++17",
+            "Go",
+            "Python",
+            "OpenVINO",
+            "ONNX Runtime",
+            "CUDA / TensorRT"
+          ]
+        },
+        {
+          "title": "Industrial protocols",
+          "items": [
+            "PLC / SCADA",
+            "Modbus TCP",
+            "OPC-UA",
+            "MQTT",
+            "REST / Webhook",
+            "MES / SPC"
+          ]
+        }
+      ],
+      "languagesLabel": "Languages",
+      "languages": [
+        {
+          "label": "Chinese (Traditional)",
+          "value": "Native"
+        },
+        {
+          "label": "English",
+          "value": "Reading and writing technical documents"
+        }
+      ],
+      "alsoLabel": "Also doing",
+      "also": [
+        "Patent specifications and claims",
+        "Product manuals, white papers and evaluations",
+        "Site surveys, solution assessment and customer briefings"
+      ]
+    },
+    "contact": {
+      "title": "Need someone who knows both the site and the software?",
+      "description": "Project assessment, integration consulting, AI upgrades for existing surveillance, or just a technical conversation — feel free to write."
+    }
+  },
+  "contactBand": {
+    "eyebrow": "Contact",
+    "available": "Available for consultation & licensing",
+    "defaultTitle": "A project to assess, or a technical partnership to discuss?",
+    "defaultDescription": "Surveillance integration, AI video analytics, industrial inspection, software licensing and patent cooperation can all be discussed by email."
+  },
+  "footer": {
+    "eyebrow": "Get in touch",
+    "description": "For surveillance integration, AI video analytics, industrial inspection, patent licensing or technical consulting, write in.",
+    "pagesLabel": "Pages",
+    "productsLabel": "Products",
+    "products": [
+      "TigerVision AI",
+      "TigerVMS",
+      "KeisokuAI",
+      "KensaEye",
+      "BreathFocus™ BSeq (algorithm)",
+      "TigerNAS · TigerBOX"
+    ],
+    "copyright": "© 2026 I-Chuan Chu · Personal profile site",
+    "note": "Works and patents are summaries of my own R&D; patent details follow the formal specifications."
+  },
+  "notFound": {
+    "code": "404",
+    "title": "This page cannot be found",
+    "description": "The address may be wrong, or the page has moved. The home page has the four applications, the core algorithm and the patent portfolio.",
+    "cta": "Back to home"
+  }
+}
