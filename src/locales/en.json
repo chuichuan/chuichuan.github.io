@@ -1,13 +1,13 @@
 {
   "meta": {
     "htmlLang": "en",
-    "title": "I-Chuan Chu | Surveillance Integration & AI Vision Software",
-    "description": "25 years in surveillance integration. Four in-house AI vision and industrial inspection products, plus the BreathFocus algorithm core covered by four Taiwan invention patent applications, delivered with TigerNAS and TigerBOX hardware.",
-    "keywords": "surveillance system integration, AI video analytics, industrial machine vision, video management system, invention patent, TigerNAS, TigerBOX",
+    "title": "I-Chuan Chu | Systems Architect — Hardware, Software, Networking & AI Vision",
+    "description": "Full-spectrum Systems Architect with a foundation in discrete mathematics, data structures and algorithms, plus 25 years bridging surveillance, AI vision, network topology and hardware–software integration into shippable systems.",
+    "keywords": "systems architect, hardware software integration, network architecture, core algorithms, surveillance system integration, AI video analytics, industrial machine vision, invention patent, TigerNAS, TigerBOX",
     "ogLocale": "en_US"
   },
   "nav": {
-    "roleTag": "Software R&D",
+    "roleTag": "SYSTEMS ARCHITECT",
     "items": [
       {
         "to": "/",
@@ -45,19 +45,19 @@
   },
   "home": {
     "hero": {
-      "badge": "Surveillance integration · 25 years",
+      "badge": "Systems architecture · 25 years",
       "location": "Taiwan",
       "firstName": "I-Chuan",
       "lastName": "Chu",
-      "role": "Surveillance integration × AI vision software R&D",
-      "intro": "About 25 years of hands-on surveillance work. Four in-house applications, plus an algorithm core built on my own mathematics and filed as four Taiwan invention patent applications; TigerNAS and TigerBOX hardware ships as part of the same delivery. From site planning and installation to the algorithm core, the problems found in the field became shippable products.",
+      "role": "Systems Architect — Hardware, Software, Networking & Core Algorithms",
+      "intro": "A full-spectrum Systems Architect, from mathematical foundations to market delivery. I bring a solid grounding in discrete mathematics, data structures and algorithms, combined with 25 years of hands-on work, specializing in end-to-end system architecture, network topology, and deep hardware–software integration. The work goes beyond writing software or algorithms: starting from market needs, I coordinate compute, hardware platforms, network architecture and productization into complete systems that are reliable and commercially competitive.",
       "ctaWorks": "See the four applications and the core algorithm",
       "ctaPatents": "Patent portfolio",
       "specEyebrow": "profile.spec",
       "specRows": [
         {
           "label": "Focus",
-          "value": "Video analytics / machine vision / integration"
+          "value": "Architecture / networking / HW–SW integration"
         },
         {
           "label": "Languages",
@@ -101,17 +101,17 @@
     "expertise": {
       "eyebrow": "Expertise",
       "title": "Areas of expertise",
-      "lead": "From cabling and cameras on site all the way to algorithms and patent documents. These disciplines reinforce each other, which is why the products actually ship.",
+      "lead": "From discrete mathematics and algorithms through network topology, hardware–software integration and market delivery. These disciplines reinforce each other, which is why complete systems actually ship.",
       "items": [
         {
           "icon": "ri-vidicon-line",
-          "title": "Surveillance integration",
-          "description": "Site planning, camera selection, NVR / VMS deployment and long-term maintenance. About 25 years on the front line, familiar with real site constraints and acceptance standards."
+          "title": "Systems and network architecture",
+          "description": "End-to-end system design, network topology and surveillance site integration. About 25 years on the front line, familiar with real constraints, reliability, and the trade-offs that appear when a system has to grow."
         },
         {
           "icon": "ri-scan-line",
           "title": "AI video analytics",
-          "description": "Face recognition with attributes, license plate recognition, people and vehicle counting, object and safety event detection, all rendered into the existing surveillance view."
+          "description": "Face recognition with attributes, license plate recognition, people and vehicle counting, object and safety event detection, all rendered into the existing surveillance view and system architecture."
         },
         {
           "icon": "ri-focus-3-line",
@@ -120,18 +120,18 @@
         },
         {
           "icon": "ri-cpu-line",
-          "title": "Performance and cross-platform",
-          "description": "Mixed C++17, Go and Python development; OpenVINO, ONNX Runtime, CUDA / TensorRT acceleration; deployment on Windows, Ubuntu, macOS and ARM."
+          "title": "Hardware–software integration",
+          "description": "Mixed C++17, Go and Python development; finding compute, hardware and network bottlenecks; OpenVINO, ONNX Runtime, CUDA / TensorRT acceleration; reliable deployment on Windows, Ubuntu, macOS and ARM."
         },
         {
           "icon": "ri-file-shield-2-line",
-          "title": "Patents and documentation",
-          "description": "Writing patent specifications and claims, technical white papers, product manuals and evaluation reports myself, turning R&D into documents others can evaluate."
+          "title": "Core algorithms and patents",
+          "description": "Grounded in discrete mathematics, data structures and algorithms, I built the BreathFocus / BSeq core and wrote the patent specifications, claims and technical documents myself."
         },
         {
           "icon": "ri-flask-line",
-          "title": "Cross-domain background",
-          "description": "Chemical engineering gave me measurement and experimental discipline; information management gave me system planning. Together they are the base for inspection and data integration work."
+          "title": "Market delivery and productization",
+          "description": "Starting from market needs, I turn compute, hardware platforms and network architecture into shippable products. Measurement discipline from chemical engineering and system planning from information management are the base of that path."
         }
       ]
     },
@@ -180,7 +180,7 @@
     },
     "profile": {
       "eyebrow": "Background",
-      "title": "25 years, from site work to patents",
+      "title": "25 years, from site work to systems architecture",
       "cta": "Full background",
       "educationLabel": "Education"
     }
@@ -994,8 +994,8 @@
     "header": {
       "eyebrow": "Profile",
       "index": "05",
-      "title": "25 years in surveillance, with a chemical engineering and IT management background",
-      "description": "Schooling ran from Banqiao Elementary to the Department of Information Management at National Taipei College of Business, crossing engineering and management. Then about 25 years in surveillance, turning site problems into software I wrote myself and patent filings.",
+      "title": "Systems Architect with 25 years in surveillance and AI vision",
+      "description": "Schooling ran from Banqiao Elementary to the Department of Information Management at National Taipei College of Business, crossing engineering and management. Then about 25 years in surveillance and AI vision, turning discrete mathematics, algorithms, network architecture and hardware–software integration into shippable products and patent filings.",
       "meta": [
         {
           "label": "Experience",
@@ -1019,22 +1019,22 @@
       "eyebrow": "Experience",
       "years": "25",
       "yearsUnit": "years",
-      "title": "Surveillance system experience",
+      "title": "Systems architecture and surveillance practice",
       "paragraphs": [
-        "Starting with installing and configuring cameras and recorders, the work grew to cover site planning, system integration, troubleshooting and long-term maintenance. Years on the front line taught me the real constraints: network, power, legacy equipment, and the pressure of never going down.",
-        "Those constraints later became the design premises of the four applications: run on existing hardware, work offline, infer on CPU, and connect to systems already in place."
+        "Starting with installing and configuring cameras and recorders, the work grew to cover site planning, network topology, system integration, troubleshooting and long-term maintenance. Years on the front line taught me the real constraints: network, power, legacy equipment, and the pressure of never going down.",
+        "Those constraints later became the design premises of the architecture: run on existing hardware, work offline, infer on CPU, connect to systems already in place, and deliver hardware, software and networking as one complete system."
       ],
       "highlights": [
         {
-          "title": "Surveillance services｜about 25 years",
-          "description": "From camera and recorder installation to site planning, system integration, troubleshooting and long-term maintenance. The site problems seen during those years became the subject matter of the four applications."
+          "title": "Systems architecture｜about 25 years",
+          "description": "From camera and recorder installation to site planning, network topology, system integration, troubleshooting and long-term maintenance. The site problems seen during those years became the subject matter of the complete systems and the four applications."
         },
         {
-          "title": "In-house software｜four applications, one of them a patented algorithm",
-          "description": "TigerVision AI, TigerVMS, KeisokuAI and KensaEye are applications, all built on my own mathematics and using the BreathFocus™ BSeq core internally; the core itself is filed as four Taiwan invention patent applications. Architecture and implementation are my own work."
+          "title": "Core algorithm｜BreathFocus / BSeq",
+          "description": "TigerVision AI, TigerVMS, KeisokuAI and KensaEye are applications, all built on my own mathematics and using the BreathFocus™ BSeq core internally; the core itself is filed as four Taiwan invention patent applications. Discrete mathematics, data structures and algorithms are the theoretical base of that core. Architecture and implementation are my own work."
         },
         {
-          "title": "Hardware integration｜TigerNAS · TigerBOX",
+          "title": "Hardware–software integration｜TigerNAS · TigerBOX",
           "description": "Under the AI-TigerSTOR brand I take part in planning and introducing TigerNAS (EVX / BRX / 8) and TigerBOX (F1 / G1): EVX or BRX in the server room, NAS-8 on site, TigerBOX at small locations, with system, licence and AI modules configured before shipping."
         },
         {
@@ -1197,7 +1197,7 @@
           "stage": "Institute",
           "school": "National Taipei College of Business",
           "department": "Information Management",
-          "note": "Moved into information system planning and management, the starting point of later software R&D"
+          "note": "Moved into information system planning and management, the starting point of later systems architecture and core algorithm work"
         }
       ]
     },
@@ -1208,9 +1208,11 @@
         {
           "title": "Systems & integration",
           "items": [
+            "End-to-end system architecture",
+            "Network topology planning",
             "NVR / VMS deployment",
             "Site planning & acceptance",
-            "Camera and network setup",
+            "Hardware–software co-design",
             "Cross-system events"
           ]
         },
@@ -1227,6 +1229,8 @@
         {
           "title": "Code & platforms",
           "items": [
+            "Discrete mathematics & algorithms",
+            "Data structures",
             "C++17",
             "Go",
             "Python",
@@ -1266,19 +1270,19 @@
       ]
     },
     "contact": {
-      "title": "Need someone who knows both the site and the software?",
-      "description": "Project assessment, integration consulting, AI upgrades for existing surveillance, or just a technical conversation — feel free to write."
+      "title": "Need a Systems Architect who can own the whole stack?",
+      "description": "Architecture assessment, hardware–software integration, AI upgrades for existing surveillance, or just a technical conversation — feel free to write."
     }
   },
   "contactBand": {
     "eyebrow": "Contact",
     "available": "Available for consultation & licensing",
     "defaultTitle": "A project to assess, or a technical partnership to discuss?",
-    "defaultDescription": "Surveillance integration, AI video analytics, industrial inspection, software licensing and patent cooperation can all be discussed by email."
+    "defaultDescription": "Systems architecture, hardware–software integration, network topology, AI video analytics, software licensing and patent cooperation can all be discussed by email."
   },
   "footer": {
     "eyebrow": "Get in touch",
-    "description": "For surveillance integration, AI video analytics, industrial inspection, patent licensing or technical consulting, write in.",
+    "description": "For systems architecture, hardware–software integration, network topology, AI video analytics, patent licensing or technical consulting, write in.",
     "pagesLabel": "Pages",
     "productsLabel": "Products",
     "products": [
@@ -1289,7 +1293,7 @@
       "BreathFocus™ BSeq (algorithm)",
       "TigerNAS · TigerBOX"
     ],
-    "copyright": "© 2026 I-Chuan Chu · Personal profile site",
+    "copyright": "© 2026 I-Chuan Chu · Systems Architect",
     "note": "Works and patents are summaries of my own R&D; patent details follow the formal specifications."
   },
   "notFound": {

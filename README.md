@@ -1,6 +1,6 @@
 # I-Chuan Chu — Personal Profile Site
 
-Personal profile for I-Chuan Chu: surveillance system integration and AI vision software R&D.
+Personal profile for I-Chuan Chu: Systems Architect spanning hardware–software integration, network architecture, core algorithms, and market delivery.
 
 Live site: [https://chuichuan.github.io/](https://chuichuan.github.io/)
 

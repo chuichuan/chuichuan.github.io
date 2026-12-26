@@ -1,13 +1,13 @@
 {
   "meta": {
     "htmlLang": "zh-Hant-TW",
-    "title": "I-Chuan Chu｜監控系統整合 × AI 影像分析軟體研發",
-    "description": "約 25 年監控系統經驗。四套自研 AI 影像與工業視覺軟體，加上以自有數學公式為基底、對應四件台灣發明專利的 BreathFocus 核心演算法，並整合 TigerNAS 與 TigerBOX 硬體交付。",
-    "keywords": "監控系統整合, AI 影像分析, 工業視覺檢測, 影像管理系統, 發明專利, TigerNAS, TigerBOX",
+    "title": "I-Chuan Chu｜全方位系統架構師 — 軟硬體整合、網路架構與 AI 影像系統",
+    "description": "全方位系統架構師。扎實的離散數學、資料結構與演算法根基，結合約 25 年監控與 AI 影像實務，專精系統整體架構、網路拓樸與軟硬體整合；並以 BreathFocus 專利演算法與 TigerNAS、TigerBOX 交付完整系統。",
+    "keywords": "系統架構師, 軟硬體整合, 網路架構, 核心演算法, 監控系統整合, AI 影像分析, 工業視覺檢測, 發明專利, TigerNAS, TigerBOX",
     "ogLocale": "zh_TW"
   },
   "nav": {
-    "roleTag": "Software R&D",
+    "roleTag": "SYSTEMS ARCHITECT",
     "items": [
       {
         "to": "/",
@@ -45,19 +45,19 @@
   },
   "home": {
     "hero": {
-      "badge": "監控系統服務 · 約 25 年",
+      "badge": "系統架構 · 約 25 年",
       "location": "Taiwan",
       "firstName": "I-Chuan",
       "lastName": "Chu",
-      "role": "監控系統整合 × AI 影像分析軟體研發",
-      "intro": "約 25 年監控系統服務經驗。四套自研應用軟體，加上一套以自有數學公式為基底、對應四件台灣發明專利申請的核心演算法；硬體端的 TigerNAS 與 TigerBOX 也一起整合交付。從案場規劃、安裝維運一路走到演算法核心，把現場遇見的問題寫成可以交付的產品。",
+      "role": "全方位系統架構師｜橫跨軟硬體整合、網路架構、核心演算法與市場落地",
+      "intro": "從數學底層到商業落地的全方位系統架構師。具備扎實的離散數學、資料結構與演算法根基，並結合 25 年實務經驗，專精於系統整體架構規劃、網路拓樸與軟硬體深度整合。不只開發軟體或演算法，更擅長從市場需求出發，統籌底層運算、硬體平台、網路架構到產品化落地，打造高可靠度且具商業競爭力的完整系統。",
       "ctaWorks": "查看四套軟體與核心演算法",
       "ctaPatents": "專利佈局",
       "specEyebrow": "profile.spec",
       "specRows": [
         {
           "label": "專長",
-          "value": "影像分析 / 工業視覺 / 系統整合"
+          "value": "系統架構 / 網路拓樸 / 軟硬體整合"
         },
         {
           "label": "語言",
@@ -101,17 +101,17 @@
     "expertise": {
       "eyebrow": "Expertise",
       "title": "專長領域",
-      "lead": "從案場的線材與攝影機，一路做到演算法與專利文件。這幾件事彼此扣著，也是產品能落地的原因。",
+      "lead": "從離散數學與演算法根基，做到網路拓樸、軟硬體整合與市場落地。這幾件事彼此扣著，也是完整系統能真正交付的原因。",
       "items": [
         {
           "icon": "ri-vidicon-line",
-          "title": "監控系統整合",
-          "description": "案場規劃、攝影機選型、NVR / VMS 建置到後續維運，約 25 年第一線經驗，熟悉現場的限制條件與驗收標準。"
+          "title": "系統架構與網路",
+          "description": "統籌整體系統設計、網路拓樸與監控案場整合。約 25 年第一線經驗，熟悉現場限制、可靠性，以及擴充時的架構取捨。"
         },
         {
           "icon": "ri-scan-line",
           "title": "AI 影像分析",
-          "description": "人臉辨識與屬性分析、車牌辨識、人車計數、物件與工安事件偵測，能將模型結果整合進既有的監控畫面。"
+          "description": "人臉辨識與屬性分析、車牌辨識、人車計數、物件與工安事件偵測，能將模型結果整合進既有的監控畫面與系統架構。"
         },
         {
           "icon": "ri-focus-3-line",
@@ -120,18 +120,18 @@
         },
         {
           "icon": "ri-cpu-line",
-          "title": "效能與跨平台部署",
-          "description": "C++17、Go、Python 混合開發；OpenVINO、ONNX Runtime、CUDA / TensorRT 加速；Windows、Ubuntu、macOS 與 ARM 平台部署。"
+          "title": "軟硬體整合與效能",
+          "description": "C++17、Go、Python 混合開發；找出運算、硬體與網路瓶頸，並以 OpenVINO、ONNX Runtime、CUDA / TensorRT 在多平台做高可靠部署。"
         },
         {
           "icon": "ri-file-shield-2-line",
-          "title": "專利與技術文件",
-          "description": "自行撰寫專利說明書與請求項、技術白皮書、產品手冊與評測報告，把研發成果轉成可對外溝通的文件。"
+          "title": "核心演算法與專利",
+          "description": "以離散數學、資料結構與演算法為根基，完成 BreathFocus / BSeq 核心，並自行撰寫專利說明書、請求項與技術文件。"
         },
         {
           "icon": "ri-flask-line",
-          "title": "跨領域背景",
-          "description": "化學工程訓練出的量測與實驗思維，加上資訊管理的系統規劃能力，是處理檢測與資料整合問題的底子。"
+          "title": "市場落地與產品化",
+          "description": "從市場需求出發，把底層運算、硬體平台與網路架構收成可交付產品；化工量測思維與資管規劃能力是這條路徑的底子。"
         }
       ]
     },
@@ -180,7 +180,7 @@
     },
     "profile": {
       "eyebrow": "Background",
-      "title": "25 年，從案場走到專利",
+      "title": "25 年，從案場走到系統架構",
       "cta": "完整學經歷",
       "educationLabel": "Education"
     }
@@ -994,8 +994,8 @@
     "header": {
       "eyebrow": "Profile",
       "index": "05",
-      "title": "25 年監控系統經驗，加上化工與資管的雙背景",
-      "description": "從板橋國小到臺北商業技術學院資訊管理系，求學路徑跨了理工與管理；出社會後在監控系統領域待了大約 25 年，再一路把現場問題變成自己寫的軟體與專利申請。",
+      "title": "全方位系統架構師，25 年監控與 AI 影像實務",
+      "description": "從板橋國小到臺北商業技術學院資訊管理系，求學路徑跨了理工與管理；出社會後約 25 年在監控與 AI 影像領域，把離散數學、演算法、網路架構與軟硬體整合收成可落地的產品與專利申請。",
       "meta": [
         {
           "label": "Experience",
@@ -1019,22 +1019,22 @@
       "eyebrow": "Experience",
       "years": "25",
       "yearsUnit": "年",
-      "title": "監控系統服務經驗",
+      "title": "系統架構與監控實務",
       "paragraphs": [
-        "從攝影機、錄影主機的安裝設定做起，涵蓋案場規劃、系統整合、故障排除與長期維運。長時間待在第一線，讓我熟悉現場真正的限制：網路、電力、既有設備，以及不能停機的壓力。",
-        "這些限制後來成為這四套軟體的設計前提：能在既有主機上執行、能離線運作、能以 CPU 推論、能與既有系統對接。"
+        "從攝影機、錄影主機的安裝設定做起，涵蓋案場規劃、網路拓樸、系統整合、故障排除與長期維運。長時間待在第一線，讓我熟悉現場真正的限制：網路、電力、既有設備，以及不能停機的壓力。",
+        "這些限制後來成為系統設計的前提：能在既有主機上執行、能離線運作、能以 CPU 推論、能與既有系統對接，並把硬體、軟體與網路收成同一套可交付架構。"
       ],
       "highlights": [
         {
-          "title": "監控系統服務｜約 25 年",
-          "description": "從攝影機與錄影主機的安裝設定開始，累積案場規劃、系統整合、故障排除與長期維運的經驗。這段時間看見的現場問題，後來成為這四套軟體的題目來源。"
+          "title": "系統架構與監控實務｜約 25 年",
+          "description": "從攝影機與錄影主機的安裝設定開始，累積案場規劃、網路拓樸、系統整合、故障排除與長期維運。這段時間看見的現場問題，後來成為完整系統與四套軟體的題目來源。"
         },
         {
-          "title": "自研軟體｜四套，其中一套是專利演算法",
-          "description": "TigerVision AI、TigerVMS、KeisokuAI、KensaEye 是應用軟體，四套都以自有數學公式為基底，並在內部套用 BreathFocus™ BSeq 演算法核心；核心本身則另外以四件台灣發明專利提出申請。架構設計與實作都由我自行完成。"
+          "title": "核心演算法｜BreathFocus / BSeq",
+          "description": "TigerVision AI、TigerVMS、KeisokuAI、KensaEye 是應用軟體，四套都以自有數學公式為基底，並在內部套用 BreathFocus™ BSeq 演算法核心；核心本身則另外以四件台灣發明專利提出申請。離散數學、資料結構與演算法是這套核心的理論根基，架構設計與實作都由我自行完成。"
         },
         {
-          "title": "硬體整合｜TigerNAS · TigerBOX",
+          "title": "軟硬體整合｜TigerNAS · TigerBOX",
           "description": "AI-TigerSTOR 品牌下的 TigerNAS（EVX / BRX / 8）與 TigerBOX（F1 / G1）由我參與規劃與導入：機房放 EVX 或 BRX，案場放 NAS-8，小站點用 TigerBOX，出廠前完成系統、授權與 AI 模組設定，進場直接安裝與調校。"
         },
         {
@@ -1197,7 +1197,7 @@
           "stage": "技術學院",
           "school": "臺北商業技術學院",
           "department": "資訊管理系",
-          "note": "跨入資訊系統規劃與管理，成為後續軟體研發的起點"
+          "note": "跨入資訊系統規劃與管理，成為後續系統架構與核心演算法工作的起點"
         }
       ]
     },
@@ -1208,9 +1208,11 @@
         {
           "title": "系統與整合",
           "items": [
+            "系統整體架構",
+            "網路拓樸規劃",
             "NVR / VMS 建置",
             "案場規劃與驗收",
-            "攝影機與網路配置",
+            "軟硬體協同設計",
             "跨系統事件串接"
           ]
         },
@@ -1227,6 +1229,8 @@
         {
           "title": "程式與平台",
           "items": [
+            "離散數學與演算法",
+            "資料結構",
             "C++17",
             "Go",
             "Python",
@@ -1266,19 +1270,19 @@
       ]
     },
     "contact": {
-      "title": "需要一位懂現場也懂軟體的人？",
-      "description": "專案評估、系統整合顧問、既有監控系統的 AI 升級，或單純想聊聊技術，都歡迎來信。"
+      "title": "需要一位能統籌系統架構的人？",
+      "description": "系統架構評估、軟硬體整合、既有監控系統的 AI 升級，或單純想聊聊技術，都歡迎來信。"
     }
   },
   "contactBand": {
     "eyebrow": "Contact",
     "available": "Available for consultation & licensing",
     "defaultTitle": "有案子要評估，或想談技術合作？",
-    "defaultDescription": "監控系統整合、AI 影像分析、工業視覺檢測，以及軟體授權與專利合作，都可以直接來信討論。"
+    "defaultDescription": "系統架構規劃、軟硬體整合、網路拓樸、AI 影像分析，以及軟體授權與專利合作，都可以直接來信討論。"
   },
   "footer": {
     "eyebrow": "Get in touch",
-    "description": "監控系統整合、AI 影像分析、工業視覺檢測相關的合作、專利授權或技術諮詢，都歡迎來信。",
+    "description": "系統架構規劃、軟硬體整合、網路拓樸、AI 影像分析、專利授權或技術諮詢，都歡迎來信。",
     "pagesLabel": "Pages",
     "productsLabel": "Products",
     "products": [
@@ -1289,7 +1293,7 @@
       "BreathFocus™ BSeq（演算法）",
       "TigerNAS · TigerBOX"
     ],
-    "copyright": "© 2026 I-Chuan Chu · 個人履歷網站",
+    "copyright": "© 2026 I-Chuan Chu · 系統架構師",
     "note": "作品與專利內容為個人研發成果摘要，專利細節依正式說明書為準。"
   },
   "notFound": {
