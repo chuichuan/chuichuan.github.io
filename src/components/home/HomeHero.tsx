@@ -12,7 +12,7 @@ export function HomeHero() {
       <div className="blueprint-grid absolute inset-0" aria-hidden="true" />
       <div className="relative mx-auto w-full max-w-[1200px] px-4 md:px-8">
         <div className="grid gap-12 py-14 md:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-16">
-          <div className="fade-up w-full">
+          <div className="fade-up min-w-0 w-full">
             <div className="flex flex-wrap items-center gap-3">
               <span className="flex items-center gap-2 border border-primary-500/40 bg-primary-50 px-3 py-1">
                 <span className="flex h-1.5 w-1.5 items-center justify-center rounded-full bg-primary-500" />
@@ -24,7 +24,7 @@ export function HomeHero() {
                 {t.location}
               </span>
             </div>
-            <div className="mt-6 flex items-center gap-4">
+            <div className="mt-6 flex min-w-0 items-center gap-4">
               <Portrait />
               <h1 className="min-w-0 text-[2.9rem] font-bold leading-[1.05] tracking-tight text-foreground-950 sm:text-[4rem] lg:text-[4.8rem]">
                 {t.firstName}
@@ -46,7 +46,7 @@ export function HomeHero() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link
                 to="/works"
-                className="flex cursor-pointer items-center justify-center gap-2 whitespace-nowrap bg-foreground-950 px-6 py-3.5 text-[15px] text-background-50 transition-colors hover:bg-primary-700"
+                className="flex min-w-0 cursor-pointer items-center justify-center gap-2 bg-foreground-950 px-6 py-3.5 text-center text-[15px] text-background-50 transition-colors hover:bg-primary-700"
               >
                 {t.ctaWorks}
                 <i
@@ -56,7 +56,7 @@ export function HomeHero() {
               </Link>
               <Link
                 to="/patents"
-                className="flex cursor-pointer items-center justify-center gap-2 whitespace-nowrap border border-foreground-950/25 px-6 py-3.5 text-[15px] text-foreground-900 transition-colors hover:border-foreground-950 hover:bg-background-100"
+                className="flex min-w-0 cursor-pointer items-center justify-center gap-2 border border-foreground-950/25 px-6 py-3.5 text-center text-[15px] text-foreground-900 transition-colors hover:border-foreground-950 hover:bg-background-100"
               >
                 {t.ctaPatents}
                 <i
