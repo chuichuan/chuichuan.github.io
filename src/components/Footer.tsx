@@ -1,7 +1,28 @@
 import { Link } from "react-router-dom";
 import { useContent } from "../i18n";
-import { site } from "../site";
+import { footerProductUrls, site, type FooterProductId } from "../site";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+
+const footerProductLinkClass =
+  "cursor-pointer text-[16px] text-foreground-700 transition-colors hover:text-primary-700";
+
+function isFooterProductId(id: string): id is FooterProductId {
+  return id in footerProductUrls;
+}
+
+function FooterProductLink({ id, name }: { id: string; name: string }) {
+  if (!isFooterProductId(id)) return name;
+  return (
+    <a
+      href={footerProductUrls[id]}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={footerProductLinkClass}
+    >
+      {name}
+    </a>
+  );
+}
 
 export function Footer() {
   let e = useContent(),
@@ -47,9 +68,38 @@ export function Footer() {
               {e.footer.productsLabel}
             </p>
             <ul className="mt-3 space-y-3 text-[16px] text-foreground-700">
-              {e.footer.products.map((e) => (
-                <li key={e}>{e}</li>
-              ))}
+              {e.footer.products.map((product) =>
+                product.parts ? (
+                  <li
+                    key={product.id}
+                    className="flex flex-wrap items-baseline"
+                  >
+                    {product.parts.map((part, index) => (
+                      <span
+                        key={part.id}
+                        className="inline-flex items-baseline"
+                      >
+                        {index > 0 ? (
+                          <span
+                            className="px-1 text-foreground-500"
+                            aria-hidden="true"
+                          >
+                            ·
+                          </span>
+                        ) : null}
+                        <FooterProductLink id={part.id} name={part.name} />
+                      </span>
+                    ))}
+                  </li>
+                ) : (
+                  <li key={product.id}>
+                    <FooterProductLink
+                      id={product.id}
+                      name={product.name ?? ""}
+                    />
+                  </li>
+                ),
+              )}
             </ul>
           </div>
         </div>

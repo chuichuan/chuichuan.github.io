@@ -1287,12 +1287,18 @@
     "pagesLabel": "Pages",
     "productsLabel": "Products",
     "products": [
-      "TigerVision AI",
-      "TigerVMS",
-      "KeisokuAI",
-      "KensaEye",
-      "BreathFocus™ BSeq（アルゴリズム）",
-      "TigerNAS · TigerBOX"
+      { "id": "tigervision", "name": "TigerVision AI" },
+      { "id": "tigervms", "name": "TigerVMS" },
+      { "id": "keisokuai", "name": "KeisokuAI" },
+      { "id": "kensaeye", "name": "KensaEye" },
+      { "id": "breathfocus", "name": "BreathFocus™ BSeq（アルゴリズム）" },
+      {
+        "id": "hardware",
+        "parts": [
+          { "id": "tigernas", "name": "TigerNAS" },
+          { "id": "tigerbox", "name": "TigerBOX" }
+        ]
+      }
     ],
     "copyright": "© 2026 I-Chuan Chu · システムアーキテクト",
     "note": "製品と特許の内容は開発成果の要約です。特許の詳細は正式な明細書によります。"

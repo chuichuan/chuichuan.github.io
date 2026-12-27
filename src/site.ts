@@ -47,3 +47,15 @@ export const productAssets: Record<string, { image: string; url: string }> = {
     url: "https://chuichuan.github.io/kensaeye-web/product",
   },
 };
+
+export const footerProductUrls = {
+  tigervision: productAssets.tigervision.url,
+  tigervms: productAssets.tigervms.url,
+  keisokuai: productAssets.keisokuai.url,
+  kensaeye: productAssets.kensaeye.url,
+  breathfocus: productAssets.breathfocus.url,
+  tigernas: "https://aitigerstor.com/products/tigernas",
+  tigerbox: "https://aitigerstor.com/products/tigerbox",
+} as const;
+
+export type FooterProductId = keyof typeof footerProductUrls;
