@@ -1287,12 +1287,18 @@
     "pagesLabel": "Pages",
     "productsLabel": "Products",
     "products": [
-      "TigerVision AI",
-      "TigerVMS",
-      "KeisokuAI",
-      "KensaEye",
-      "BreathFocus™ BSeq (algorithm)",
-      "TigerNAS · TigerBOX"
+      { "id": "tigervision", "name": "TigerVision AI" },
+      { "id": "tigervms", "name": "TigerVMS" },
+      { "id": "keisokuai", "name": "KeisokuAI" },
+      { "id": "kensaeye", "name": "KensaEye" },
+      { "id": "breathfocus", "name": "BreathFocus™ BSeq (algorithm)" },
+      {
+        "id": "hardware",
+        "parts": [
+          { "id": "tigernas", "name": "TigerNAS" },
+          { "id": "tigerbox", "name": "TigerBOX" }
+        ]
+      }
     ],
     "copyright": "© 2026 I-Chuan Chu · Systems Architect",
     "note": "Works and patents are summaries of my own R&D; patent details follow the formal specifications."
