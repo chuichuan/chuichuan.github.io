@@ -1,10 +1,16 @@
+import { useContent } from "../i18n";
+import { site } from "../site";
+import { Portrait } from "./Portrait";
+
 export function PageHeader({
   eyebrow: e,
   index: t,
   title: n,
   description: r,
   meta: i,
+  identity: o = false,
 }) {
+  const content = useContent();
   return (
     <section className="relative overflow-hidden border-b border-foreground-950/10 bg-background-100">
       <div className="blueprint-grid absolute inset-0" aria-hidden="true" />
@@ -16,6 +22,19 @@ export function PageHeader({
           <span className="h-px w-10 bg-primary-400" aria-hidden="true" />
           <span className="label-mono text-foreground-500">{e}</span>
         </div>
+        {o ? (
+          <div className="mt-5 flex items-center gap-4">
+            <Portrait />
+            <div>
+              <p className="font-heading text-[1.25rem] font-bold text-foreground-950 md:text-[1.4rem]">
+                {site.name}
+              </p>
+              <p className="label-mono mt-1 text-foreground-500">
+                {content.nav.roleTag}
+              </p>
+            </div>
+          </div>
+        ) : null}
         <h1 className="mt-5 max-w-3xl text-[2rem] font-bold leading-[1.28] text-foreground-950 md:text-[3.1rem] md:leading-[1.2]">
           {n}
         </h1>
