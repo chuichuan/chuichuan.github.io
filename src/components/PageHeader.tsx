@@ -24,7 +24,7 @@ export function PageHeader({
         </div>
         {o ? (
           <div className="mt-5 flex items-center gap-4">
-            <Portrait />
+            <Portrait size="profile" />
             <div>
               <p className="font-heading text-[1.25rem] font-bold text-foreground-950 md:text-[1.4rem]">
                 {site.name}
