@@ -1,4 +1,12 @@
-export function CaseOutcome({ study: e, labels: t }) {
+import type { CaseLabels, CaseStudy } from "../../contentTypes";
+
+export function CaseOutcome({
+  study: e,
+  labels: t,
+}: {
+  study: CaseStudy;
+  labels: CaseLabels;
+}) {
   return (
     <section className="border-b border-foreground-950/10 bg-foreground-950 text-background-50">
       <div className="mx-auto w-full max-w-[1200px] px-4 py-14 md:px-8 md:py-20">

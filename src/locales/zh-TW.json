@@ -4,7 +4,33 @@
     "title": "I-Chuan Chu｜全方位系統架構師 — 軟硬體整合、網路架構與 AI 影像系統",
     "description": "全方位系統架構師。扎實的離散數學、資料結構與演算法根基，結合約 25 年監控與 AI 影像實務，專精系統整體架構、網路拓樸與軟硬體整合；並以 BreathFocus 專利演算法與 TigerNAS、TigerBOX 交付完整系統。",
     "keywords": "系統架構師, 軟硬體整合, 網路架構, 核心演算法, 監控系統整合, AI 影像分析, 工業視覺檢測, 發明專利, TigerNAS, TigerBOX",
-    "ogLocale": "zh_TW"
+    "ogLocale": "zh_TW",
+    "routes": {
+      "home": {
+        "title": "I-Chuan Chu｜全方位系統架構師 — 軟硬體整合、網路架構與 AI 影像系統",
+        "description": "全方位系統架構師。扎實的離散數學、資料結構與演算法根基，結合約 25 年監控與 AI 影像實務，專精系統整體架構、網路拓樸與軟硬體整合；並以 BreathFocus 專利演算法與 TigerNAS、TigerBOX 交付完整系統。"
+      },
+      "works": {
+        "title": "作品｜四套應用軟體與 BreathFocus 核心演算法 — I-Chuan Chu",
+        "description": "TigerVision AI、TigerVMS、KeisokuAI、KensaEye 與 BreathFocus™ BSeq 核心。軟體負責介面與現場整合，演算法負責運算核心，兩者分開介紹、分開交付。"
+      },
+      "cases": {
+        "title": "案例｜監控與 AI 影像案場紀錄 — I-Chuan Chu",
+        "description": "金融單位長時間錄影、校園緊急求救，以及 RAID 故障後的資料救援。三則案例說明情境、當時限制與處理順序。"
+      },
+      "patents": {
+        "title": "專利｜台灣發明專利申請與技術方向 — I-Chuan Chu",
+        "description": "BreathFocus 核心演算法的台灣發明專利申請摘要：申請狀態、技術方向與請求項規模。實際權利範圍以正式說明書與審查結果為準。"
+      },
+      "experience": {
+        "title": "學經歷｜系統架構與監控實務 — I-Chuan Chu",
+        "description": "I-Chuan Chu 的學經歷：從板橋國小到臺北商業技術學院資訊管理系，以及約 25 年監控、網路架構與 AI 影像實務。"
+      },
+      "notFound": {
+        "title": "找不到頁面 — I-Chuan Chu",
+        "description": "網址可能有誤，或這個頁面已經移除。回到首頁可以看到四套軟體、核心演算法與專利佈局。"
+      }
+    }
   },
   "nav": {
     "roleTag": "SYSTEMS ARCHITECT",
@@ -75,7 +101,7 @@
       ],
       "softwareLabel": "Software · 4",
       "algorithmLabel": "Algorithm · 1",
-      "algorithmMeta": "4 patents",
+      "algorithmMeta": "{count} patents",
       "stats": [
         {
           "value": "25",
@@ -88,12 +114,12 @@
           "label": "自研軟體 + 專利演算法"
         },
         {
-          "value": "04",
+          "value": "{countPad}",
           "unit": "件",
           "label": "台灣發明專利申請"
         },
         {
-          "value": "64",
+          "value": "{claims}",
           "unit": "項",
           "label": "專利請求項"
         }
@@ -142,7 +168,7 @@
       "lead": "四套都以自有數學公式為基底，並在內部套用 BreathFocus 演算法核心。每一套都有自己的產品頁，可以單獨評估。",
       "readMore": "看完整介紹",
       "algoBadge": "Algorithm · 獨立於軟體之外",
-      "algoMeta": "4 件專利申請 · 64 項請求項",
+      "algoMeta": "{count} 件專利申請 · {claims} 項請求項",
       "algoFacts": [
         {
           "label": "整數倍率",
@@ -171,7 +197,7 @@
       "eyebrow": "Intellectual property",
       "titleLine1": "把核心寫進請求項，",
       "titleLine2": "而不是只留在程式碼裡",
-      "lead": "針對自研演算法的架構與方法，自行撰寫台灣發明專利申請，合計 64 項請求項；搭配黑盒交付與營業秘密，讓技術能對外合作又不必交出核心。",
+      "lead": "針對自研演算法的架構與方法，自行撰寫台灣發明專利申請，合計 {claims} 項請求項；搭配黑盒交付與營業秘密，讓技術能對外合作又不必交出核心。",
       "casesUnit": "件",
       "casesLabel": "專利申請",
       "claimsUnit": "項",
@@ -191,7 +217,7 @@
       "eyebrow": "Selected works",
       "index": "02",
       "title": "四套軟體、一套演算法，背後是同一組自有數學公式",
-      "description": "TigerVision AI、TigerVMS、KeisokuAI、KensaEye 是四套應用軟體，各自有獨立的操作介面與現場整合；BreathFocus 則是以自有數學公式為基底的運算核心，四套軟體都套用它，並以四件台灣發明專利提出申請。軟體與演算法刻意分開介紹、分開交付。",
+      "description": "TigerVision AI、TigerVMS、KeisokuAI、KensaEye 是四套應用軟體，各自有獨立的操作介面與現場整合；BreathFocus 則是以自有數學公式為基底的運算核心，四套軟體都套用它，並以 {count} 件台灣發明專利提出申請。軟體與演算法刻意分開介紹、分開交付。",
       "meta": [
         {
           "label": "Software",
@@ -203,7 +229,7 @@
         },
         {
           "label": "Patent",
-          "value": "4 件申請"
+          "value": "{count} 件申請"
         },
         {
           "label": "Hardware",
@@ -331,8 +357,8 @@
         "index": "A",
         "kind": "algorithm",
         "name": "BreathFocus™ BSeq",
-        "subtitle": "演算法核心 ｜ C++17 原生黑盒多尺度引擎（4 件專利申請）",
-        "category": "核心演算法 · 4 件專利",
+        "subtitle": "演算法核心 ｜ C++17 原生黑盒多尺度引擎（{count} 件專利申請）",
+        "category": "核心演算法 · {count} 件專利",
         "tagline": "任意整數倍率、嚴格零假黑環、多模式跨平台",
         "summary": "以自有數學公式為基底、用 C++17 打造的原生黑盒運算引擎，支援 2×–64× 任意整數倍率、四種輸出模式與多維光譜量測。四套軟體都套用這套演算法核心；核心公式不對外揭露，結果只透過可驗證的介面輸出。",
         "highlights": [
@@ -360,11 +386,11 @@
       "facts": [
         {
           "label": "專利申請",
-          "value": "4 件"
+          "value": "{count} 件"
         },
         {
           "label": "請求項",
-          "value": "64 項"
+          "value": "{claims} 項"
         },
         {
           "label": "整數倍率",
@@ -378,7 +404,7 @@
       "coreNote": "核心公式不對外揭露，對外只提供介面與量測結果；四套軟體皆以介面方式呼叫這套引擎。",
       "splitLabel": "Software × Algorithm",
       "splitNote": "軟體負責介面、系統整合與現場交付；演算法負責數學核心。兩者分開維護、分開授權，所以上面四套軟體可以各自更新，而運算核心仍然是同一套。",
-      "ctaPatents": "四件專利申請"
+      "ctaPatents": "{count} 件專利申請"
     },
     "hardware": {
       "index": "H",
@@ -881,8 +907,8 @@
     "header": {
       "eyebrow": "Intellectual property",
       "index": "04",
-      "title": "四件台灣發明專利申請，64 項請求項",
-      "description": "四套自研軟體之中，BreathFocus 的核心演算法以四件台灣發明專利提出申請。以下為各申請案的技術方向摘要；實際權利範圍以正式說明書與主管機關審查結果為準。",
+      "title": "{count} 件台灣發明專利申請，{claims} 項請求項",
+      "description": "四套自研軟體之中，BreathFocus 的核心演算法以 {count} 件台灣發明專利提出申請。以下為各申請案的技術方向摘要；實際權利範圍以正式說明書與主管機關審查結果為準。",
       "meta": [
         {
           "label": "Country",
@@ -890,11 +916,11 @@
         },
         {
           "label": "Applications",
-          "value": "4 件"
+          "value": "{count} 件"
         },
         {
           "label": "Claims",
-          "value": "64 項"
+          "value": "{claims} 項"
         },
         {
           "label": "Protection",
@@ -904,7 +930,7 @@
     },
     "list": {
       "eyebrow": "Applications",
-      "title": "四件申請案",
+      "title": "{count} 件申請案",
       "lead": "點選各列可展開技術方向說明。請求項數字為各案已送件的數量。",
       "claimsSuffix": "claims"
     },
@@ -913,7 +939,6 @@
         "id": "separation",
         "code": "A",
         "title": "影像實體分離與前處理架構",
-        "claims": 21,
         "focus": "前處理與架構",
         "summary": "把影像中的實體、背景與座標關係拆開處理，讓後續檢測不必在單一資料流上反覆重算，是整套引擎的架構基礎。",
         "points": [
@@ -926,7 +951,6 @@
         "id": "spectrum",
         "code": "B",
         "title": "多維光譜量測與重建方法",
-        "claims": 15,
         "focus": "量測方法",
         "summary": "以多維光譜資料重建量化結果，處理重複紋理、色偏與雜訊干擾下仍要維持量測一致性的問題。",
         "points": [
@@ -939,7 +963,6 @@
         "id": "blackbox",
         "code": "C",
         "title": "核心運算黑盒與驗證輸出",
-        "claims": 14,
         "focus": "智財保護",
         "summary": "核心運算不直接對外揭露，只輸出具驗證依據的結果。這是四套軟體可以對外合作、又不至於交出核心公式的關鍵設計。",
         "points": [
@@ -952,7 +975,6 @@
         "id": "recursive",
         "code": "D",
         "title": "遞迴運算與倍率控制",
-        "claims": 14,
         "focus": "效能與倍率",
         "summary": "以遞迴結構處理重複性運算與倍率調整，讓任意整數倍率（2×–64×）能在同一套流程中完成，而不必為每個倍率另建模型。",
         "points": [
@@ -985,10 +1007,21 @@
       ]
     },
     "note": "以上為台灣發明專利申請案之技術方向摘要，實際權利範圍與核准內容以專利說明書及主管機關審查結果為準。",
-    "noteExtra": "本頁共涵蓋 4 件申請案、合計 64 項請求項，內容為技術方向摘要，不構成權利範圍之解釋。",
+    "noteExtra": "本頁共涵蓋 {count} 件申請案、合計 {claims} 項請求項，內容為技術方向摘要，不構成權利範圍之解釋。",
     "contact": {
       "title": "想了解專利內容或談授權？",
       "description": "若需要進一步的技術交流、專利範圍說明，或評估授權與合作的可能，歡迎來信，我會依情況提供可公開的資料。"
+    },
+    "filing": {
+      "eyebrow": "Filing record",
+      "title": "申請資訊",
+      "jurisdictionLabel": "管轄與類型",
+      "jurisdiction": "台灣發明專利",
+      "filedLabel": "申請日",
+      "filed": "2026 年 12 月 14 日",
+      "statusLabel": "狀態",
+      "status": "已提出申請・審查中",
+      "lead": "以下各案僅摘要可公開的技術方向，不含申請案號、請求項全文或未公開實作細節。"
     }
   },
   "experiencePage": {
@@ -1012,7 +1045,7 @@
         },
         {
           "label": "Patents",
-          "value": "4 件申請"
+          "value": "{count} 件申請"
         }
       ]
     },
@@ -1032,15 +1065,15 @@
         },
         {
           "title": "核心演算法｜BreathFocus / BSeq",
-          "description": "TigerVision AI、TigerVMS、KeisokuAI、KensaEye 是應用軟體，四套都以自有數學公式為基底，並在內部套用 BreathFocus™ BSeq 演算法核心；核心本身則另外以四件台灣發明專利提出申請。離散數學、資料結構與演算法是這套核心的理論根基，架構設計與實作都由我自行完成。"
+          "description": "TigerVision AI、TigerVMS、KeisokuAI、KensaEye 是應用軟體，四套都以自有數學公式為基底，並在內部套用 BreathFocus™ BSeq 演算法核心；核心本身則另外以 {count} 件台灣發明專利提出申請。離散數學、資料結構與演算法是這套核心的理論根基，架構設計與實作都由我自行完成。"
         },
         {
           "title": "軟硬體整合｜TigerNAS · TigerBOX",
           "description": "AI-TigerSTOR 品牌下的 TigerNAS（EVX / BRX / 8）與 TigerBOX（F1 / G1）由我參與規劃與導入：機房放 EVX 或 BRX，案場放 NAS-8，小站點用 TigerBOX，出廠前完成系統、授權與 AI 模組設定，進場直接安裝與調校。"
         },
         {
-          "title": "智慧財產｜四件發明專利申請",
-          "description": "針對核心演算法架構自行撰寫台灣發明專利申請，合計 64 項請求項，並以黑盒交付、營業秘密與商標形成多層保護。"
+          "title": "智慧財產｜{count} 件發明專利申請",
+          "description": "針對核心演算法架構自行撰寫台灣發明專利申請，合計 {claims} 項請求項，並以黑盒交付、營業秘密與商標形成多層保護。"
         }
       ]
     },
@@ -1287,16 +1320,37 @@
     "pagesLabel": "Pages",
     "productsLabel": "Products",
     "products": [
-      { "id": "tigervision", "name": "TigerVision AI" },
-      { "id": "tigervms", "name": "TigerVMS" },
-      { "id": "keisokuai", "name": "KeisokuAI" },
-      { "id": "kensaeye", "name": "KensaEye" },
-      { "id": "breathfocus", "name": "BreathFocus™ BSeq（演算法）" },
+      {
+        "id": "tigervision",
+        "name": "TigerVision AI"
+      },
+      {
+        "id": "tigervms",
+        "name": "TigerVMS"
+      },
+      {
+        "id": "keisokuai",
+        "name": "KeisokuAI"
+      },
+      {
+        "id": "kensaeye",
+        "name": "KensaEye"
+      },
+      {
+        "id": "breathfocus",
+        "name": "BreathFocus™ BSeq（演算法）"
+      },
       {
         "id": "hardware",
         "parts": [
-          { "id": "tigernas", "name": "TigerNAS" },
-          { "id": "tigerbox", "name": "TigerBOX" }
+          {
+            "id": "tigernas",
+            "name": "TigerNAS"
+          },
+          {
+            "id": "tigerbox",
+            "name": "TigerBOX"
+          }
         ]
       }
     ],
@@ -1308,5 +1362,15 @@
     "title": "找不到這個頁面",
     "description": "網址可能有誤，或這個頁面已經移除。回到首頁可以看到四套軟體、核心演算法與專利佈局。",
     "cta": "回到首頁"
+  },
+  "metricNotes": {
+    "eyebrow": "Metric Notes / Verification",
+    "title": "指標說明與公開驗證入口",
+    "quality": "「6.80% ± 1.98%」是黑盒質化誤差：在 20 組公開與業界測試資料集上，相對參考基準的偏差。數值越低，表示輸出越接近參考結果。",
+    "speed": "「2.16×」是 4K 批次處理吞吐量的比較，量測條件為內部基準測試。",
+    "scope": "「2×–64×」是任意整數倍率範圍；輸出模式共 4 種。這些數字描述可觀察的能力與量測結果，不含核心公式或未公開演算法細節。",
+    "entry": "若需要公開規格、銷售／技術簡報，或安排評測聯絡，請使用 BreathFocus 技術說明頁與下載頁。",
+    "siteLabel": "BreathFocus 技術說明",
+    "downloadsLabel": "公開簡報下載"
   }
 }

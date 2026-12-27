@@ -4,7 +4,33 @@
     "title": "I-Chuan Chu | Systems Architect — Hardware, Software, Networking & AI Vision",
     "description": "Full-spectrum Systems Architect with a foundation in discrete mathematics, data structures and algorithms, plus 25 years bridging surveillance, AI vision, network topology and hardware–software integration into shippable systems.",
     "keywords": "systems architect, hardware software integration, network architecture, core algorithms, surveillance system integration, AI video analytics, industrial machine vision, invention patent, TigerNAS, TigerBOX",
-    "ogLocale": "en_US"
+    "ogLocale": "en_US",
+    "routes": {
+      "home": {
+        "title": "I-Chuan Chu | Systems Architect — Hardware, Software, Networking & AI Vision",
+        "description": "Full-spectrum Systems Architect with a foundation in discrete mathematics, data structures and algorithms, plus 25 years bridging surveillance, AI vision, network topology and hardware–software integration into shippable systems."
+      },
+      "works": {
+        "title": "Works | Four applications and the BreathFocus core — I-Chuan Chu",
+        "description": "TigerVision AI, TigerVMS, KeisokuAI, KensaEye and the BreathFocus™ BSeq core. Applications own the interface and site integration; the algorithm owns the compute core."
+      },
+      "cases": {
+        "title": "Cases | Surveillance and AI vision site notes — I-Chuan Chu",
+        "description": "Long-retention recording for a financial institution, campus emergency calls, and data recovery after a RAID failure. Each note covers the situation, constraints and sequence."
+      },
+      "patents": {
+        "title": "Patents | Taiwan invention filings and technical direction — I-Chuan Chu",
+        "description": "A public summary of the Taiwan invention patent filings for the BreathFocus core: filing status, technical direction and claim scale. Actual scope follows the formal specifications."
+      },
+      "experience": {
+        "title": "Profile | Systems architecture and surveillance practice — I-Chuan Chu",
+        "description": "Education from Banqiao Elementary to Information Management, plus about 25 years in surveillance, network architecture and AI vision."
+      },
+      "notFound": {
+        "title": "Page not found — I-Chuan Chu",
+        "description": "The address may be wrong, or the page has moved. The home page has the four applications, the core algorithm and the patent portfolio."
+      }
+    }
   },
   "nav": {
     "roleTag": "SYSTEMS ARCHITECT",
@@ -75,7 +101,7 @@
       ],
       "softwareLabel": "Software · 4",
       "algorithmLabel": "Algorithm · 1",
-      "algorithmMeta": "4 patents",
+      "algorithmMeta": "{count} patents",
       "stats": [
         {
           "value": "25",
@@ -88,12 +114,12 @@
           "label": "Applications + patent algorithm"
         },
         {
-          "value": "04",
+          "value": "{countPad}",
           "unit": "cases",
           "label": "Taiwan invention applications"
         },
         {
-          "value": "64",
+          "value": "{claims}",
           "unit": "claims",
           "label": "Patent claims filed"
         }
@@ -142,7 +168,7 @@
       "lead": "All four are built on my own mathematics and use the BreathFocus core inside. Each one has its own product page and can be evaluated on its own.",
       "readMore": "Read the full introduction",
       "algoBadge": "Algorithm · Separate from the applications",
-      "algoMeta": "4 patent applications · 64 claims",
+      "algoMeta": "{count} patent applications · {claims} claims",
       "algoFacts": [
         {
           "label": "Integer ratios",
@@ -171,7 +197,7 @@
       "eyebrow": "Intellectual property",
       "titleLine1": "The core belongs in the claims,",
       "titleLine2": "not only in the source code",
-      "lead": "I wrote and filed the Taiwan invention patent applications for the architecture and methods of the algorithm myself, 64 claims in total. Combined with black-box delivery and trade secrets, partners can work with the technology without receiving the core.",
+      "lead": "I wrote and filed the Taiwan invention patent applications for the architecture and methods of the algorithm myself, {claims} claims in total. Combined with black-box delivery and trade secrets, partners can work with the technology without receiving the core.",
       "casesUnit": "",
       "casesLabel": "Applications",
       "claimsUnit": "",
@@ -191,7 +217,7 @@
       "eyebrow": "Selected works",
       "index": "02",
       "title": "Four applications, one algorithm, one body of mathematics behind them",
-      "description": "TigerVision AI, TigerVMS, KeisokuAI and KensaEye are applications, each with its own interface and site integration. BreathFocus is the computation core built on my own mathematics, used by all four and filed as four Taiwan invention patent applications. Software and algorithm are introduced and delivered separately on purpose.",
+      "description": "TigerVision AI, TigerVMS, KeisokuAI and KensaEye are applications, each with its own interface and site integration. BreathFocus is the computation core built on my own mathematics, used by all four and filed as {count} Taiwan invention patent applications. Software and algorithm are introduced and delivered separately on purpose.",
       "meta": [
         {
           "label": "Software",
@@ -203,7 +229,7 @@
         },
         {
           "label": "Patent",
-          "value": "4 applications"
+          "value": "{count} applications"
         },
         {
           "label": "Hardware",
@@ -331,8 +357,8 @@
         "index": "A",
         "kind": "algorithm",
         "name": "BreathFocus™ BSeq",
-        "subtitle": "Algorithm core ｜ Native C++17 black-box multi-scale engine (4 patent applications)",
-        "category": "Core algorithm · 4 patents",
+        "subtitle": "Algorithm core ｜ Native C++17 black-box multi-scale engine ({count} patent applications)",
+        "category": "Core algorithm · {count} patents",
         "tagline": "Arbitrary integer ratios, strict zero false black rings, multi-mode and cross-platform",
         "summary": "A native black-box engine written in C++17 on my own mathematics, supporting arbitrary integer ratios from 2× to 64×, four output modes and multi-dimensional spectral measurement. All four applications use this core; the formulas stay closed and results leave only through a verifiable interface.",
         "highlights": [
@@ -360,11 +386,11 @@
       "facts": [
         {
           "label": "Patent applications",
-          "value": "4"
+          "value": "{count}"
         },
         {
           "label": "Claims",
-          "value": "64"
+          "value": "{claims}"
         },
         {
           "label": "Integer ratios",
@@ -378,7 +404,7 @@
       "coreNote": "The formulas stay closed. Only an interface and measurement results are exposed, and all four applications call the engine through that interface.",
       "splitLabel": "Software × Algorithm",
       "splitNote": "The software owns the interface, system integration and site delivery; the algorithm owns the mathematics. They are maintained and licensed separately, so the four applications above can each be updated while the compute core stays the same.",
-      "ctaPatents": "Four patent applications"
+      "ctaPatents": "{count} patent applications"
     },
     "hardware": {
       "index": "H",
@@ -881,8 +907,8 @@
     "header": {
       "eyebrow": "Intellectual property",
       "index": "04",
-      "title": "Four Taiwan invention patent applications, 64 claims",
-      "description": "Among the four in-house applications, the BreathFocus core algorithm is covered by four Taiwan invention patent applications. Below is a summary of the technical direction of each filing; the actual scope is governed by the formal specifications and the examiner's decisions.",
+      "title": "{count} Taiwan invention patent applications, {claims} claims",
+      "description": "Among the four in-house applications, the BreathFocus core algorithm is covered by {count} Taiwan invention patent applications. Below is a summary of the technical direction of each filing; the actual scope is governed by the formal specifications and the examiner's decisions.",
       "meta": [
         {
           "label": "Country",
@@ -890,11 +916,11 @@
         },
         {
           "label": "Applications",
-          "value": "4"
+          "value": "{count}"
         },
         {
           "label": "Claims",
-          "value": "64"
+          "value": "{claims}"
         },
         {
           "label": "Protection",
@@ -904,7 +930,7 @@
     },
     "list": {
       "eyebrow": "Applications",
-      "title": "The four filings",
+      "title": "The {count} filings",
       "lead": "Select a row to expand the technical direction. Claim counts are as filed for each case.",
       "claimsSuffix": "claims"
     },
@@ -913,7 +939,6 @@
         "id": "separation",
         "code": "A",
         "title": "Image entity separation and preprocessing architecture",
-        "claims": 21,
         "focus": "Preprocessing",
         "summary": "Entities, background and coordinate relationships in an image are handled separately, so later inspection stages need not recompute over a single data stream. This is the architectural base of the engine.",
         "points": [
@@ -926,7 +951,6 @@
         "id": "spectrum",
         "code": "B",
         "title": "Multi-dimensional spectral measurement and reconstruction",
-        "claims": 15,
         "focus": "Measurement",
         "summary": "Quantitative results are reconstructed from multi-dimensional spectral data, holding measurement consistency under repeated textures, colour cast and noise.",
         "points": [
@@ -939,7 +963,6 @@
         "id": "blackbox",
         "code": "C",
         "title": "Black-box core computation with verifiable output",
-        "claims": 14,
         "focus": "IP protection",
         "summary": "The core computation is never exposed directly; only results with a verification basis are output. This is what lets the four applications cooperate externally without handing over the formulas.",
         "points": [
@@ -952,7 +975,6 @@
         "id": "recursive",
         "code": "D",
         "title": "Recursive computation and ratio control",
-        "claims": 14,
         "focus": "Performance",
         "summary": "A recursive structure handles repeated computation and ratio adjustment, so arbitrary integer ratios (2×–64×) complete within one pipeline instead of a separate model per ratio.",
         "points": [
@@ -985,10 +1007,21 @@
       ]
     },
     "note": "The above summarises the technical direction of Taiwan invention patent applications. The actual scope and granted content are governed by the specifications and the examiner's decisions.",
-    "noteExtra": "This page covers 4 filings with 64 claims in total. It summarises technical direction and does not construe claim scope.",
+    "noteExtra": "This page covers {count} filings with {claims} claims in total. It summarises technical direction and does not construe claim scope.",
     "contact": {
       "title": "Want to discuss the patents or licensing?",
       "description": "For deeper technical exchange, clarification of claim scope, or an assessment of licensing and cooperation, write in and I will share what can be disclosed."
+    },
+    "filing": {
+      "eyebrow": "Filing record",
+      "title": "Filing details",
+      "jurisdictionLabel": "Jurisdiction",
+      "jurisdiction": "Taiwan Invention Patent",
+      "filedLabel": "Filing date",
+      "filed": "Dec 14, 2026",
+      "statusLabel": "Status",
+      "status": "Filed — Under Examination",
+      "lead": "Each filing below is a high-level technical direction summary. Application numbers, full claim text and unpublished implementation details are omitted."
     }
   },
   "experiencePage": {
@@ -1012,7 +1045,7 @@
         },
         {
           "label": "Patents",
-          "value": "4 applications"
+          "value": "{count} applications"
         }
       ]
     },
@@ -1032,15 +1065,15 @@
         },
         {
           "title": "Core algorithm｜BreathFocus / BSeq",
-          "description": "TigerVision AI, TigerVMS, KeisokuAI and KensaEye are applications, all built on my own mathematics and using the BreathFocus™ BSeq core internally; the core itself is filed as four Taiwan invention patent applications. Discrete mathematics, data structures and algorithms are the theoretical base of that core. Architecture and implementation are my own work."
+          "description": "TigerVision AI, TigerVMS, KeisokuAI and KensaEye are applications, all built on my own mathematics and using the BreathFocus™ BSeq core internally; the core itself is filed as {count} Taiwan invention patent applications. Discrete mathematics, data structures and algorithms are the theoretical base of that core. Architecture and implementation are my own work."
         },
         {
           "title": "Hardware–software integration｜TigerNAS · TigerBOX",
           "description": "Under the AI-TigerSTOR brand I take part in planning and introducing TigerNAS (EVX / BRX / 8) and TigerBOX (F1 / G1): EVX or BRX in the server room, NAS-8 on site, TigerBOX at small locations, with system, licence and AI modules configured before shipping."
         },
         {
-          "title": "Intellectual property｜four invention applications",
-          "description": "I wrote the Taiwan invention patent applications for the core algorithm architecture myself, 64 claims in total, backed by black-box delivery, trade secrets and trademarks."
+          "title": "Intellectual property｜{count} invention applications",
+          "description": "I wrote the Taiwan invention patent applications for the core algorithm architecture myself, {claims} claims in total, backed by black-box delivery, trade secrets and trademarks."
         }
       ]
     },
@@ -1287,16 +1320,37 @@
     "pagesLabel": "Pages",
     "productsLabel": "Products",
     "products": [
-      { "id": "tigervision", "name": "TigerVision AI" },
-      { "id": "tigervms", "name": "TigerVMS" },
-      { "id": "keisokuai", "name": "KeisokuAI" },
-      { "id": "kensaeye", "name": "KensaEye" },
-      { "id": "breathfocus", "name": "BreathFocus™ BSeq (algorithm)" },
+      {
+        "id": "tigervision",
+        "name": "TigerVision AI"
+      },
+      {
+        "id": "tigervms",
+        "name": "TigerVMS"
+      },
+      {
+        "id": "keisokuai",
+        "name": "KeisokuAI"
+      },
+      {
+        "id": "kensaeye",
+        "name": "KensaEye"
+      },
+      {
+        "id": "breathfocus",
+        "name": "BreathFocus™ BSeq (algorithm)"
+      },
       {
         "id": "hardware",
         "parts": [
-          { "id": "tigernas", "name": "TigerNAS" },
-          { "id": "tigerbox", "name": "TigerBOX" }
+          {
+            "id": "tigernas",
+            "name": "TigerNAS"
+          },
+          {
+            "id": "tigerbox",
+            "name": "TigerBOX"
+          }
         ]
       }
     ],
@@ -1308,5 +1362,15 @@
     "title": "This page cannot be found",
     "description": "The address may be wrong, or the page has moved. The home page has the four applications, the core algorithm and the patent portfolio.",
     "cta": "Back to home"
+  },
+  "metricNotes": {
+    "eyebrow": "Metric Notes / Verification",
+    "title": "What the published metrics mean",
+    "quality": "The 6.80% ± 1.98% quality error is the relative deviation from a reference baseline across 20 public and industry test datasets. Lower values mean closer fidelity to the reference.",
+    "speed": "The 2.16× figure is a 4K batch-processing throughput comparison under internal benchmark conditions.",
+    "scope": "2×–64× is the arbitrary integer scaling range, and there are 4 output modes. These figures describe observable capability and measurement results, without core formulas or unpublished algorithm internals.",
+    "entry": "Readers, professors and R&D leads who want public specifications, sales or technical decks, or an evaluation contact can use the BreathFocus briefing and downloads pages.",
+    "siteLabel": "BreathFocus technical briefing",
+    "downloadsLabel": "Public deck downloads"
   }
 }

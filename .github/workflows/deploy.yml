@@ -30,6 +30,12 @@ jobs:
       - name: Install
         run: npm ci
 
+      - name: Typecheck
+        run: npx tsc --noEmit
+
+      - name: Check locales
+        run: npm run check:locales
+
       - name: Build
         run: npm run build
 

@@ -1,11 +1,12 @@
 import { Link } from "react-router-dom";
+import { localizePatentCases, patentClaimTotal } from "../../data/patents";
 import { useContent } from "../../i18n";
 
 export function HomePatents() {
   let e = useContent(),
     t = e.home.patents,
-    n = e.patentsPage.cases,
-    r = n.reduce((e, t) => e + t.claims, 0);
+    n = localizePatentCases(e.patentsPage.cases),
+    r = patentClaimTotal;
   return (
     <section className="relative overflow-hidden bg-foreground-950 text-background-50">
       <div

@@ -1,4 +1,5 @@
 import { Fragment } from "react";
+import { patentFilingRecord } from "../data/patents";
 import { useContent } from "../i18n";
 import { ContactBand } from "../components/ContactBand";
 import { PageHeader } from "../components/PageHeader";
@@ -15,6 +16,43 @@ export function PatentsPage() {
         description={e.header.description}
         meta={e.header.meta}
       />
+      <section className="border-b border-foreground-950/10 bg-background-50">
+        <div className="mx-auto w-full max-w-[1200px] px-4 py-10 md:px-8 md:py-14">
+          <p className="label-mono text-primary-600">{e.filing.eyebrow}</p>
+          <h2 className="mt-3 text-[1.5rem] font-bold text-foreground-950 md:text-[1.9rem]">
+            {e.filing.title}
+          </h2>
+          <p className="mt-3 max-w-2xl text-[15px] leading-[1.95] text-foreground-600">
+            {e.filing.lead}
+          </p>
+          <dl className="mt-8 grid gap-px bg-foreground-950/10 md:grid-cols-3">
+            <div className="bg-background-50 p-6">
+              <dt className="label-mono text-foreground-500">
+                {e.filing.jurisdictionLabel}
+              </dt>
+              <dd className="mt-2 font-heading text-[1.2rem] font-bold text-foreground-950 md:text-[1.35rem]">
+                {e.filing.jurisdiction}
+              </dd>
+            </div>
+            <div className="bg-background-50 p-6">
+              <dt className="label-mono text-foreground-500">
+                {e.filing.filedLabel}
+              </dt>
+              <dd className="mt-2 font-heading text-[1.2rem] font-bold text-foreground-950 md:text-[1.35rem]">
+                <time dateTime={patentFilingRecord.filedOn}>{e.filing.filed}</time>
+              </dd>
+            </div>
+            <div className="bg-background-50 p-6">
+              <dt className="label-mono text-foreground-500">
+                {e.filing.statusLabel}
+              </dt>
+              <dd className="mt-2 font-heading text-[1.2rem] font-bold text-foreground-950 md:text-[1.35rem]">
+                {e.filing.status}
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
       <section className="border-b border-foreground-950/10">
         <div className="mx-auto w-full max-w-[1200px] px-4 py-14 md:px-8 md:py-20">
           <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
