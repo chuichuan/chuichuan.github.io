@@ -26,7 +26,7 @@ export function HomeHero() {
             </div>
             <div className="mt-6 flex items-center gap-4">
               <Portrait />
-              <h1 className="text-[2.9rem] font-bold leading-[1.05] tracking-tight text-foreground-950 sm:text-[4rem] lg:text-[4.8rem]">
+              <h1 className="min-w-0 text-[2.9rem] font-bold leading-[1.05] tracking-tight text-foreground-950 sm:text-[4rem] lg:text-[4.8rem]">
                 {t.firstName}
                 <br className="hidden sm:block" /> {t.lastName}
               </h1>

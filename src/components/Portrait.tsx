@@ -11,7 +11,7 @@ export function Portrait() {
         alt={alt}
         width={80}
         height={80}
-        className="portrait-avatar h-16 w-16 rounded-full object-cover object-top sm:h-20 sm:w-20"
+        className="portrait-avatar rounded-full object-cover object-top"
         decoding="async"
       />
     </picture>
