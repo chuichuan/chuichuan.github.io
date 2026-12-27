@@ -24,8 +24,8 @@ export function HomeHero() {
                 {t.location}
               </span>
             </div>
-            <div className="mt-6 flex min-w-0 items-center gap-4">
-              <Portrait />
+            <div className="mt-6 flex min-w-0 items-center gap-5 sm:gap-6">
+              <Portrait size="hero" />
               <h1 className="min-w-0 text-[2.9rem] font-bold leading-[1.05] tracking-tight text-foreground-950 sm:text-[4rem] lg:text-[4.8rem]">
                 {t.firstName}
                 <br className="hidden sm:block" /> {t.lastName}
