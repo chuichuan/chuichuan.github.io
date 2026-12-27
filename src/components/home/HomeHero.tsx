@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { useContent } from "../../i18n";
+import { Portrait } from "../Portrait";
 
 export function HomeHero() {
   let e = useContent(),
@@ -67,34 +68,39 @@ export function HomeHero() {
               className="absolute -left-3 -top-3 hidden h-24 w-24 border-l border-t border-primary-500/50 sm:block"
               aria-hidden="true"
             />
-            <div className="relative w-full border border-foreground-950/20 bg-background-50 p-2 shadow-[0_24px_60px_-32px_rgba(40,30,20,0.45)] lg:w-[460px]">
-              <div className="bg-foreground-950 p-6 text-background-50">
-                <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-1.5">
-                    <span className="h-2 w-2 rounded-full bg-primary-400" />
-                    <span className="h-2 w-2 rounded-full bg-accent-400" />
-                    <span className="h-2 w-2 rounded-full bg-background-50/30" />
+            <Portrait />
+          </div>
+        </div>
+        <div className="hero-spec fade-up relative w-full border border-foreground-950/20 bg-background-50 p-2 shadow-[0_24px_60px_-32px_rgba(40,30,20,0.45)]">
+          <div className="bg-foreground-950 p-6 text-background-50 md:p-8">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-1.5">
+                <span className="h-2 w-2 rounded-full bg-primary-400" />
+                <span className="h-2 w-2 rounded-full bg-accent-400" />
+                <span className="h-2 w-2 rounded-full bg-background-50/30" />
+              </div>
+              <span className="font-label text-[11.5px] uppercase tracking-[0.12em] text-background-50/55">
+                {t.specEyebrow}
+              </span>
+            </div>
+            <div className="mt-7 grid gap-8 md:grid-cols-2 md:gap-6">
+              <dl className="space-y-3.5">
+                {t.specRows.map((e) => (
+                  <div
+                    key={e.label}
+                    className="grid grid-cols-[88px_1fr] gap-3 border-b border-background-50/10 pb-3.5"
+                  >
+                    <dt className="font-label text-[12px] tracking-[0.04em] text-background-50/55">
+                      {e.label}
+                    </dt>
+                    <dd className="text-[15px] leading-[1.7] text-background-50/95">
+                      {e.value}
+                    </dd>
                   </div>
-                  <span className="font-label text-[11.5px] uppercase tracking-[0.12em] text-background-50/55">
-                    {t.specEyebrow}
-                  </span>
-                </div>
-                <dl className="mt-7 space-y-3.5">
-                  {t.specRows.map((e) => (
-                    <div
-                      key={e.label}
-                      className="grid grid-cols-[88px_1fr] gap-3 border-b border-background-50/10 pb-3.5"
-                    >
-                      <dt className="font-label text-[12px] tracking-[0.04em] text-background-50/55">
-                        {e.label}
-                      </dt>
-                      <dd className="text-[15px] leading-[1.7] text-background-50/95">
-                        {e.value}
-                      </dd>
-                    </div>
-                  ))}
-                </dl>
-                <p className="mt-6 font-label text-[11.5px] uppercase tracking-[0.12em] text-primary-300">
+                ))}
+              </dl>
+              <div>
+                <p className="font-label text-[11.5px] uppercase tracking-[0.12em] text-primary-300">
                   {t.softwareLabel}
                 </p>
                 <ul className="mt-2">

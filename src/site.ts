@@ -3,6 +3,10 @@ export const site = {
   nameEn: "I-Chuan Chu",
   email: "chucic@gmail.com",
   url: "https://chuichuan.github.io/",
+  portrait: {
+    jpg: "/assets/portrait.jpg",
+    webp: "/assets/portrait.webp",
+  },
 } as const;
 
 export const LANGUAGES = [
