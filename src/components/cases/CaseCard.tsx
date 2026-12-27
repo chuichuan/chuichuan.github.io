@@ -1,6 +1,13 @@
 import { Link } from "react-router-dom";
+import type { CaseStudy } from "../../contentTypes";
 
-export function CaseCard({ study: e, openLabel: t }) {
+export function CaseCard({
+  study: e,
+  openLabel: t,
+}: {
+  study: CaseStudy;
+  openLabel: string;
+}) {
   return (
     <Link
       to={`/cases/${e.id}`}

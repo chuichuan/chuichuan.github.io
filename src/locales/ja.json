@@ -4,7 +4,33 @@
     "title": "I-Chuan Chu｜システムアーキテクト — ハード・ソフト統合、ネットワーク設計と AI 映像",
     "description": "全方位のシステムアーキテクト。離散数学・データ構造・アルゴリズムの土台に、監視とAI映像の約25年の実務を重ね、システム全体設計、ネットワークトポロジ、ハードとソフトの統合を専門としています。BreathFocusの特許アルゴリズムとTigerNAS・TigerBOXまで含め、完成したシステムとして届けます。",
     "keywords": "システムアーキテクト, ハードソフト統合, ネットワーク設計, コアアルゴリズム, 監視システム統合, AI映像解析, 産業用画像検査, 発明特許, TigerNAS, TigerBOX",
-    "ogLocale": "ja_JP"
+    "ogLocale": "ja_JP",
+    "routes": {
+      "home": {
+        "title": "I-Chuan Chu｜システムアーキテクト — ハード・ソフト統合、ネットワーク設計と AI 映像",
+        "description": "全方位のシステムアーキテクト。離散数学・データ構造・アルゴリズムの土台に、監視とAI映像の約25年の実務を重ね、システム全体設計、ネットワークトポロジ、ハードとソフトの統合を専門としています。BreathFocusの特許アルゴリズムとTigerNAS・TigerBOXまで含め、完成したシステムとして届けます。"
+      },
+      "works": {
+        "title": "制作実績｜4本のソフトと BreathFocus 演算コア — I-Chuan Chu",
+        "description": "TigerVision AI、TigerVMS、KeisokuAI、KensaEye と BreathFocus™ BSeq コア。ソフトは画面と現場統合、アルゴリズムは演算コアを担い、分けて紹介し分けて提供します。"
+      },
+      "cases": {
+        "title": "事例｜監視と AI 映像の現場記録 — I-Chuan Chu",
+        "description": "金融機関の長時間録画、学校の緊急通報、RAID 障害後のデータ復旧。各事例で状況、制約、処理順序を整理しています。"
+      },
+      "patents": {
+        "title": "特許｜台湾発明特許の出願と技術方針 — I-Chuan Chu",
+        "description": "BreathFocus コアアルゴリズムに関する台湾発明特許出願の要約です。出願状況、技術方針、請求項の規模を示し、実際の権利範囲は正式な明細書と審査結果によります。"
+      },
+      "experience": {
+        "title": "経歴｜システム設計と監視実務 — I-Chuan Chu",
+        "description": "板橋国小から台北商業技術学院情報管理系までの学歴と、監視・ネットワーク設計・AI映像における約25年の実務。"
+      },
+      "notFound": {
+        "title": "ページが見つかりません — I-Chuan Chu",
+        "description": "URL が異なるか、ページが移動した可能性があります。ホームには4本のソフト、演算コア、特許戦略があります。"
+      }
+    }
   },
   "nav": {
     "roleTag": "SYSTEMS ARCHITECT",
@@ -75,7 +101,7 @@
       ],
       "softwareLabel": "Software · 4",
       "algorithmLabel": "Algorithm · 1",
-      "algorithmMeta": "4 patents",
+      "algorithmMeta": "{count} patents",
       "stats": [
         {
           "value": "25",
@@ -88,12 +114,12 @@
           "label": "自社ソフト + 特許アルゴリズム"
         },
         {
-          "value": "04",
+          "value": "{countPad}",
           "unit": "件",
           "label": "台湾の発明特許出願"
         },
         {
-          "value": "64",
+          "value": "{claims}",
           "unit": "項",
           "label": "特許請求項"
         }
@@ -142,7 +168,7 @@
       "lead": "いずれも独自の数式を基にしており、内部で BreathFocus 演算コアを利用しています。各製品に専用ページがあり、個別に評価できます。",
       "readMore": "詳しい紹介を見る",
       "algoBadge": "Algorithm · ソフトウェアとは別体系",
-      "algoMeta": "特許4件出願 · 請求項64項",
+      "algoMeta": "特許{count}件出願 · 請求項{claims}項",
       "algoFacts": [
         {
           "label": "整数倍率",
@@ -171,7 +197,7 @@
       "eyebrow": "Intellectual property",
       "titleLine1": "コアはコードの中だけではなく、",
       "titleLine2": "請求項に書き残す",
-      "lead": "自社開発アルゴリズムの構造と手法について台湾の発明特許を自ら出願し、請求項は合計64項。ブラックボックス提供と営業秘密を組み合わせ、コアを渡さずに共同開発できる形にしています。",
+      "lead": "自社開発アルゴリズムの構造と手法について台湾の発明特許を自ら出願し、請求項は合計{claims}項。ブラックボックス提供と営業秘密を組み合わせ、コアを渡さずに共同開発できる形にしています。",
       "casesUnit": "",
       "casesLabel": "特許出願",
       "claimsUnit": "",
@@ -191,7 +217,7 @@
       "eyebrow": "Selected works",
       "index": "02",
       "title": "4本のソフトウェア、1つのアルゴリズム、その背後に同じ数式",
-      "description": "TigerVision AI、TigerVMS、KeisokuAI、KensaEye はアプリケーションで、それぞれに専用の操作画面と現場統合があります。BreathFocus は独自の数式を基にした演算コアで、4本すべてが利用し、台湾の発明特許4件として出願しています。ソフトウェアとアルゴリズムは意図的に分けて紹介し、分けて提供しています。",
+      "description": "TigerVision AI、TigerVMS、KeisokuAI、KensaEye はアプリケーションで、それぞれに専用の操作画面と現場統合があります。BreathFocus は独自の数式を基にした演算コアで、4本すべてが利用し、台湾の発明特許{count}件として出願しています。ソフトウェアとアルゴリズムは意図的に分けて紹介し、分けて提供しています。",
       "meta": [
         {
           "label": "Software",
@@ -203,7 +229,7 @@
         },
         {
           "label": "Patent",
-          "value": "4件出願"
+          "value": "{count}件出願"
         },
         {
           "label": "Hardware",
@@ -331,8 +357,8 @@
         "index": "A",
         "kind": "algorithm",
         "name": "BreathFocus™ BSeq",
-        "subtitle": "演算コア ｜ C++17ネイティブのブラックボックス・マルチスケールエンジン（特許4件出願）",
-        "category": "コアアルゴリズム · 特許4件",
+        "subtitle": "演算コア ｜ C++17ネイティブのブラックボックス・マルチスケールエンジン（特許{count}件出願）",
+        "category": "コアアルゴリズム · 特許{count}件",
         "tagline": "任意の整数倍率、厳格なゼロ偽黒リング、マルチモードでクロスプラットフォーム",
         "summary": "独自の数式を基にC++17で構築したネイティブのブラックボックス演算エンジン。2×–64×の任意整数倍率、4つの出力モード、多次元スペクトル計測に対応します。4本のアプリケーションがこのコアを利用し、数式は非公開のまま、結果は検証可能なインターフェースを通じてのみ出力されます。",
         "highlights": [
@@ -360,11 +386,11 @@
       "facts": [
         {
           "label": "特許出願",
-          "value": "4件"
+          "value": "{count}件"
         },
         {
           "label": "請求項",
-          "value": "64項"
+          "value": "{claims}項"
         },
         {
           "label": "整数倍率",
@@ -378,7 +404,7 @@
       "coreNote": "数式は非公開で、外部にはインターフェースと計測結果のみを提供します。4本のソフトはいずれもこのエンジンをインターフェース経由で呼び出します。",
       "splitLabel": "Software × Algorithm",
       "splitNote": "ソフトウェアは画面、システム統合、現場での導入を担い、アルゴリズムは数学的なコアを担います。保守もライセンスも別体系のため、上の4本はそれぞれ更新でき、演算コアは同じものを使い続けられます。",
-      "ctaPatents": "特許4件の出願"
+      "ctaPatents": "特許{count}件の出願"
     },
     "hardware": {
       "index": "H",
@@ -881,8 +907,8 @@
     "header": {
       "eyebrow": "Intellectual property",
       "index": "04",
-      "title": "台湾の発明特許4件出願、請求項64項",
-      "description": "自社開発の4本のソフトのうち、BreathFocus のコアアルゴリズムは台湾の発明特許4件として出願しています。以下は各出願の技術的方向の要約です。実際の権利範囲は正式な明細書および審査結果によります。",
+      "title": "台湾の発明特許{count}件出願、請求項{claims}項",
+      "description": "自社開発の4本のソフトのうち、BreathFocus のコアアルゴリズムは台湾の発明特許{count}件として出願しています。以下は各出願の技術的方向の要約です。実際の権利範囲は正式な明細書および審査結果によります。",
       "meta": [
         {
           "label": "Country",
@@ -890,11 +916,11 @@
         },
         {
           "label": "Applications",
-          "value": "4件"
+          "value": "{count}件"
         },
         {
           "label": "Claims",
-          "value": "64項"
+          "value": "{claims}項"
         },
         {
           "label": "Protection",
@@ -904,7 +930,7 @@
     },
     "list": {
       "eyebrow": "Applications",
-      "title": "4件の出願",
+      "title": "{count}件の出願",
       "lead": "各段をクリックすると技術的方向の説明が開きます。請求項の数は各案件の出願時点の数です。",
       "claimsSuffix": "claims"
     },
@@ -913,7 +939,6 @@
         "id": "separation",
         "code": "A",
         "title": "画像実体分離と前処理アーキテクチャ",
-        "claims": 21,
         "focus": "前処理・構造",
         "summary": "画像内の実体、背景、座標関係を分けて扱うことで、後段の検査が単一のデータストリーム上で繰り返し再計算する必要をなくします。エンジン全体の構造的な基盤です。",
         "points": [
@@ -926,7 +951,6 @@
         "id": "spectrum",
         "code": "B",
         "title": "多次元スペクトル計測と再構成手法",
-        "claims": 15,
         "focus": "計測手法",
         "summary": "多次元スペクトルデータから定量結果を再構成し、繰り返し模様、色かぶり、ノイズがある条件でも計測の一貫性を保ちます。",
         "points": [
@@ -939,7 +963,6 @@
         "id": "blackbox",
         "code": "C",
         "title": "コア演算のブラックボックス化と検証出力",
-        "claims": 14,
         "focus": "知財保護",
         "summary": "コア演算は直接公開せず、検証根拠のある結果のみを出力します。4本のソフトが外部と協業しても数式を渡さずに済む鍵となる設計です。",
         "points": [
@@ -952,7 +975,6 @@
         "id": "recursive",
         "code": "D",
         "title": "再帰演算と倍率制御",
-        "claims": 14,
         "focus": "性能・倍率",
         "summary": "再帰的な構造で反復演算と倍率調整を扱い、任意の整数倍率（2×–64×）を同一の処理系で完結させます。倍率ごとに別モデルを用意する必要はありません。",
         "points": [
@@ -985,10 +1007,21 @@
       ]
     },
     "note": "以上は台湾の発明特許出願における技術的方向の要約です。実際の権利範囲と登録内容は明細書および審査結果によります。",
-    "noteExtra": "本ページは4件の出願、請求項64項を扱っています。内容は技術的方向の要約であり、権利範囲の解釈を示すものではありません。",
+    "noteExtra": "本ページは{count}件の出願、請求項{claims}項を扱っています。内容は技術的方向の要約であり、権利範囲の解釈を示すものではありません。",
     "contact": {
       "title": "特許の内容やライセンスについて相談したい",
       "description": "技術的なやり取り、権利範囲の説明、ライセンスや協業の可能性の評価が必要であれば、メールをお送りください。開示可能な資料をご用意します。"
+    },
+    "filing": {
+      "eyebrow": "Filing record",
+      "title": "出願情報",
+      "jurisdictionLabel": "管轄・種別",
+      "jurisdiction": "台湾発明特許",
+      "filedLabel": "出願日",
+      "filed": "2026年12月14日",
+      "statusLabel": "状態",
+      "status": "出願済み・審査中",
+      "lead": "以下の各案件は公開可能な技術方針の要約です。出願番号、請求項全文、未公開の実装詳細は含みません。"
     }
   },
   "experiencePage": {
@@ -1012,7 +1045,7 @@
         },
         {
           "label": "Patents",
-          "value": "4件出願"
+          "value": "{count}件出願"
         }
       ]
     },
@@ -1032,15 +1065,15 @@
         },
         {
           "title": "コアアルゴリズム｜BreathFocus / BSeq",
-          "description": "TigerVision AI、TigerVMS、KeisokuAI、KensaEye はアプリケーションで、いずれも独自の数式を基にし、内部で BreathFocus™ BSeq 演算コアを利用しています。コア自体は台湾の発明特許4件として出願。離散数学、データ構造、アルゴリズムがその理論的な土台で、設計と実装はすべて自身で担当しています。"
+          "description": "TigerVision AI、TigerVMS、KeisokuAI、KensaEye はアプリケーションで、いずれも独自の数式を基にし、内部で BreathFocus™ BSeq 演算コアを利用しています。コア自体は台湾の発明特許{count}件として出願。離散数学、データ構造、アルゴリズムがその理論的な土台で、設計と実装はすべて自身で担当しています。"
         },
         {
           "title": "ハード・ソフト統合｜TigerNAS · TigerBOX",
           "description": "AI-TigerSTOR ブランドの TigerNAS（EVX / BRX / 8）と TigerBOX（F1 / G1）は、企画と導入に関与しています。サーバ室に EVX か BRX、現場に NAS-8、小規模拠点に TigerBOX を置き、出荷前にシステム、ライセンス、AIモジュールを設定して現場では設置と調整のみ行います。"
         },
         {
-          "title": "知的財産｜発明特許4件出願",
-          "description": "コアアルゴリズムの構造について台湾の発明特許を自ら出願し、請求項は合計64項。ブラックボックス提供、営業秘密、商標により多層の保護を構成しています。"
+          "title": "知的財産｜発明特許{count}件出願",
+          "description": "コアアルゴリズムの構造について台湾の発明特許を自ら出願し、請求項は合計{claims}項。ブラックボックス提供、営業秘密、商標により多層の保護を構成しています。"
         }
       ]
     },
@@ -1287,16 +1320,37 @@
     "pagesLabel": "Pages",
     "productsLabel": "Products",
     "products": [
-      { "id": "tigervision", "name": "TigerVision AI" },
-      { "id": "tigervms", "name": "TigerVMS" },
-      { "id": "keisokuai", "name": "KeisokuAI" },
-      { "id": "kensaeye", "name": "KensaEye" },
-      { "id": "breathfocus", "name": "BreathFocus™ BSeq（アルゴリズム）" },
+      {
+        "id": "tigervision",
+        "name": "TigerVision AI"
+      },
+      {
+        "id": "tigervms",
+        "name": "TigerVMS"
+      },
+      {
+        "id": "keisokuai",
+        "name": "KeisokuAI"
+      },
+      {
+        "id": "kensaeye",
+        "name": "KensaEye"
+      },
+      {
+        "id": "breathfocus",
+        "name": "BreathFocus™ BSeq（アルゴリズム）"
+      },
       {
         "id": "hardware",
         "parts": [
-          { "id": "tigernas", "name": "TigerNAS" },
-          { "id": "tigerbox", "name": "TigerBOX" }
+          {
+            "id": "tigernas",
+            "name": "TigerNAS"
+          },
+          {
+            "id": "tigerbox",
+            "name": "TigerBOX"
+          }
         ]
       }
     ],
@@ -1308,5 +1362,15 @@
     "title": "ページが見つかりません",
     "description": "URL が異なるか、ページが移動した可能性があります。ホームには4本のソフト、演算コア、特許戦略があります。",
     "cta": "ホームに戻る"
+  },
+  "metricNotes": {
+    "eyebrow": "Metric Notes / Verification",
+    "title": "指標の定義と公開確認の入口",
+    "quality": "「6.80% ± 1.98%」はブラックボックスの品質誤差です。公開および業界のテストデータセット20組で、参照基準に対する相対偏差を測ります。値が低いほど参照結果に近いことを示します。",
+    "speed": "「2.16×」は、内部ベンチマーク条件における 4K バッチ処理スループットの比較です。",
+    "scope": "「2×–64×」は任意の整数倍率の範囲で、出力モードは4種類です。これらの数値は観測できる能力と計測結果を示すもので、コアの数式や未公開のアルゴリズム内部は含みません。",
+    "entry": "公開仕様、営業／技術資料、評価用の連絡先が必要な場合は、BreathFocus の技術説明ページとダウンロードページをご覧ください。",
+    "siteLabel": "BreathFocus 技術説明",
+    "downloadsLabel": "公開資料のダウンロード"
   }
 }

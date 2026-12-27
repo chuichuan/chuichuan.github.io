@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { Outlet, useLocation } from "react-router-dom";
 import { useContent } from "../i18n";
+import { canonicalUrl, seoForPath } from "../seo";
 import { Footer } from "./Footer";
 import { Header } from "./Header";
 
@@ -9,21 +10,36 @@ function setMeta(selector: string, content: string) {
   if (node) node.setAttribute("content", content);
 }
 
+function setCanonical(href: string) {
+  let node = document.querySelector('link[rel="canonical"]');
+  if (!node) {
+    node = document.createElement("link");
+    node.setAttribute("rel", "canonical");
+    document.head.appendChild(node);
+  }
+  node.setAttribute("href", href);
+}
+
 export function Layout() {
   const { pathname, hash } = useLocation();
   const content = useContent();
 
   useEffect(() => {
+    const seo = seoForPath(pathname, content);
+    const canonical = canonicalUrl(pathname);
+
     document.documentElement.lang = content.meta.htmlLang;
-    document.title = content.meta.title;
-    setMeta('meta[name="description"]', content.meta.description);
+    document.title = seo.title;
+    setMeta('meta[name="description"]', seo.description);
     setMeta('meta[name="keywords"]', content.meta.keywords);
     setMeta('meta[property="og:locale"]', content.meta.ogLocale);
-    setMeta('meta[property="og:title"]', content.meta.title);
-    setMeta('meta[property="og:description"]', content.meta.description);
-    setMeta('meta[name="twitter:title"]', content.meta.title);
-    setMeta('meta[name="twitter:description"]', content.meta.description);
-  }, [content]);
+    setMeta('meta[property="og:title"]', seo.title);
+    setMeta('meta[property="og:description"]', seo.description);
+    setMeta('meta[property="og:url"]', canonical);
+    setMeta('meta[name="twitter:title"]', seo.title);
+    setMeta('meta[name="twitter:description"]', seo.description);
+    setCanonical(canonical);
+  }, [content, pathname]);
 
   useEffect(() => {
     if (!hash) {

@@ -8,17 +8,61 @@ import {
 import zhTW from "./locales/zh-TW.json";
 import en from "./locales/en.json";
 import ja from "./locales/ja.json";
+import { patentCountVars } from "./data/patents";
 import type { LanguageCode } from "./site";
 
-export type Content = typeof zhTW;
+type Primitive = string | number | boolean | null;
+
+type Widen<T> = T extends Primitive
+  ? T extends string
+    ? string
+    : T extends number
+      ? number
+      : T extends boolean
+        ? boolean
+        : T
+  : T extends readonly (infer U)[]
+    ? Widen<U>[]
+    : T extends object
+      ? { [K in keyof T]: Widen<T[K]> }
+      : T;
+
+export type Content = Widen<typeof zhTW>;
+
+function asContent(locale: Content): Content {
+  return locale;
+}
 
 const resources: Record<LanguageCode, Content> = {
-  "zh-TW": zhTW,
-  en: en as Content,
-  ja: ja as Content,
+  "zh-TW": asContent(zhTW),
+  en: asContent(en),
+  ja: asContent(ja),
 };
 
 const STORAGE_KEY = "site-lang";
+
+function fillDeep(value: unknown, vars: Record<string, string>): unknown {
+  if (typeof value === "string") {
+    return value.replace(/\{([a-zA-Z]+)\}/g, (match, key: string) => {
+      return vars[key] ?? match;
+    });
+  }
+  if (Array.isArray(value)) {
+    return value.map((item) => fillDeep(item, vars));
+  }
+  if (value && typeof value === "object") {
+    const result: Record<string, unknown> = {};
+    for (const [key, nested] of Object.entries(value)) {
+      result[key] = fillDeep(nested, vars);
+    }
+    return result;
+  }
+  return value;
+}
+
+function withPatentCounts(content: Content): Content {
+  return fillDeep(content, patentCountVars()) as Content;
+}
 
 function normalizeLanguage(value: string | null | undefined): LanguageCode {
   if (!value) return "zh-TW";
@@ -50,7 +94,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   );
 
   const value = useMemo<LanguageContextValue>(() => {
-    const content = resources[language];
+    const content = withPatentCounts(resources[language]);
     return {
       language,
       content,

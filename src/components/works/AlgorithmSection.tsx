@@ -1,8 +1,10 @@
 import { Link } from "react-router-dom";
+import type { WorkItem } from "../../contentTypes";
 import { useContent } from "../../i18n";
 import { productAssets } from "../../site";
+import { MetricNotes } from "../MetricNotes";
 
-export function AlgorithmSection({ work: e }) {
+export function AlgorithmSection({ work: e }: { work: WorkItem }) {
   let t = useContent().worksPage.algorithm;
   return (
     <section
@@ -122,6 +124,7 @@ export function AlgorithmSection({ work: e }) {
             </div>
           </div>
         </div>
+        <MetricNotes tone="dark" />
       </div>
     </section>
   );

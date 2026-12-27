@@ -7,6 +7,10 @@ export const site = {
     jpg: "/assets/portrait.jpg",
     webp: "/assets/portrait.webp",
   },
+  breathfocus: {
+    home: "https://breathfocus.net/",
+    downloads: "https://breathfocus.net/downloads.html",
+  },
 } as const;
 
 export const LANGUAGES = [

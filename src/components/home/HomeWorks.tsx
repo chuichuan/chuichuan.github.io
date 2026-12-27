@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { useContent } from "../../i18n";
 import { productAssets } from "../../site";
+import { MetricNotes } from "../MetricNotes";
 
 export function HomeWorks() {
   let e = useContent(),
@@ -152,6 +153,9 @@ export function HomeWorks() {
                   </div>
                 ))}
               </dl>
+            </div>
+            <div className="px-6 pb-6 md:px-9 md:pb-9">
+              <MetricNotes tone="dark" />
             </div>
           </div>
         )}

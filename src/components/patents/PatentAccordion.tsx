@@ -1,9 +1,10 @@
 import { useState } from "react";
+import { localizePatentCases } from "../../data/patents";
 import { useContent } from "../../i18n";
 
 export function PatentAccordion() {
   let e = useContent(),
-    t = e.patentsPage.cases,
+    t = localizePatentCases(e.patentsPage.cases),
     [n, r] = useState(t[0]?.id ?? ``);
   return (
     <div className="border-y border-foreground-950/20">

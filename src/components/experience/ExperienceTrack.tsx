@@ -1,7 +1,8 @@
 import { Fragment } from "react";
 import { Link } from "react-router-dom";
+import type { TrackContent } from "../../contentTypes";
 
-export function ExperienceTrack({ content: e }) {
+export function ExperienceTrack({ content: e }: { content: TrackContent }) {
   return (
     <section className="border-b border-foreground-950/10 bg-foreground-950 text-background-50">
       <div className="mx-auto w-full max-w-[1200px] px-4 py-16 md:px-8 md:py-24">

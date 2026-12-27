@@ -1,6 +1,13 @@
+import type { WorkItem } from "../../contentTypes";
 import { productAssets } from "../../site";
 
-export function WorkArticle({ work: e, reversed: t = false }) {
+export function WorkArticle({
+  work: e,
+  reversed: t = false,
+}: {
+  work: WorkItem;
+  reversed?: boolean;
+}) {
   let n = productAssets[e.id];
   return (
     <article
