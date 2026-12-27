@@ -105,14 +105,21 @@ export function HomeHero() {
                   {n.map((e) => (
                     <li
                       key={e.id}
-                      className="flex items-baseline gap-3 border-b border-background-50/10 py-2"
+                      className="flex items-start gap-3 border-b border-background-50/10 py-2.5"
                     >
-                      <span className="font-label text-[11px] text-background-50/40">
+                      <span className="mt-0.5 shrink-0 font-label text-[11px] text-background-50/40">
                         {e.index}
                       </span>
-                      <span className="text-[15px] text-background-50/95">
-                        {e.name}
-                      </span>
+                      <div className="min-w-0 flex-1">
+                        <p className="text-[15px] leading-snug text-background-50/95">
+                          {e.name}
+                        </p>
+                        {"specDescription" in e && e.specDescription ? (
+                          <p className="mt-0.5 text-[12px] leading-snug text-background-50/50">
+                            {e.specDescription}
+                          </p>
+                        ) : null}
+                      </div>
                     </li>
                   ))}
                 </ul>
