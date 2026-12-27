@@ -12,7 +12,7 @@ export function HomeHero() {
       <div className="blueprint-grid absolute inset-0" aria-hidden="true" />
       <div className="relative mx-auto w-full max-w-[1200px] px-4 md:px-8">
         <div className="grid gap-12 py-14 md:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-16">
-          <div className="fade-up w-full">
+          <div className="fade-up min-w-0 w-full">
             <div className="flex flex-wrap items-center gap-3">
               <span className="flex items-center gap-2 border border-primary-500/40 bg-primary-50 px-3 py-1">
                 <span className="flex h-1.5 w-1.5 items-center justify-center rounded-full bg-primary-500" />
@@ -24,10 +24,13 @@ export function HomeHero() {
                 {t.location}
               </span>
             </div>
-            <h1 className="mt-6 text-[2.9rem] font-bold leading-[1.05] tracking-tight text-foreground-950 sm:text-[4rem] lg:text-[4.8rem]">
-              {t.firstName}
-              <br className="hidden sm:block" /> {t.lastName}
-            </h1>
+            <div className="mt-6 flex min-w-0 items-center gap-4">
+              <Portrait />
+              <h1 className="min-w-0 text-[2.9rem] font-bold leading-[1.05] tracking-tight text-foreground-950 sm:text-[4rem] lg:text-[4.8rem]">
+                {t.firstName}
+                <br className="hidden sm:block" /> {t.lastName}
+              </h1>
+            </div>
             <div className="mt-6 flex items-center gap-3">
               <span
                 className="h-px w-12 bg-foreground-950"
@@ -43,7 +46,7 @@ export function HomeHero() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link
                 to="/works"
-                className="flex cursor-pointer items-center justify-center gap-2 whitespace-nowrap bg-foreground-950 px-6 py-3.5 text-[15px] text-background-50 transition-colors hover:bg-primary-700"
+                className="flex min-w-0 cursor-pointer items-center justify-center gap-2 bg-foreground-950 px-6 py-3.5 text-center text-[15px] text-background-50 transition-colors hover:bg-primary-700"
               >
                 {t.ctaWorks}
                 <i
@@ -53,7 +56,7 @@ export function HomeHero() {
               </Link>
               <Link
                 to="/patents"
-                className="flex cursor-pointer items-center justify-center gap-2 whitespace-nowrap border border-foreground-950/25 px-6 py-3.5 text-[15px] text-foreground-900 transition-colors hover:border-foreground-950 hover:bg-background-100"
+                className="flex min-w-0 cursor-pointer items-center justify-center gap-2 border border-foreground-950/25 px-6 py-3.5 text-center text-[15px] text-foreground-900 transition-colors hover:border-foreground-950 hover:bg-background-100"
               >
                 {t.ctaPatents}
                 <i
@@ -68,39 +71,34 @@ export function HomeHero() {
               className="absolute -left-3 -top-3 hidden h-24 w-24 border-l border-t border-primary-500/50 sm:block"
               aria-hidden="true"
             />
-            <Portrait />
-          </div>
-        </div>
-        <div className="hero-spec fade-up relative w-full border border-foreground-950/20 bg-background-50 p-2 shadow-[0_24px_60px_-32px_rgba(40,30,20,0.45)]">
-          <div className="bg-foreground-950 p-6 text-background-50 md:p-8">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-1.5">
-                <span className="h-2 w-2 rounded-full bg-primary-400" />
-                <span className="h-2 w-2 rounded-full bg-accent-400" />
-                <span className="h-2 w-2 rounded-full bg-background-50/30" />
-              </div>
-              <span className="font-label text-[11.5px] uppercase tracking-[0.12em] text-background-50/55">
-                {t.specEyebrow}
-              </span>
-            </div>
-            <div className="mt-7 grid gap-8 md:grid-cols-2 md:gap-6">
-              <dl className="space-y-3.5">
-                {t.specRows.map((e) => (
-                  <div
-                    key={e.label}
-                    className="grid grid-cols-[88px_1fr] gap-3 border-b border-background-50/10 pb-3.5"
-                  >
-                    <dt className="font-label text-[12px] tracking-[0.04em] text-background-50/55">
-                      {e.label}
-                    </dt>
-                    <dd className="text-[15px] leading-[1.7] text-background-50/95">
-                      {e.value}
-                    </dd>
+            <div className="relative w-full border border-foreground-950/20 bg-background-50 p-2 shadow-[0_24px_60px_-32px_rgba(40,30,20,0.45)] lg:w-[460px]">
+              <div className="bg-foreground-950 p-6 text-background-50">
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center gap-1.5">
+                    <span className="h-2 w-2 rounded-full bg-primary-400" />
+                    <span className="h-2 w-2 rounded-full bg-accent-400" />
+                    <span className="h-2 w-2 rounded-full bg-background-50/30" />
                   </div>
-                ))}
-              </dl>
-              <div>
-                <p className="font-label text-[11.5px] uppercase tracking-[0.12em] text-primary-300">
+                  <span className="font-label text-[11.5px] uppercase tracking-[0.12em] text-background-50/55">
+                    {t.specEyebrow}
+                  </span>
+                </div>
+                <dl className="mt-7 space-y-3.5">
+                  {t.specRows.map((e) => (
+                    <div
+                      key={e.label}
+                      className="grid grid-cols-[88px_1fr] gap-3 border-b border-background-50/10 pb-3.5"
+                    >
+                      <dt className="font-label text-[12px] tracking-[0.04em] text-background-50/55">
+                        {e.label}
+                      </dt>
+                      <dd className="text-[15px] leading-[1.7] text-background-50/95">
+                        {e.value}
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+                <p className="mt-6 font-label text-[11.5px] uppercase tracking-[0.12em] text-primary-300">
                   {t.softwareLabel}
                 </p>
                 <ul className="mt-2">

@@ -3,7 +3,6 @@ import { useContent } from "../i18n";
 import { ContactBand } from "../components/ContactBand";
 import { ExperienceTrack } from "../components/experience/ExperienceTrack";
 import { PageHeader } from "../components/PageHeader";
-import { Portrait } from "../components/Portrait";
 
 export function ExperiencePage() {
   let e = useContent().experiencePage,
@@ -16,13 +15,13 @@ export function ExperiencePage() {
         title={e.header.title}
         description={e.header.description}
         meta={e.header.meta}
+        identity={true}
       />
       <section className="border-b border-foreground-950/10">
         <div className="mx-auto w-full max-w-[1200px] px-4 py-14 md:px-8 md:py-20">
           <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
             <div>
-              <Portrait size="profile" />
-              <p className="mt-8 label-mono text-primary-600">{t.eyebrow}</p>
+              <p className="label-mono text-primary-600">{t.eyebrow}</p>
               <p className="mt-4 font-heading text-[3.6rem] font-bold leading-none text-foreground-950 md:text-[4.4rem]">
                 {t.years}
                 <span className="ml-2 align-top text-[17px] font-normal text-foreground-500">
