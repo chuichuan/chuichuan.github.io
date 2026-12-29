@@ -9,11 +9,11 @@
     </title>
     <meta
       name="description"
-      content="I-Chuan Chu 的技術履歷：全方位系統架構師。扎實的離散數學、資料結構與演算法根基，結合約 25 年監控與 AI 影像實務，專精系統整體架構、網路拓樸與軟硬體整合；並以 BreathFocus 專利演算法與 TigerNAS、TigerBOX 交付完整系統。"
+      content="I-Chuan Chu 的技術履歷：全方位系統架構師。扎實的離散數學、資料結構與演算法根基，結合約 25 年監控與 AI 影像實務，專精系統整體架構、網路拓樸與軟硬體整合；並創立自有品牌 AI-TigerSTOR，以 BreathFocus 專利演算法與 TigerNAS、TigerBOX 交付完整系統。"
     />
     <meta
       name="keywords"
-      content="系統架構師, 軟硬體整合, 網路架構, 核心演算法, 監控系統整合, AI 影像分析, 工業視覺檢測, 邊緣運算, TigerNAS, 發明專利"
+      content="系統架構師, 軟硬體整合, 網路架構, 核心演算法, 監控系統整合, AI 影像分析, 工業視覺檢測, 邊緣運算, AI-TigerSTOR, TigerNAS, 發明專利"
     />
     <link rel="canonical" href="https://chuichuan.github.io/" />
     <meta property="og:type" content="profile" />
@@ -24,7 +24,7 @@
     />
     <meta
       property="og:description"
-      content="全方位系統架構師：離散數學與演算法根基、網路拓樸與軟硬體整合，加上約 25 年監控與 AI 影像實務，以及 BreathFocus 專利核心。"
+      content="全方位系統架構師。扎實的離散數學、資料結構與演算法根基，結合約 25 年監控與 AI 影像實務，專精系統整體架構、網路拓樸與軟硬體整合；並創立自有品牌 AI-TigerSTOR，以 BreathFocus 專利演算法與 TigerNAS、TigerBOX 交付完整系統。"
     />
     <meta property="og:url" content="https://chuichuan.github.io/" />
     <meta
@@ -50,35 +50,50 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "I-Chuan Chu",
-        "email": "mailto:chucic@gmail.com",
-        "url": "https://chuichuan.github.io/",
-        "image": "https://chuichuan.github.io/assets/portrait.jpg",
-        "jobTitle": "Systems Architect",
-        "description": "全方位系統架構師。具備離散數學、資料結構與演算法根基，結合約 25 年實務，專精系統整體架構、網路拓樸與軟硬體整合，並以專利演算法與產品化落地交付完整系統。",
-        "knowsAbout": [
-          "系統架構",
-          "網路拓樸",
-          "軟硬體整合",
-          "離散數學與演算法",
-          "監控系統整合",
-          "AI 影像分析",
-          "工業視覺檢測",
-          "C++ 高效能運算",
-          "專利撰寫"
-        ],
-        "alumniOf": [
-          "高雄應用科技大學 化學工程科",
-          "臺北商業技術學院 資訊管理系"
-        ],
-        "sameAs": [
-          "https://cloud.aitigerstor.com/product/",
-          "https://cloud.aitigerstor.com/product/tigervms/",
-          "https://breathfocus.net/",
-          "https://chuichuan.github.io/keisokuai-web/",
-          "https://chuichuan.github.io/kensaeye-web/product",
-          "https://aitigerstor.com/"
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://chuichuan.github.io/#person",
+            "name": "I-Chuan Chu",
+            "email": "mailto:chucic@gmail.com",
+            "url": "https://chuichuan.github.io/",
+            "image": "https://chuichuan.github.io/assets/portrait.jpg",
+            "jobTitle": "Systems Architect",
+            "description": "全方位系統架構師。具備離散數學、資料結構與演算法根基，結合約 25 年實務，專精系統整體架構、網路拓樸與軟硬體整合，並創立自有品牌 AI-TigerSTOR，以專利演算法與產品化落地交付完整系統。",
+            "brand": { "@id": "https://www.aitigerstor.com/#brand" },
+            "knowsAbout": [
+              "系統架構",
+              "網路拓樸",
+              "軟硬體整合",
+              "離散數學與演算法",
+              "監控系統整合",
+              "AI 影像分析",
+              "工業視覺檢測",
+              "C++ 高效能運算",
+              "專利撰寫"
+            ],
+            "alumniOf": [
+              "高雄應用科技大學 化學工程科",
+              "臺北商業技術學院 資訊管理系"
+            ],
+            "sameAs": [
+              "https://cloud.aitigerstor.com/product/",
+              "https://cloud.aitigerstor.com/product/tigervms/",
+              "https://breathfocus.net/",
+              "https://chuichuan.github.io/keisokuai-web/",
+              "https://chuichuan.github.io/kensaeye-web/product",
+              "https://aitigerstor.com/",
+              "https://www.aitigerstor.com/"
+            ]
+          },
+          {
+            "@type": "Brand",
+            "@id": "https://www.aitigerstor.com/#brand",
+            "name": "AI-TigerSTOR",
+            "url": "https://www.aitigerstor.com/",
+            "logo": "https://chuichuan.github.io/assets/brand/aitigerstor-logo.png",
+            "founder": { "@id": "https://chuichuan.github.io/#person" }
+          }
         ]
       }
     </script>

@@ -2,13 +2,13 @@
   "meta": {
     "htmlLang": "ja",
     "title": "I-Chuan Chu｜システムアーキテクト — ハード・ソフト統合、ネットワーク設計と AI 映像",
-    "description": "全方位のシステムアーキテクト。離散数学・データ構造・アルゴリズムの土台に、監視とAI映像の約25年の実務を重ね、システム全体設計、ネットワークトポロジ、ハードとソフトの統合を専門としています。BreathFocusの特許アルゴリズムとTigerNAS・TigerBOXまで含め、完成したシステムとして届けます。",
-    "keywords": "システムアーキテクト, ハードソフト統合, ネットワーク設計, コアアルゴリズム, 監視システム統合, AI映像解析, 産業用画像検査, 発明特許, TigerNAS, TigerBOX",
+    "description": "全方位のシステムアーキテクト。離散数学・データ構造・アルゴリズムの土台に、監視とAI映像の約25年の実務を重ね、システム全体設計、ネットワークトポロジ、ハードとソフトの統合を専門としています。自ら創業したブランド AI-TigerSTOR のもと、BreathFocusの特許アルゴリズムとTigerNAS・TigerBOXまで含め、完成したシステムとして届けます。",
+    "keywords": "システムアーキテクト, ハードソフト統合, ネットワーク設計, コアアルゴリズム, 監視システム統合, AI映像解析, 産業用画像検査, 発明特許, AI-TigerSTOR, TigerNAS, TigerBOX",
     "ogLocale": "ja_JP",
     "routes": {
       "home": {
         "title": "I-Chuan Chu｜システムアーキテクト — ハード・ソフト統合、ネットワーク設計と AI 映像",
-        "description": "全方位のシステムアーキテクト。離散数学・データ構造・アルゴリズムの土台に、監視とAI映像の約25年の実務を重ね、システム全体設計、ネットワークトポロジ、ハードとソフトの統合を専門としています。BreathFocusの特許アルゴリズムとTigerNAS・TigerBOXまで含め、完成したシステムとして届けます。"
+        "description": "全方位のシステムアーキテクト。離散数学・データ構造・アルゴリズムの土台に、監視とAI映像の約25年の実務を重ね、システム全体設計、ネットワークトポロジ、ハードとソフトの統合を専門としています。自ら創業したブランド AI-TigerSTOR のもと、BreathFocusの特許アルゴリズムとTigerNAS・TigerBOXまで含め、完成したシステムとして届けます。"
       },
       "works": {
         "title": "制作実績｜4本のソフトと BreathFocus 演算コア — I-Chuan Chu",
@@ -192,6 +192,32 @@
       "hardwareTitle": "ソフトウェアだけでなく、ハードウェアも一体で提供",
       "hardwareList": "TigerNAS-EVX · TigerNAS-BRX · TigerNAS-8 · TigerBOX F1 / G1",
       "hardwareCta": "ハードウェアと導入"
+    },
+    "brand": {
+      "eyebrow": "自社ブランド",
+      "title": "AI-TigerSTOR",
+      "logoAlt": "AI-TigerSTOR ブランドロゴ",
+      "lead": "AI-TigerSTOR は私が創業した自社ブランドで、自社開発の AI 映像ソフトウェアとハードウェア基盤を統合しています。ブランドのハードウェア（サーバー、コンピューター本体、カメラ）はパートナーと共同で開発・製造しています。",
+      "hardwareNote": "ハードウェア製品ラインにはサーバー、コンピューター本体、カメラが含まれ、ソフトウェアと同じ構成で提供します。",
+      "cta": "AI-TigerSTOR 公式サイトへ",
+      "products": [
+        {
+          "id": "tigernas",
+          "name": "TigerNAS",
+          "role": "録画サーバー",
+          "summary": "TigerNAS は AI-TigerSTOR ブランドの録画サーバー（NVR）で、現場の録画、保存、後日の検索を担います。",
+          "urlLabel": "TigerNAS を見る",
+          "logoAlt": "TigerNAS ロゴ"
+        },
+        {
+          "id": "tigerbox",
+          "name": "TigerBOX",
+          "role": "コンピューター本体",
+          "summary": "TigerBOX は AI-TigerSTOR ブランドのコンピューター本体で、小規模拠点のエッジ演算ホストとして使います。",
+          "urlLabel": "TigerBOX を見る",
+          "logoAlt": "TigerBOX ロゴ"
+        }
+      ]
     },
     "patents": {
       "eyebrow": "Intellectual property",
@@ -1359,7 +1385,8 @@
       }
     ],
     "copyright": "© 2026 I-Chuan Chu · システムアーキテクト",
-    "note": "製品と特許の内容は開発成果の要約です。特許の詳細は正式な明細書によります。"
+    "note": "製品と特許の内容は開発成果の要約です。特許の詳細は正式な明細書によります。",
+    "brandAlt": "AI-TigerSTOR ブランドロゴ"
   },
   "notFound": {
     "code": "404",
