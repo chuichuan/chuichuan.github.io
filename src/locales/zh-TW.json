@@ -2,13 +2,13 @@
   "meta": {
     "htmlLang": "zh-Hant-TW",
     "title": "I-Chuan Chu｜全方位系統架構師 — 軟硬體整合、網路架構與 AI 影像系統",
-    "description": "全方位系統架構師。扎實的離散數學、資料結構與演算法根基，結合約 25 年監控與 AI 影像實務，專精系統整體架構、網路拓樸與軟硬體整合；並以 BreathFocus 專利演算法與 TigerNAS、TigerBOX 交付完整系統。",
-    "keywords": "系統架構師, 軟硬體整合, 網路架構, 核心演算法, 監控系統整合, AI 影像分析, 工業視覺檢測, 發明專利, TigerNAS, TigerBOX",
+    "description": "全方位系統架構師。扎實的離散數學、資料結構與演算法根基，結合約 25 年監控與 AI 影像實務，專精系統整體架構、網路拓樸與軟硬體整合；並創立自有品牌 AI-TigerSTOR，以 BreathFocus 專利演算法與 TigerNAS、TigerBOX 交付完整系統。",
+    "keywords": "系統架構師, 軟硬體整合, 網路架構, 核心演算法, 監控系統整合, AI 影像分析, 工業視覺檢測, 發明專利, AI-TigerSTOR, TigerNAS, TigerBOX",
     "ogLocale": "zh_TW",
     "routes": {
       "home": {
         "title": "I-Chuan Chu｜全方位系統架構師 — 軟硬體整合、網路架構與 AI 影像系統",
-        "description": "全方位系統架構師。扎實的離散數學、資料結構與演算法根基，結合約 25 年監控與 AI 影像實務，專精系統整體架構、網路拓樸與軟硬體整合；並以 BreathFocus 專利演算法與 TigerNAS、TigerBOX 交付完整系統。"
+        "description": "全方位系統架構師。扎實的離散數學、資料結構與演算法根基，結合約 25 年監控與 AI 影像實務，專精系統整體架構、網路拓樸與軟硬體整合；並創立自有品牌 AI-TigerSTOR，以 BreathFocus 專利演算法與 TigerNAS、TigerBOX 交付完整系統。"
       },
       "works": {
         "title": "作品｜四套應用軟體與 BreathFocus 核心演算法 — I-Chuan Chu",
@@ -192,6 +192,32 @@
       "hardwareTitle": "軟體之外，硬體也一起交付",
       "hardwareList": "TigerNAS-EVX · TigerNAS-BRX · TigerNAS-8 · TigerBOX F1 / G1",
       "hardwareCta": "看硬體與導入"
+    },
+    "brand": {
+      "eyebrow": "自有品牌",
+      "title": "AI-TigerSTOR",
+      "logoAlt": "AI-TigerSTOR 品牌標誌",
+      "lead": "AI-TigerSTOR 是我創立的自有品牌，整合我自研的 AI 影像軟體與硬體平台；品牌旗下硬體（伺服器、電腦主機、攝影機）與合作夥伴共同開發製造。",
+      "hardwareNote": "硬體產品線包含伺服器、電腦主機與攝影機，軟體與硬體以同一套架構交付。",
+      "cta": "前往 AI-TigerSTOR 官網",
+      "products": [
+        {
+          "id": "tigernas",
+          "name": "TigerNAS",
+          "role": "品牌旗下錄影主機",
+          "summary": "TigerNAS 是 AI-TigerSTOR 品牌旗下的錄影主機（NVR），負責現場錄影、儲存與後續調閱。",
+          "urlLabel": "查看 TigerNAS",
+          "logoAlt": "TigerNAS 標誌"
+        },
+        {
+          "id": "tigerbox",
+          "name": "TigerBOX",
+          "role": "品牌旗下電腦主機",
+          "summary": "TigerBOX 是 AI-TigerSTOR 品牌旗下的電腦主機，作為邊緣運算與小型站點的現場主機。",
+          "urlLabel": "查看 TigerBOX",
+          "logoAlt": "TigerBOX 標誌"
+        }
+      ]
     },
     "patents": {
       "eyebrow": "Intellectual property",
@@ -1359,7 +1385,8 @@
       }
     ],
     "copyright": "© 2026 I-Chuan Chu · 系統架構師",
-    "note": "作品與專利內容為個人研發成果摘要，專利細節依正式說明書為準。"
+    "note": "作品與專利內容為個人研發成果摘要，專利細節依正式說明書為準。",
+    "brandAlt": "AI-TigerSTOR 品牌標誌"
   },
   "notFound": {
     "code": "404",

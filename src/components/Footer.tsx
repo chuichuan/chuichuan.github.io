@@ -64,9 +64,30 @@ export function Footer() {
             </ul>
           </div>
           <div>
-            <p className="label-mono text-foreground-500">
-              {e.footer.productsLabel}
-            </p>
+            <div className="flex items-center gap-3">
+              <a
+                href={site.brand.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="brand-logo-surface flex h-9 w-9 shrink-0 items-center justify-center border border-foreground-950/15"
+                aria-label={e.footer.brandAlt}
+              >
+                <picture>
+                  <source srcSet={site.brand.mark.webp} type="image/webp" />
+                  <img
+                    src={site.brand.mark.png}
+                    alt=""
+                    width={28}
+                    height={28}
+                    className="brand-logo brand-logo--mark"
+                    decoding="async"
+                  />
+                </picture>
+              </a>
+              <p className="label-mono text-foreground-500">
+                {e.footer.productsLabel}
+              </p>
+            </div>
             <ul className="mt-3 space-y-3 text-[16px] text-foreground-700">
               {e.footer.products.map((product) =>
                 product.parts ? (

@@ -2,13 +2,13 @@
   "meta": {
     "htmlLang": "en",
     "title": "I-Chuan Chu | Systems Architect — Hardware, Software, Networking & AI Vision",
-    "description": "Full-spectrum Systems Architect with a foundation in discrete mathematics, data structures and algorithms, plus 25 years bridging surveillance, AI vision, network topology and hardware–software integration into shippable systems.",
-    "keywords": "systems architect, hardware software integration, network architecture, core algorithms, surveillance system integration, AI video analytics, industrial machine vision, invention patent, TigerNAS, TigerBOX",
+    "description": "Full-spectrum Systems Architect with a foundation in discrete mathematics, data structures and algorithms, plus 25 years bridging surveillance, AI vision, network topology and hardware–software integration. Founder of the AI-TigerSTOR brand, delivering shippable systems with the BreathFocus patent algorithm, TigerNAS and TigerBOX.",
+    "keywords": "systems architect, hardware software integration, network architecture, core algorithms, surveillance system integration, AI video analytics, industrial machine vision, invention patent, AI-TigerSTOR, TigerNAS, TigerBOX",
     "ogLocale": "en_US",
     "routes": {
       "home": {
         "title": "I-Chuan Chu | Systems Architect — Hardware, Software, Networking & AI Vision",
-        "description": "Full-spectrum Systems Architect with a foundation in discrete mathematics, data structures and algorithms, plus 25 years bridging surveillance, AI vision, network topology and hardware–software integration into shippable systems."
+        "description": "Full-spectrum Systems Architect with a foundation in discrete mathematics, data structures and algorithms, plus 25 years bridging surveillance, AI vision, network topology and hardware–software integration. Founder of the AI-TigerSTOR brand, delivering shippable systems with the BreathFocus patent algorithm, TigerNAS and TigerBOX."
       },
       "works": {
         "title": "Works | Four applications and the BreathFocus core — I-Chuan Chu",
@@ -192,6 +192,32 @@
       "hardwareTitle": "Hardware ships together with the software",
       "hardwareList": "TigerNAS-EVX · TigerNAS-BRX · TigerNAS-8 · TigerBOX F1 / G1",
       "hardwareCta": "Hardware and deployment"
+    },
+    "brand": {
+      "eyebrow": "Self-founded brand",
+      "title": "AI-TigerSTOR",
+      "logoAlt": "AI-TigerSTOR brand logo",
+      "lead": "AI-TigerSTOR is the brand I founded. It brings together my in-house AI vision software and hardware platforms. Hardware under the brand — servers, computer hosts, and cameras — is jointly developed and manufactured with partners.",
+      "hardwareNote": "The hardware line includes servers, computer hosts, and cameras, delivered with the software as one architecture.",
+      "cta": "Visit the AI-TigerSTOR site",
+      "products": [
+        {
+          "id": "tigernas",
+          "name": "TigerNAS",
+          "role": "Video recording server / NVR",
+          "summary": "TigerNAS is the AI-TigerSTOR video recording server and NVR, handling on-site recording, storage, and later retrieval.",
+          "urlLabel": "View TigerNAS",
+          "logoAlt": "TigerNAS logo"
+        },
+        {
+          "id": "tigerbox",
+          "name": "TigerBOX",
+          "role": "Computer host / edge PC",
+          "summary": "TigerBOX is the AI-TigerSTOR computer host, used as the edge PC for on-site compute at smaller locations.",
+          "urlLabel": "View TigerBOX",
+          "logoAlt": "TigerBOX logo"
+        }
+      ]
     },
     "patents": {
       "eyebrow": "Intellectual property",
@@ -1359,7 +1385,8 @@
       }
     ],
     "copyright": "© 2026 I-Chuan Chu · Systems Architect",
-    "note": "Works and patents are summaries of my own R&D; patent details follow the formal specifications."
+    "note": "Works and patents are summaries of my own R&D; patent details follow the formal specifications.",
+    "brandAlt": "AI-TigerSTOR brand logo"
   },
   "notFound": {
     "code": "404",
