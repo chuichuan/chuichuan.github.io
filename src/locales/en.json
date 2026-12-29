@@ -194,10 +194,10 @@
       "hardwareCta": "Hardware and deployment"
     },
     "brand": {
-      "eyebrow": "Self-founded brand",
+      "eyebrow": "Founded at Magna Hong",
       "title": "AI-TigerSTOR",
       "logoAlt": "AI-TigerSTOR brand logo",
-      "lead": "AI-TigerSTOR is the brand I founded. Hardware under the brand — the TigerNAS recording server, TigerBOX computer host, and cameras — is developed and manufactured in partnership with Magna Hong Co., Ltd. The AI software — TigerVision AI, TigerVMS, KeisokuAI, and KensaEye — and the BreathFocus BSeq algorithm are independently developed by I-Chuan Chu and are not part of the partnership.",
+      "lead": "AI-TigerSTOR is a brand I founded at Magna Hong Co., Ltd. Its hardware (TigerNAS recording server, TigerBOX computer host, cameras) is developed and manufactured together with Magna Hong Co., Ltd.; the AI software (TigerVision AI, TigerVMS, KeisokuAI, KensaEye) and the BreathFocus BSeq algorithm are independently developed by I-Chuan Chu and are not part of the partnership.",
       "hardwareNote": "The hardware line includes servers, computer hosts, and cameras, delivered with the software as one architecture.",
       "cta": "Visit the AI-TigerSTOR site",
       "products": [
